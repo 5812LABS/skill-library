@@ -2,9 +2,9 @@
 
 5812 LABS가 AI 코딩 에이전트(Claude Code, Codex 등)와 함께 쓰는 스킬의 목록입니다. 어떤 상황에 무엇을 쓰는지, 원본이 어디이고 어느 버전인지를 한곳에서 찾으려고 만들었습니다.
 
-## 이번 판 (1차 공개판, 2026-12-07 확인)
+## 이번 판 (2차 보강판, 2026-12-07 확인)
 
-- 스킬 179개: 원본 링크와 고정 커밋이 있는 스킬 160개, 제품 내장 스킬 19개.
+- 스킬 187개: 원본 링크와 고정 커밋이 있는 스킬 168개, 제품 내장 스킬 19개.
 - 스킬 파일은 넣지 않았습니다. 원본 저장소의 고정 커밋 링크에서 받으세요.
 - 출처를 아직 확정하지 못한 스킬과 공개하지 않는 내부 스킬은 싣지 않았습니다. 출처가 확인되는 대로 다음 판에 추가합니다.
 
@@ -12,9 +12,9 @@
 
 | 폴더 | 내용 | 스킬 수 |
 |---|---|---|
-| [디자인](design/README.md) | 화면 설계·시각 품질·애니메이션·디자인 시스템 | 30 |
+| [디자인](design/README.md) | 화면 설계·시각 품질·애니메이션·디자인 시스템 | 32 |
 | [보안(방어)](security/README.md) | 점검·강화·위협 모델 등 방어 목적의 스킬만 싣습니다 | 7 |
-| [코드](code/README.md) | 구현·디버깅·테스트·리뷰·3D 프런트엔드 | 54 |
+| [코드](code/README.md) | 구현·디버깅·테스트·리뷰·3D 프런트엔드 | 60 |
 | [클라우드](cloud/README.md) | Cloudflare 외 클라우드·데이터베이스 서비스 | 2 |
 | [Cloudflare](cloudflare/README.md) | Workers·Durable Objects·Wrangler 등 Cloudflare 전용 | 6 |
 | [자동화](automation/README.md) | 에이전트 운영·작업 분배·봇 템플릿·스킬 관리 | 42 |
@@ -26,7 +26,7 @@
 
 | 상황 | 스킬 | 쓰지 않을 때 |
 |---|---|---|
-| 새 화면이나 랜딩 시안을 처음 만든다 | [`frontend-design`](design/README.md), [`design-taste-frontend`](design/README.md) | 기존 화면의 일부만 고칠 때 |
+| 새 화면이나 랜딩 시안을 처음 만든다 | [`frontend-design`](design/README.md), [`hallmark`](design/README.md), [`design-taste-frontend`](design/README.md) | 기존 화면의 일부만 고칠 때 |
 | 이미 있는 사이트를 개편한다 | [`redesign-existing-projects`](design/README.md), [`impeccable`](design/README.md) | 문구·숫자만 바꾸는 단순 수정 |
 | UI 코드가 지침에 맞는지 본다 | [`web-design-guidelines`](design/README.md), [`prism-audit`](code/README.md) | 아직 디자인 방향이 정해지지 않았을 때 |
 | 움직임과 전환을 다듬는다 | [`emil-design-eng`](design/README.md), [`review-animations`](design/README.md), [`improve-animations`](design/README.md) | 움직임이 필요 없는 정적 문서 |
@@ -65,6 +65,11 @@
 - 원본 저장소의 라이선스와 README를 먼저 읽으세요.
 - 고정 커밋으로 받고, 필요하면 위 방식으로 체크섬을 비교하세요.
 - 스킬에 들어 있는 스크립트는 내용을 읽은 뒤에 실행하세요. 이 저장소는 원본 스크립트를 검증하지 않았습니다.
+
+## 변경 기록
+
+- 2차 보강판: 출처를 확정한 스킬 8개 추가, 스킬 폴더 라이선스 표기(9개), 이름이 바뀐 원본 저장소 3곳을 현재 이름으로 갱신.
+- 1차 공개판(2026-12-07): 첫 공개.
 
 ## 고치는 방법
 

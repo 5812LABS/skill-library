@@ -1,5 +1,5 @@
 {
-  "edition": "1차 공개판",
+  "edition": "2차 보강판",
   "checkedAt": "2026-12-07",
   "filesIncluded": false,
   "skills": [
@@ -60,11 +60,11 @@
       "usedInPeriod": true,
       "level": "link",
       "source": {
-        "repo": "emilkowalski/skill",
-        "url": "https://github.com/emilkowalski/skill",
+        "repo": "emilkowalski/skills",
+        "url": "https://github.com/emilkowalski/skills",
         "pinnedCommit": "85e8e2363b713506e1d5b6e07a0eb2da66be1bc3",
         "pinnedPath": "skills/emil-design-eng/SKILL.md",
-        "pinnedUrl": "https://github.com/emilkowalski/skill/tree/85e8e2363b713506e1d5b6e07a0eb2da66be1bc3/skills/emil-design-eng",
+        "pinnedUrl": "https://github.com/emilkowalski/skills/tree/85e8e2363b713506e1d5b6e07a0eb2da66be1bc3/skills/emil-design-eng",
         "license": "MIT",
         "pinBasis": "local-copy-matches-this-commit"
       },
@@ -148,7 +148,14 @@
         "pinnedPath": "skills/frontend-design/SKILL.md",
         "pinnedUrl": "https://github.com/anthropics/skills/tree/41bbe19d1a1a7eaab5e7bb9050a417e5c6cffc8f/skills/frontend-design",
         "license": "표기 없음",
-        "pinBasis": "local-copy-matches-this-commit"
+        "pinBasis": "local-copy-matches-this-commit",
+        "folderLicenses": [
+          {
+            "file": "LICENSE.txt",
+            "license": "Apache-2.0",
+            "url": "https://github.com/anthropics/skills/blob/41bbe19d1a1a7eaab5e7bb9050a417e5c6cffc8f/skills/frontend-design/LICENSE.txt"
+          }
+        ]
       },
       "localState": "mixed",
       "localCopies": [
@@ -224,6 +231,49 @@
           "state": "upstream",
           "commit": "4e2cf5afda4d347946e4fc8bd1fe3bd5c316e333",
           "date": "2026-03-01T01:38:33+01:00"
+        }
+      ]
+    },
+    {
+      "name": "anti-slop",
+      "category": "design",
+      "description": "HTML/CSS 화면에서 생성형 티가 나는 패턴을 찾아 고침",
+      "usedInPeriod": true,
+      "level": "link",
+      "source": {
+        "repo": "Gesso-Build/skills",
+        "url": "https://github.com/Gesso-Build/skills",
+        "pinnedCommit": "1c3908b7efb56ec24624436dea5c32a371eb487c",
+        "pinnedPath": "skills/anti-slop/SKILL.md",
+        "pinnedUrl": "https://github.com/Gesso-Build/skills/tree/1c3908b7efb56ec24624436dea5c32a371eb487c/skills/anti-slop",
+        "license": "MIT",
+        "pinBasis": "local-copy-matches-this-commit"
+      },
+      "localState": "upstream",
+      "localCopies": [
+        {
+          "folderSha256": "9a9f9a069399b1df4ff682b4f7d10af79140b4a75c1430e284a05504fd06f42b",
+          "state": "upstream",
+          "commit": "1c3908b7efb56ec24624436dea5c32a371eb487c",
+          "date": "2026-09-09T23:13:47-04:00"
+        },
+        {
+          "folderSha256": "07b43c2e3d7650d707c83423d01b7c69d60df240625c0791d5cd68c843813e85",
+          "state": "upstream",
+          "commit": "1c3908b7efb56ec24624436dea5c32a371eb487c",
+          "date": "2026-09-09T23:13:47-04:00"
+        },
+        {
+          "folderSha256": "6e037b93eb83d2b912dba56702efd78de01955c0975bc50effcbb5f8415b0fa3",
+          "state": "upstream",
+          "commit": "1c3908b7efb56ec24624436dea5c32a371eb487c",
+          "date": "2026-09-09T23:13:47-04:00"
+        },
+        {
+          "folderSha256": "c3f1e423a0eaf778454f9c6752a3ee10b40f2cc96b8f66c79376587a4295ac37",
+          "state": "upstream",
+          "commit": "1c3908b7efb56ec24624436dea5c32a371eb487c",
+          "date": "2026-09-09T23:13:47-04:00"
         }
       ]
     },
@@ -365,7 +415,14 @@
         "pinnedPath": "skills/pdf/SKILL.md",
         "pinnedUrl": "https://github.com/anthropics/skills/tree/2c5958ecac7cee2b583967a2c4981d0f4a75c579/skills/pdf",
         "license": "표기 없음",
-        "pinBasis": "local-copy-matches-this-commit"
+        "pinBasis": "local-copy-matches-this-commit",
+        "folderLicenses": [
+          {
+            "file": "LICENSE.txt",
+            "license": "Apache-2.0",
+            "url": "https://github.com/anthropics/skills/blob/2c5958ecac7cee2b583967a2c4981d0f4a75c579/skills/pdf/LICENSE.txt"
+          }
+        ]
       },
       "localState": "mixed",
       "localCopies": [
@@ -716,6 +773,50 @@
       ]
     },
     {
+      "name": "hallmark",
+      "category": "design",
+      "description": "새 페이지를 '생성된 것 같지 않게' 설계",
+      "usedInPeriod": true,
+      "level": "link",
+      "source": {
+        "repo": "Nutlope/hallmark",
+        "url": "https://github.com/Nutlope/hallmark",
+        "pinnedCommit": "45af70aabc68fbccc6eb47ad22a27d647d8126d5",
+        "pinnedPath": "skills/hallmark/SKILL.md",
+        "pinnedUrl": "https://github.com/Nutlope/hallmark/tree/45af70aabc68fbccc6eb47ad22a27d647d8126d5/skills/hallmark",
+        "license": "MIT",
+        "pinBasis": "local-copy-matches-this-commit",
+        "folderLicenses": [
+          {
+            "file": "LICENSE",
+            "license": "MIT",
+            "url": "https://github.com/Nutlope/hallmark/blob/45af70aabc68fbccc6eb47ad22a27d647d8126d5/skills/hallmark/LICENSE"
+          }
+        ]
+      },
+      "localState": "upstream",
+      "localCopies": [
+        {
+          "folderSha256": "a0cc53e0c99ad0476a31a129d00633bfbbb5ee4eb4707c53ecd4aa377cec8043",
+          "state": "upstream",
+          "commit": "45af70aabc68fbccc6eb47ad22a27d647d8126d5",
+          "date": "2026-10-21T17:51:13Z"
+        },
+        {
+          "folderSha256": "3c788f703e5d41df402d42d13f452b3de4adf3793749e35a8cfef77d004536a6",
+          "state": "upstream",
+          "commit": "45af70aabc68fbccc6eb47ad22a27d647d8126d5",
+          "date": "2026-10-21T17:51:13Z"
+        },
+        {
+          "folderSha256": "8caa8f4420f131e1748815023c5f66ebd603d694b5d1774a007379d9bda1a4e5",
+          "state": "upstream",
+          "commit": "45af70aabc68fbccc6eb47ad22a27d647d8126d5",
+          "date": "2026-10-21T17:51:13Z"
+        }
+      ]
+    },
+    {
       "name": "imagegen",
       "category": "design",
       "description": "래스터 이미지 생성·편집(Codex 내장)",
@@ -728,7 +829,14 @@
         "pinnedPath": "skills/.system/imagegen/SKILL.md",
         "pinnedUrl": "https://github.com/openai/skills/tree/49f948faa9258a0c61caceaf225e179651397431/skills/.system/imagegen",
         "license": "표기 없음",
-        "pinBasis": "head-at-check-time"
+        "pinBasis": "head-at-check-time",
+        "folderLicenses": [
+          {
+            "file": "LICENSE.txt",
+            "license": "Apache-2.0",
+            "url": "https://github.com/openai/skills/blob/49f948faa9258a0c61caceaf225e179651397431/skills/.system/imagegen/LICENSE.txt"
+          }
+        ]
       },
       "localState": "modified",
       "localCopies": [
@@ -1058,11 +1166,11 @@
       "usedInPeriod": false,
       "level": "link",
       "source": {
-        "repo": "emilkowalski/skill",
-        "url": "https://github.com/emilkowalski/skill",
+        "repo": "emilkowalski/skills",
+        "url": "https://github.com/emilkowalski/skills",
         "pinnedCommit": "107aeda7d9886d25bb812097a30a05bda3e5a92f",
         "pinnedPath": "skills/animation-vocabulary/SKILL.md",
-        "pinnedUrl": "https://github.com/emilkowalski/skill/tree/107aeda7d9886d25bb812097a30a05bda3e5a92f/skills/animation-vocabulary",
+        "pinnedUrl": "https://github.com/emilkowalski/skills/tree/107aeda7d9886d25bb812097a30a05bda3e5a92f/skills/animation-vocabulary",
         "license": "MIT",
         "pinBasis": "local-copy-matches-this-commit"
       },
@@ -1089,11 +1197,11 @@
       "usedInPeriod": false,
       "level": "link",
       "source": {
-        "repo": "affaan-m/everything-claude-code",
-        "url": "https://github.com/affaan-m/everything-claude-code",
+        "repo": "affaan-m/ECC",
+        "url": "https://github.com/affaan-m/ECC",
         "pinnedCommit": "db7f2a6fd5b013d56ec0ba0cfc547ba77baddbce",
         "pinnedPath": "skills/api-design/SKILL.md",
-        "pinnedUrl": "https://github.com/affaan-m/everything-claude-code/tree/db7f2a6fd5b013d56ec0ba0cfc547ba77baddbce/skills/api-design",
+        "pinnedUrl": "https://github.com/affaan-m/ECC/tree/db7f2a6fd5b013d56ec0ba0cfc547ba77baddbce/skills/api-design",
         "license": "MIT",
         "pinBasis": "local-copy-matches-this-commit"
       },
@@ -1120,11 +1228,11 @@
       "usedInPeriod": false,
       "level": "link",
       "source": {
-        "repo": "emilkowalski/skill",
-        "url": "https://github.com/emilkowalski/skill",
+        "repo": "emilkowalski/skills",
+        "url": "https://github.com/emilkowalski/skills",
         "pinnedCommit": "56de6f5d6642f761b5e17629fccf53e303b3da9b",
         "pinnedPath": "skills/apple-design/SKILL.md",
-        "pinnedUrl": "https://github.com/emilkowalski/skill/tree/56de6f5d6642f761b5e17629fccf53e303b3da9b/skills/apple-design",
+        "pinnedUrl": "https://github.com/emilkowalski/skills/tree/56de6f5d6642f761b5e17629fccf53e303b3da9b/skills/apple-design",
         "license": "MIT",
         "pinBasis": "local-copy-matches-this-commit"
       },
@@ -1665,11 +1773,11 @@
       "usedInPeriod": false,
       "level": "link",
       "source": {
-        "repo": "affaan-m/everything-claude-code",
-        "url": "https://github.com/affaan-m/everything-claude-code",
+        "repo": "affaan-m/ECC",
+        "url": "https://github.com/affaan-m/ECC",
         "pinnedCommit": "db7f2a6fd5b013d56ec0ba0cfc547ba77baddbce",
         "pinnedPath": "skills/database-migrations/SKILL.md",
-        "pinnedUrl": "https://github.com/affaan-m/everything-claude-code/tree/db7f2a6fd5b013d56ec0ba0cfc547ba77baddbce/skills/database-migrations",
+        "pinnedUrl": "https://github.com/affaan-m/ECC/tree/db7f2a6fd5b013d56ec0ba0cfc547ba77baddbce/skills/database-migrations",
         "license": "MIT",
         "pinBasis": "local-copy-matches-this-commit"
       },
@@ -1922,7 +2030,14 @@
         "pinnedPath": "skills/docx/SKILL.md",
         "pinnedUrl": "https://github.com/anthropics/skills/tree/c82f95bc9d46711013adb11f692bcd915f559ce0/skills/docx",
         "license": "표기 없음",
-        "pinBasis": "head-at-check-time"
+        "pinBasis": "head-at-check-time",
+        "folderLicenses": [
+          {
+            "file": "LICENSE.txt",
+            "license": "Apache-2.0",
+            "url": "https://github.com/anthropics/skills/blob/c82f95bc9d46711013adb11f692bcd915f559ce0/skills/docx/LICENSE.txt"
+          }
+        ]
       },
       "localState": "modified",
       "localCopies": [
@@ -2015,11 +2130,11 @@
       "usedInPeriod": false,
       "level": "link",
       "source": {
-        "repo": "affaan-m/everything-claude-code",
-        "url": "https://github.com/affaan-m/everything-claude-code",
+        "repo": "affaan-m/ECC",
+        "url": "https://github.com/affaan-m/ECC",
         "pinnedCommit": "db7f2a6fd5b013d56ec0ba0cfc547ba77baddbce",
         "pinnedPath": "skills/e2e-testing/SKILL.md",
-        "pinnedUrl": "https://github.com/affaan-m/everything-claude-code/tree/db7f2a6fd5b013d56ec0ba0cfc547ba77baddbce/skills/e2e-testing",
+        "pinnedUrl": "https://github.com/affaan-m/ECC/tree/db7f2a6fd5b013d56ec0ba0cfc547ba77baddbce/skills/e2e-testing",
         "license": "MIT",
         "pinBasis": "local-copy-matches-this-commit"
       },
@@ -2108,11 +2223,11 @@
       "usedInPeriod": false,
       "level": "link",
       "source": {
-        "repo": "emilkowalski/skill",
-        "url": "https://github.com/emilkowalski/skill",
+        "repo": "emilkowalski/skills",
+        "url": "https://github.com/emilkowalski/skills",
         "pinnedCommit": "86cf9f7d91c6de0215cbb2e36fccfe6c8127a841",
         "pinnedPath": "skills/find-animation-opportunities/SKILL.md",
-        "pinnedUrl": "https://github.com/emilkowalski/skill/tree/86cf9f7d91c6de0215cbb2e36fccfe6c8127a841/skills/find-animation-opportunities",
+        "pinnedUrl": "https://github.com/emilkowalski/skills/tree/86cf9f7d91c6de0215cbb2e36fccfe6c8127a841/skills/find-animation-opportunities",
         "license": "MIT",
         "pinBasis": "local-copy-matches-this-commit"
       },
@@ -2232,11 +2347,11 @@
       "usedInPeriod": false,
       "level": "link",
       "source": {
-        "repo": "affaan-m/everything-claude-code",
-        "url": "https://github.com/affaan-m/everything-claude-code",
+        "repo": "affaan-m/ECC",
+        "url": "https://github.com/affaan-m/ECC",
         "pinnedCommit": "db7f2a6fd5b013d56ec0ba0cfc547ba77baddbce",
         "pinnedPath": "skills/frontend-a11y/SKILL.md",
-        "pinnedUrl": "https://github.com/affaan-m/everything-claude-code/tree/db7f2a6fd5b013d56ec0ba0cfc547ba77baddbce/skills/frontend-a11y",
+        "pinnedUrl": "https://github.com/affaan-m/ECC/tree/db7f2a6fd5b013d56ec0ba0cfc547ba77baddbce/skills/frontend-a11y",
         "license": "MIT",
         "pinBasis": "local-copy-matches-this-commit"
       },
@@ -2557,17 +2672,48 @@
       "vendor": "Anthropic Claude"
     },
     {
+      "name": "improve",
+      "category": "code",
+      "description": "코드베이스를 조사해 개선 제안서 작성",
+      "usedInPeriod": false,
+      "level": "link",
+      "source": {
+        "repo": "shadcn/improve",
+        "url": "https://github.com/shadcn/improve",
+        "pinnedCommit": "6f89ebf138456b556ee6e1947d1816a72372b733",
+        "pinnedPath": "skills/improve/SKILL.md",
+        "pinnedUrl": "https://github.com/shadcn/improve/tree/6f89ebf138456b556ee6e1947d1816a72372b733/skills/improve",
+        "license": "MIT",
+        "pinBasis": "local-copy-matches-this-commit"
+      },
+      "localState": "upstream",
+      "localCopies": [
+        {
+          "folderSha256": "0dfb58b6915870640cf2b5657407dd3648673fb1dcecc808b011b80aa539d82c",
+          "state": "upstream",
+          "commit": "6f89ebf138456b556ee6e1947d1816a72372b733",
+          "date": "2026-06-15T10:15:01+04:00"
+        },
+        {
+          "folderSha256": "3fa5a0f7de1142c34d5593763e80ed7d5e0e04fda7c7e19c0e37927b10009e94",
+          "state": "upstream",
+          "commit": "6f89ebf138456b556ee6e1947d1816a72372b733",
+          "date": "2026-06-15T10:15:01+04:00"
+        }
+      ]
+    },
+    {
       "name": "improve-animations",
       "category": "design",
       "description": "기존 애니메이션 코드를 조사해 개선안 제시",
       "usedInPeriod": false,
       "level": "link",
       "source": {
-        "repo": "emilkowalski/skill",
-        "url": "https://github.com/emilkowalski/skill",
+        "repo": "emilkowalski/skills",
+        "url": "https://github.com/emilkowalski/skills",
         "pinnedCommit": "f736679c420f34e5a63d2dfdc74db35520d75a7b",
         "pinnedPath": "skills/improve-animations/SKILL.md",
-        "pinnedUrl": "https://github.com/emilkowalski/skill/tree/f736679c420f34e5a63d2dfdc74db35520d75a7b/skills/improve-animations",
+        "pinnedUrl": "https://github.com/emilkowalski/skills/tree/f736679c420f34e5a63d2dfdc74db35520d75a7b/skills/improve-animations",
         "license": "MIT",
         "pinBasis": "local-copy-matches-this-commit"
       },
@@ -2687,7 +2833,14 @@
         "pinnedPath": "plugin/skills/k12-check-for-understanding/SKILL.md",
         "pinnedUrl": "https://github.com/anthropics/k12-teacher-skills/tree/281eb8d41fe2837d911541c9bbb870b58add804c/plugin/skills/k12-check-for-understanding",
         "license": "Apache-2.0",
-        "pinBasis": "local-copy-matches-this-commit"
+        "pinBasis": "local-copy-matches-this-commit",
+        "folderLicenses": [
+          {
+            "file": "LICENSE",
+            "license": "Apache-2.0",
+            "url": "https://github.com/anthropics/k12-teacher-skills/blob/281eb8d41fe2837d911541c9bbb870b58add804c/plugin/skills/k12-check-for-understanding/LICENSE"
+          }
+        ]
       },
       "localState": "upstream",
       "localCopies": [
@@ -2718,7 +2871,14 @@
         "pinnedPath": "plugin/skills/k12-lesson-differentiation/SKILL.md",
         "pinnedUrl": "https://github.com/anthropics/k12-teacher-skills/tree/281eb8d41fe2837d911541c9bbb870b58add804c/plugin/skills/k12-lesson-differentiation",
         "license": "Apache-2.0",
-        "pinBasis": "local-copy-matches-this-commit"
+        "pinBasis": "local-copy-matches-this-commit",
+        "folderLicenses": [
+          {
+            "file": "LICENSE",
+            "license": "Apache-2.0",
+            "url": "https://github.com/anthropics/k12-teacher-skills/blob/281eb8d41fe2837d911541c9bbb870b58add804c/plugin/skills/k12-lesson-differentiation/LICENSE"
+          }
+        ]
       },
       "localState": "upstream",
       "localCopies": [
@@ -2749,7 +2909,14 @@
         "pinnedPath": "plugin/skills/k12-lesson-plan-creation/SKILL.md",
         "pinnedUrl": "https://github.com/anthropics/k12-teacher-skills/tree/281eb8d41fe2837d911541c9bbb870b58add804c/plugin/skills/k12-lesson-plan-creation",
         "license": "Apache-2.0",
-        "pinBasis": "local-copy-matches-this-commit"
+        "pinBasis": "local-copy-matches-this-commit",
+        "folderLicenses": [
+          {
+            "file": "LICENSE",
+            "license": "Apache-2.0",
+            "url": "https://github.com/anthropics/k12-teacher-skills/blob/281eb8d41fe2837d911541c9bbb870b58add804c/plugin/skills/k12-lesson-plan-creation/LICENSE"
+          }
+        ]
       },
       "localState": "upstream",
       "localCopies": [
@@ -2780,7 +2947,14 @@
         "pinnedPath": "plugin/skills/k12-lesson-prep/SKILL.md",
         "pinnedUrl": "https://github.com/anthropics/k12-teacher-skills/tree/281eb8d41fe2837d911541c9bbb870b58add804c/plugin/skills/k12-lesson-prep",
         "license": "Apache-2.0",
-        "pinBasis": "local-copy-matches-this-commit"
+        "pinBasis": "local-copy-matches-this-commit",
+        "folderLicenses": [
+          {
+            "file": "LICENSE",
+            "license": "Apache-2.0",
+            "url": "https://github.com/anthropics/k12-teacher-skills/blob/281eb8d41fe2837d911541c9bbb870b58add804c/plugin/skills/k12-lesson-prep/LICENSE"
+          }
+        ]
       },
       "localState": "upstream",
       "localCopies": [
@@ -2805,11 +2979,11 @@
       "usedInPeriod": false,
       "level": "link",
       "source": {
-        "repo": "forrestchang/andrej-karpathy-skills",
-        "url": "https://github.com/forrestchang/andrej-karpathy-skills",
+        "repo": "multica-ai/andrej-karpathy-skills",
+        "url": "https://github.com/multica-ai/andrej-karpathy-skills",
         "pinnedCommit": "64723a49ea6117894304eb491f0d32a60570bf45",
         "pinnedPath": "skills/karpathy-guidelines/SKILL.md",
-        "pinnedUrl": "https://github.com/forrestchang/andrej-karpathy-skills/tree/64723a49ea6117894304eb491f0d32a60570bf45/skills/karpathy-guidelines",
+        "pinnedUrl": "https://github.com/multica-ai/andrej-karpathy-skills/tree/64723a49ea6117894304eb491f0d32a60570bf45/skills/karpathy-guidelines",
         "license": "표기 없음",
         "pinBasis": "local-copy-matches-this-commit"
       },
@@ -2962,11 +3136,11 @@
       "usedInPeriod": false,
       "level": "link",
       "source": {
-        "repo": "emilkowalski/skill",
-        "url": "https://github.com/emilkowalski/skill",
+        "repo": "emilkowalski/skills",
+        "url": "https://github.com/emilkowalski/skills",
         "pinnedCommit": "f6f79ca1d8e9e2d82c8b90d7481b70ca66f4adfb",
         "pinnedPath": "skills/pick-ui-library/SKILL.md",
-        "pinnedUrl": "https://github.com/emilkowalski/skill/tree/f6f79ca1d8e9e2d82c8b90d7481b70ca66f4adfb/skills/pick-ui-library",
+        "pinnedUrl": "https://github.com/emilkowalski/skills/tree/f6f79ca1d8e9e2d82c8b90d7481b70ca66f4adfb/skills/pick-ui-library",
         "license": "MIT",
         "pinBasis": "local-copy-matches-this-commit"
       },
@@ -2987,17 +3161,110 @@
       ]
     },
     {
+      "name": "ponytail",
+      "category": "code",
+      "description": "동작하는 가장 단순한 해법을 고르기",
+      "usedInPeriod": false,
+      "level": "link",
+      "source": {
+        "repo": "DietrichGebert/ponytail",
+        "url": "https://github.com/DietrichGebert/ponytail",
+        "pinnedCommit": "b6c04480c03e8db2f035751d7c46289779ec3362",
+        "pinnedPath": "skills/ponytail/SKILL.md",
+        "pinnedUrl": "https://github.com/DietrichGebert/ponytail/tree/b6c04480c03e8db2f035751d7c46289779ec3362/skills/ponytail",
+        "license": "MIT",
+        "pinBasis": "local-copy-matches-this-commit"
+      },
+      "localState": "upstream",
+      "localCopies": [
+        {
+          "folderSha256": "1d0345ced659e1568f49d6b26cd242c4fda9e368d1b5102e9454bd798c1b5d59",
+          "state": "upstream",
+          "commit": "b6c04480c03e8db2f035751d7c46289779ec3362",
+          "date": "2026-07-10T02:52:02+02:00"
+        },
+        {
+          "folderSha256": "f5427e90bf9a5511702a165d9f533739a0e1bfec9f74df900ce0bb087cab91e4",
+          "state": "upstream",
+          "commit": "b6c04480c03e8db2f035751d7c46289779ec3362",
+          "date": "2026-07-10T02:52:02+02:00"
+        }
+      ]
+    },
+    {
+      "name": "ponytail-audit",
+      "category": "code",
+      "description": "저장소 전체의 과설계 점검",
+      "usedInPeriod": false,
+      "level": "link",
+      "source": {
+        "repo": "DietrichGebert/ponytail",
+        "url": "https://github.com/DietrichGebert/ponytail",
+        "pinnedCommit": "bd6176a9b33ab72594ff82e6f34f17b085f25565",
+        "pinnedPath": "skills/ponytail-audit/SKILL.md",
+        "pinnedUrl": "https://github.com/DietrichGebert/ponytail/tree/bd6176a9b33ab72594ff82e6f34f17b085f25565/skills/ponytail-audit",
+        "license": "MIT",
+        "pinBasis": "local-copy-matches-this-commit"
+      },
+      "localState": "upstream",
+      "localCopies": [
+        {
+          "folderSha256": "a506f461a29f20435b85e3c0fecbf4af1f8e316b852c4a4b965598b1c6a02e51",
+          "state": "upstream",
+          "commit": "bd6176a9b33ab72594ff82e6f34f17b085f25565",
+          "date": "2026-06-19T02:20:55+02:00"
+        },
+        {
+          "folderSha256": "8f6a7f3faa7af351539729fa9d8c4169d26754639bae56c95d3ddfdd641176c9",
+          "state": "upstream",
+          "commit": "bd6176a9b33ab72594ff82e6f34f17b085f25565",
+          "date": "2026-06-19T02:20:55+02:00"
+        }
+      ]
+    },
+    {
+      "name": "ponytail-review",
+      "category": "code",
+      "description": "과설계에 집중한 코드 리뷰",
+      "usedInPeriod": false,
+      "level": "link",
+      "source": {
+        "repo": "DietrichGebert/ponytail",
+        "url": "https://github.com/DietrichGebert/ponytail",
+        "pinnedCommit": "bd6176a9b33ab72594ff82e6f34f17b085f25565",
+        "pinnedPath": "skills/ponytail-review/SKILL.md",
+        "pinnedUrl": "https://github.com/DietrichGebert/ponytail/tree/bd6176a9b33ab72594ff82e6f34f17b085f25565/skills/ponytail-review",
+        "license": "MIT",
+        "pinBasis": "local-copy-matches-this-commit"
+      },
+      "localState": "upstream",
+      "localCopies": [
+        {
+          "folderSha256": "1338878401b29fbb949a8998422ab50a15fd10e0941bff719f9b0ce01d3b6044",
+          "state": "upstream",
+          "commit": "bd6176a9b33ab72594ff82e6f34f17b085f25565",
+          "date": "2026-06-19T02:20:55+02:00"
+        },
+        {
+          "folderSha256": "27bfa6610b8202c0bb46b370f03acfe36b9154e944945bf442075592e36966f3",
+          "state": "upstream",
+          "commit": "bd6176a9b33ab72594ff82e6f34f17b085f25565",
+          "date": "2026-06-19T02:20:55+02:00"
+        }
+      ]
+    },
+    {
       "name": "postgres-patterns",
       "category": "code",
       "description": "PostgreSQL 쿼리·인덱스 패턴",
       "usedInPeriod": false,
       "level": "link",
       "source": {
-        "repo": "affaan-m/everything-claude-code",
-        "url": "https://github.com/affaan-m/everything-claude-code",
+        "repo": "affaan-m/ECC",
+        "url": "https://github.com/affaan-m/ECC",
         "pinnedCommit": "db7f2a6fd5b013d56ec0ba0cfc547ba77baddbce",
         "pinnedPath": "skills/postgres-patterns/SKILL.md",
-        "pinnedUrl": "https://github.com/affaan-m/everything-claude-code/tree/db7f2a6fd5b013d56ec0ba0cfc547ba77baddbce/skills/postgres-patterns",
+        "pinnedUrl": "https://github.com/affaan-m/ECC/tree/db7f2a6fd5b013d56ec0ba0cfc547ba77baddbce/skills/postgres-patterns",
         "license": "MIT",
         "pinBasis": "local-copy-matches-this-commit"
       },
@@ -3030,7 +3297,14 @@
         "pinnedPath": "skills/pptx/SKILL.md",
         "pinnedUrl": "https://github.com/anthropics/skills/tree/c82f95bc9d46711013adb11f692bcd915f559ce0/skills/pptx",
         "license": "표기 없음",
-        "pinBasis": "head-at-check-time"
+        "pinBasis": "head-at-check-time",
+        "folderLicenses": [
+          {
+            "file": "LICENSE.txt",
+            "license": "Apache-2.0",
+            "url": "https://github.com/anthropics/skills/blob/c82f95bc9d46711013adb11f692bcd915f559ce0/skills/pptx/LICENSE.txt"
+          }
+        ]
       },
       "localState": "modified",
       "localCopies": [
@@ -3256,6 +3530,37 @@
           "state": "upstream",
           "commit": "40d8bcd0b31b35351830cd9772423038304c5c78",
           "date": "2026-08-31T21:09:42+02:00"
+        }
+      ]
+    },
+    {
+      "name": "r3f-best-practices",
+      "category": "code",
+      "description": "React Three Fiber 생태계 모범 사례",
+      "usedInPeriod": false,
+      "level": "link",
+      "source": {
+        "repo": "emalorenzo/three-agent-skills",
+        "url": "https://github.com/emalorenzo/three-agent-skills",
+        "pinnedCommit": "f950f95ae3b13581546e6d6d8b2f88a08eb3e577",
+        "pinnedPath": "skills/r3f-best-practices/SKILL.md",
+        "pinnedUrl": "https://github.com/emalorenzo/three-agent-skills/tree/f950f95ae3b13581546e6d6d8b2f88a08eb3e577/skills/r3f-best-practices",
+        "license": "표기 없음",
+        "pinBasis": "local-copy-matches-this-commit"
+      },
+      "localState": "upstream",
+      "localCopies": [
+        {
+          "folderSha256": "daafc4bbd940ba8714236744d73ba51123417269e41f4c3595a6d64fb365c232",
+          "state": "upstream",
+          "commit": "f950f95ae3b13581546e6d6d8b2f88a08eb3e577",
+          "date": "2026-01-28T12:55:12-03:00"
+        },
+        {
+          "folderSha256": "b66df7d104018a1feeeaf722b1e58a54e6e7f4c4d133a8c343de4c5f17f0f46f",
+          "state": "upstream",
+          "commit": "f950f95ae3b13581546e6d6d8b2f88a08eb3e577",
+          "date": "2026-01-28T12:55:12-03:00"
         }
       ]
     },
@@ -3576,11 +3881,11 @@
       "usedInPeriod": false,
       "level": "link",
       "source": {
-        "repo": "affaan-m/everything-claude-code",
-        "url": "https://github.com/affaan-m/everything-claude-code",
+        "repo": "affaan-m/ECC",
+        "url": "https://github.com/affaan-m/ECC",
         "pinnedCommit": "db7f2a6fd5b013d56ec0ba0cfc547ba77baddbce",
         "pinnedPath": "skills/react-patterns/SKILL.md",
-        "pinnedUrl": "https://github.com/affaan-m/everything-claude-code/tree/db7f2a6fd5b013d56ec0ba0cfc547ba77baddbce/skills/react-patterns",
+        "pinnedUrl": "https://github.com/affaan-m/ECC/tree/db7f2a6fd5b013d56ec0ba0cfc547ba77baddbce/skills/react-patterns",
         "license": "MIT",
         "pinBasis": "local-copy-matches-this-commit"
       },
@@ -3826,11 +4131,11 @@
       "usedInPeriod": false,
       "level": "link",
       "source": {
-        "repo": "emilkowalski/skill",
-        "url": "https://github.com/emilkowalski/skill",
+        "repo": "emilkowalski/skills",
+        "url": "https://github.com/emilkowalski/skills",
         "pinnedCommit": "86cf9f7d91c6de0215cbb2e36fccfe6c8127a841",
         "pinnedPath": "skills/review-animations/SKILL.md",
-        "pinnedUrl": "https://github.com/emilkowalski/skill/tree/86cf9f7d91c6de0215cbb2e36fccfe6c8127a841/skills/review-animations",
+        "pinnedUrl": "https://github.com/emilkowalski/skills/tree/86cf9f7d91c6de0215cbb2e36fccfe6c8127a841/skills/review-animations",
         "license": "MIT",
         "pinBasis": "local-copy-matches-this-commit"
       },
@@ -3847,6 +4152,37 @@
           "state": "upstream",
           "commit": "86cf9f7d91c6de0215cbb2e36fccfe6c8127a841",
           "date": "2026-07-21T12:44:04+02:00"
+        }
+      ]
+    },
+    {
+      "name": "rootnode-repo-hygiene",
+      "category": "code",
+      "description": "Codex 저장소 위생 점검",
+      "usedInPeriod": false,
+      "level": "link",
+      "source": {
+        "repo": "drayline/rootnode-skills",
+        "url": "https://github.com/drayline/rootnode-skills",
+        "pinnedCommit": "60fee80e91db69f758722b16889d2241a0cb5cd8",
+        "pinnedPath": "rootnode-repo-hygiene/SKILL.md",
+        "pinnedUrl": "https://github.com/drayline/rootnode-skills/tree/60fee80e91db69f758722b16889d2241a0cb5cd8/rootnode-repo-hygiene",
+        "license": "Apache-2.0 (루트 LICENSE 본문, GitHub 판별 Other)",
+        "pinBasis": "local-copy-matches-this-commit"
+      },
+      "localState": "upstream",
+      "localCopies": [
+        {
+          "folderSha256": "6b3eab6529acbd67d32a72fd6702ed284c74e803565c1d76e036089bd23f55e9",
+          "state": "upstream",
+          "commit": "60fee80e91db69f758722b16889d2241a0cb5cd8",
+          "date": "2026-07-25T15:11:22-07:00"
+        },
+        {
+          "folderSha256": "17507dea8f1aab15979529d8be4c208cf5103e84586d2ae292df719b7f975cf2",
+          "state": "upstream",
+          "commit": "60fee80e91db69f758722b16889d2241a0cb5cd8",
+          "date": "2026-07-25T15:11:22-07:00"
         }
       ]
     },
@@ -4140,7 +4476,14 @@
         "pinnedPath": "skills/skill-creator/SKILL.md",
         "pinnedUrl": "https://github.com/anthropics/skills/tree/b0cbd3df1533b396d281a6886d5132f623393a9c/skills/skill-creator",
         "license": "표기 없음",
-        "pinBasis": "local-copy-matches-this-commit"
+        "pinBasis": "local-copy-matches-this-commit",
+        "folderLicenses": [
+          {
+            "file": "LICENSE.txt",
+            "license": "Apache-2.0",
+            "url": "https://github.com/anthropics/skills/blob/b0cbd3df1533b396d281a6886d5132f623393a9c/skills/skill-creator/LICENSE.txt"
+          }
+        ]
       },
       "localState": "mixed",
       "localCopies": [
@@ -4183,7 +4526,14 @@
         "pinnedPath": "skills/.system/skill-installer/SKILL.md",
         "pinnedUrl": "https://github.com/openai/skills/tree/49f948faa9258a0c61caceaf225e179651397431/skills/.system/skill-installer",
         "license": "표기 없음",
-        "pinBasis": "head-at-check-time"
+        "pinBasis": "head-at-check-time",
+        "folderLicenses": [
+          {
+            "file": "LICENSE.txt",
+            "license": "Apache-2.0",
+            "url": "https://github.com/openai/skills/blob/49f948faa9258a0c61caceaf225e179651397431/skills/.system/skill-installer/LICENSE.txt"
+          }
+        ]
       },
       "localState": "modified",
       "localCopies": [
@@ -4722,7 +5072,14 @@
         "pinnedPath": ".claude/skills/ui-styling/SKILL.md",
         "pinnedUrl": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/tree/232f201dfa3ec3d74af5dff80ec61eb8144c7507/.claude/skills/ui-styling",
         "license": "MIT",
-        "pinBasis": "local-copy-matches-this-commit"
+        "pinBasis": "local-copy-matches-this-commit",
+        "folderLicenses": [
+          {
+            "file": "LICENSE.txt",
+            "license": "Apache-2.0",
+            "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/blob/232f201dfa3ec3d74af5dff80ec61eb8144c7507/.claude/skills/ui-styling/LICENSE.txt"
+          }
+        ]
       },
       "localState": "upstream",
       "localCopies": [
@@ -5373,7 +5730,14 @@
         "pinnedPath": "skills/xlsx/SKILL.md",
         "pinnedUrl": "https://github.com/anthropics/skills/tree/1780c5e5a552fd4d1c9d6a7b0cab26b0c2bef064/skills/xlsx",
         "license": "표기 없음",
-        "pinBasis": "local-copy-matches-this-commit"
+        "pinBasis": "local-copy-matches-this-commit",
+        "folderLicenses": [
+          {
+            "file": "LICENSE.txt",
+            "license": "Apache-2.0",
+            "url": "https://github.com/anthropics/skills/blob/1780c5e5a552fd4d1c9d6a7b0cab26b0c2bef064/skills/xlsx/LICENSE.txt"
+          }
+        ]
       },
       "localState": "mixed",
       "localCopies": [
