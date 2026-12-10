@@ -4,7 +4,7 @@
 
 ## 이번 판 (2차 보강판, 2026-12-07 확인)
 
-- 스킬 187개: 원본 링크와 고정 커밋이 있는 스킬 168개, 제품 내장 스킬 19개.
+- 스킬 189개: 원본 링크와 고정 커밋이 있는 스킬 170개, 제품 내장 스킬 19개.
 - 스킬 파일은 넣지 않았습니다. 원본 저장소의 고정 커밋 링크에서 받으세요.
 - 출처를 아직 확정하지 못한 스킬과 공개하지 않는 내부 스킬은 싣지 않았습니다. 출처가 확인되는 대로 다음 판에 추가합니다.
 
@@ -14,7 +14,7 @@
 |---|---|---|
 | [디자인](design/README.md) | 화면 설계·시각 품질·애니메이션·디자인 시스템 | 32 |
 | [보안(방어)](security/README.md) | 점검·강화·위협 모델 등 방어 목적의 스킬만 싣습니다 | 7 |
-| [코드](code/README.md) | 구현·디버깅·테스트·리뷰·3D 프런트엔드 | 60 |
+| [코드](code/README.md) | 구현·디버깅·테스트·리뷰·3D 프런트엔드 | 62 |
 | [클라우드](cloud/README.md) | Cloudflare 외 클라우드·데이터베이스 서비스 | 2 |
 | [Cloudflare](cloudflare/README.md) | Workers·Durable Objects·Wrangler 등 Cloudflare 전용 | 6 |
 | [자동화](automation/README.md) | 에이전트 운영·작업 분배·봇 템플릿·스킬 관리 | 42 |
@@ -33,6 +33,8 @@
 | 모바일 앱 화면을 설계한다 | [`appllama-app-design-skill`](design/README.md) | 웹 페이지 작업 |
 | 디자인 시스템을 문서로 정리한다 | [`design-system`](design/README.md), [`design-md`](design/README.md) | 한 화면짜리 작업 |
 | 3D 장면을 만든다 | [`react-three-fiber`](code/README.md), [`r3f-fundamentals`](code/README.md) | 3D가 꼭 필요하지 않은 화면, 저사양 기기가 주 사용자일 때 |
+| 에이전트가 만든 화면을 앱에서 그린다 | [`a2ui`](code/README.md) | 사람이 직접 짜는 일반 화면 |
+| 배포된 앱·바이너리를 분석한다 | [`reverse-engineer-anything`](code/README.md) | 소스 저장소 전체가 있어 일반 도구로 분석할 수 있을 때 |
 | 버그 원인을 모른다 | [`systematic-debugging`](code/README.md), [`diagnosing-bugs`](code/README.md) | 원인이 분명한 한 줄 수정 |
 | 기능을 구현한다 | [`test-driven-development`](code/README.md), [`tdd`](code/README.md), [`executing-plans`](code/README.md) | 질문에 답하려고 만드는 버리는 시제품(prototype) |
 | 완료라고 말하기 직전이다 | [`verification-before-completion`](code/README.md) | 검증할 산출물이 없는 질의응답 |

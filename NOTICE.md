@@ -13,6 +13,7 @@
 | [Manavarya09/design-extract](https://github.com/Manavarya09/design-extract) | MIT | 1 |
 | [Nutlope/hallmark](https://github.com/Nutlope/hallmark) | MIT | 1 |
 | [Yeachan-Heo/oh-my-claudecode](https://github.com/Yeachan-Heo/oh-my-claudecode) | MIT | 1 |
+| [a2ui-project/a2ui](https://github.com/a2ui-project/a2ui) | Apache-2.0 | 1 |
 | [affaan-m/ECC](https://github.com/affaan-m/ECC) | MIT | 6 |
 | [albertzhangz10/design-system-skill](https://github.com/albertzhangz10/design-system-skill) | MIT | 1 |
 | [alchaincyf/huashu-design](https://github.com/alchaincyf/huashu-design) | MIT | 1 |
@@ -29,6 +30,7 @@
 | [google-labs-code/stitch-skills](https://github.com/google-labs-code/stitch-skills) | Apache-2.0 | 1 |
 | [jkf87/hwpx-skill](https://github.com/jkf87/hwpx-skill) | 표기 없음 | 1 |
 | [mattpocock/skills](https://github.com/mattpocock/skills) | MIT | 41 |
+| [morluto/rea](https://github.com/morluto/rea) | MIT | 1 |
 | [multica-ai/andrej-karpathy-skills](https://github.com/multica-ai/andrej-karpathy-skills) | 표기 없음 | 1 |
 | [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | MIT | 5 |
 | [obra/superpowers](https://github.com/obra/superpowers) | MIT | 12 |
