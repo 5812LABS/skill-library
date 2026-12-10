@@ -7,6 +7,7 @@
 | 스킬 | 하는 일 | 원본(고정 커밋) | 라이선스 | 로컬 사본 | 체크섬(앞 12자) |
 |---|---|---|---|---|---|
 | `ci-failure-triage` ● | 일시적 실패와 실제 실패 구분(Orca 봇 템플릿) | [stablyai/orca@5e32221](https://github.com/stablyai/orca/blob/5e322219fdfa3daedfcf10c7f052fbf497588636/src/main/bots/bot-template-skills/ci-failure-triage.ts) | MIT | 비교하지 않음(원본이 앱 코드 안 템플릿) | 46e4d3e237ab |
+| `a2ui` | 에이전트가 보낸 화면 구성 데이터를 앱의 자체 컴포넌트로 그리는 A2UI 규격 사용 안내 | [a2ui-project/a2ui@fa3cc5e](https://github.com/a2ui-project/a2ui/tree/fa3cc5efafeca9870d6a6dbec3fb21b10817f792/skills/a2ui) | Apache-2.0 | 로컬 사본 없음 | - |
 | `agent-browser` | 에이전트용 브라우저 자동화 CLI 사용법 | [vercel-labs/agent-browser@bd93bf0](https://github.com/vercel-labs/agent-browser/tree/bd93bf0f820c027a50bf8c98f96d4e37a39c7e83/skills/agent-browser) | Apache-2.0 | 공개 버전 그대로 | e045497965e6 1e2dfe189ddd |
 | `api-design` | REST API 자원 이름·오류·버전 설계 패턴 | [affaan-m/ECC@db7f2a6](https://github.com/affaan-m/ECC/tree/db7f2a6fd5b013d56ec0ba0cfc547ba77baddbce/skills/api-design) | MIT | 공개 버전 그대로 | 98da4b7cf388 c2c22afc0dc8 |
 | `bug-reproduction` | 버그를 정확한 재현 단계로 확인(Orca 봇 템플릿) | [stablyai/orca@5e32221](https://github.com/stablyai/orca/blob/5e322219fdfa3daedfcf10c7f052fbf497588636/src/main/bots/bot-template-skills/bug-reproduction.ts) | MIT | 비교하지 않음(원본이 앱 코드 안 템플릿) | a10776bbc3cb |
@@ -53,6 +54,7 @@
 | `request-refactor-plan` | 작은 커밋 단위 리팩터 계획 | [mattpocock/skills@d1beb4f](https://github.com/mattpocock/skills/tree/d1beb4fe61574b3325ed96cd0d9a31966d31a02a/request-refactor-plan) | MIT | 공개 버전 그대로 | e50e9eb249db 0419f4efd4cd |
 | `requesting-code-review` | 작업을 마친 뒤 리뷰 요청 | [obra/superpowers@cfb6281](https://github.com/obra/superpowers/tree/cfb6281371ef2d2b7937b22eb475a11a9644ff87/skills/requesting-code-review) | MIT | 공개 버전 그대로 | 5926cfd6fbf0 4faed48d49ae |
 | `resolving-merge-conflicts` | 진행 중인 병합 충돌 해결 | [mattpocock/skills@81ddacb](https://github.com/mattpocock/skills/tree/81ddacb08b3878d07ac4fa2de60bd8a53bacba5b/skills/engineering/resolving-merge-conflicts) | MIT | 공개 버전 그대로 | a949ac0afc7a 4f185e9f6ce9 |
+| `reverse-engineer-anything` | 배포된 앱·바이너리를 REA 도구로 분석해 기능 설명·버전 비교·재구성 근거를 얻기 | [morluto/rea@734df3b](https://github.com/morluto/rea/tree/734df3b0a565945b9dc573f20de596a24c7f9561/.agents/skills/reverse-engineer-anything) | MIT | 로컬 사본 없음 | - |
 | `rootnode-repo-hygiene` | Codex 저장소 위생 점검 | [drayline/rootnode-skills@60fee80](https://github.com/drayline/rootnode-skills/tree/60fee80e91db69f758722b16889d2241a0cb5cd8/rootnode-repo-hygiene) | Apache-2.0 (루트 LICENSE 본문, GitHub 판별 Other) | 공개 버전 그대로 | 6b3eab6529ac 17507dea8f1a |
 | `scaffold-exercises` | 연습 문제 폴더 구조 만들기 | [mattpocock/skills@d1beb4f](https://github.com/mattpocock/skills/tree/d1beb4fe61574b3325ed96cd0d9a31966d31a02a/scaffold-exercises) | MIT | 공개 버전 그대로 | efbc3065f1e5 74f56d79b6b5 |
 | `setup-pre-commit` | Husky·lint-staged 커밋 전 검사 설정 | [mattpocock/skills@4458b65](https://github.com/mattpocock/skills/tree/4458b65ffca31dc80f975a179a4e9cfe43e1fa49/setup-pre-commit) | MIT | 공개 버전 그대로 | d7ffc24fb9b0 dadb5fa0e33c |

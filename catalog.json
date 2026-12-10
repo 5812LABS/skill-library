@@ -4,6 +4,24 @@
   "filesIncluded": false,
   "skills": [
     {
+      "name": "a2ui",
+      "category": "code",
+      "description": "에이전트가 보낸 화면 구성 데이터를 앱의 자체 컴포넌트로 그리는 A2UI 규격 사용 안내",
+      "usedInPeriod": false,
+      "level": "link",
+      "source": {
+        "repo": "a2ui-project/a2ui",
+        "url": "https://github.com/a2ui-project/a2ui",
+        "pinnedCommit": "fa3cc5efafeca9870d6a6dbec3fb21b10817f792",
+        "pinnedPath": "skills/a2ui/SKILL.md",
+        "pinnedUrl": "https://github.com/a2ui-project/a2ui/tree/fa3cc5efafeca9870d6a6dbec3fb21b10817f792/skills/a2ui",
+        "license": "Apache-2.0",
+        "pinBasis": "head-at-check-time"
+      },
+      "localState": "unknown",
+      "localCopies": []
+    },
+    {
       "name": "orca-cli",
       "category": "automation",
       "description": "Orca 워크트리·터미널·자동화 CLI 사용",
@@ -95,6 +113,24 @@
           "date": "2026-07-21T12:44:04+02:00"
         }
       ]
+    },
+    {
+      "name": "reverse-engineer-anything",
+      "category": "code",
+      "description": "배포된 앱·바이너리를 REA 도구로 분석해 기능 설명·버전 비교·재구성 근거를 얻기",
+      "usedInPeriod": false,
+      "level": "link",
+      "source": {
+        "repo": "morluto/rea",
+        "url": "https://github.com/morluto/rea",
+        "pinnedCommit": "734df3b0a565945b9dc573f20de596a24c7f9561",
+        "pinnedPath": ".agents/skills/reverse-engineer-anything/SKILL.md",
+        "pinnedUrl": "https://github.com/morluto/rea/tree/734df3b0a565945b9dc573f20de596a24c7f9561/.agents/skills/reverse-engineer-anything",
+        "license": "MIT",
+        "pinBasis": "head-at-check-time"
+      },
+      "localState": "unknown",
+      "localCopies": []
     },
     {
       "name": "web-design-guidelines",
