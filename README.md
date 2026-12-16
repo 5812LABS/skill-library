@@ -20,12 +20,15 @@
 | [자동화](automation/README.md) | 에이전트 운영·작업 분배·봇 템플릿·스킬 관리 | 42 |
 | [기타](other/README.md) | 기획·문서·글쓰기·교육·마케팅 | 38 |
 
+스킬 외에 5812 LABS가 직접 쓴 문서도 있습니다. 모든 디자인 작업에서 먼저 읽는 [디자인 작업 지침](design/WORKFLOW.md)과 채점 전에 돌리는 [기계 점검 도구](design/tools/slop-check.mjs)입니다.
+
 전체 목록은 [catalog.json](catalog.json)에, 원본 저장소와 라이선스는 [NOTICE.md](NOTICE.md)에 있습니다.
 
 ## 상황별로 고르기
 
 | 상황 | 스킬 | 쓰지 않을 때 |
 |---|---|---|
+| 웹·앱 화면을 만들거나 고친다(모든 디자인 작업) | 먼저 [5812 LABS 디자인 작업 지침](design/WORKFLOW.md)을 읽고 그 순서(기획 → 구조 → 방향 → 제작 → 문구 → 채점 → 보완)를 따른다. 아래 디자인 스킬은 그 안에서 쓴다 | 화면과 문구를 건드리지 않는 작업 |
 | 새 화면이나 랜딩 시안을 처음 만든다 | [`frontend-design`](design/README.md), [`hallmark`](design/README.md), [`design-taste-frontend`](design/README.md) | 기존 화면의 일부만 고칠 때 |
 | 이미 있는 사이트를 개편한다 | [`redesign-existing-projects`](design/README.md), [`impeccable`](design/README.md) | 문구·숫자만 바꾸는 단순 수정 |
 | UI 코드가 지침에 맞는지 본다 | [`web-design-guidelines`](design/README.md), [`prism-audit`](code/README.md) | 아직 디자인 방향이 정해지지 않았을 때 |
