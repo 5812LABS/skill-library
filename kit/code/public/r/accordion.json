@@ -1,0 +1,24 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "accordion",
+  "type": "registry:ui",
+  "title": "accordion",
+  "description": "5812 UI KIT · components/accordion.tsx",
+  "author": "5812 LABS",
+  "dependencies": [
+    "@base-ui/react@1.9.0",
+    "lucide-react@1.93.0"
+  ],
+  "registryDependencies": [
+    "http://localhost:4812/r/cn.json",
+    "http://localhost:4812/r/kit-foundation.json"
+  ],
+  "files": [
+    {
+      "path": "src/kit/components/accordion.tsx",
+      "type": "registry:ui",
+      "target": "~/src/kit/components/accordion.tsx",
+      "content": "import type { ReactNode } from \"react\";\nimport { Accordion as Base } from \"@base-ui/react/accordion\";\nimport { ChevronDown } from \"lucide-react\";\nimport { cn } from \"../lib/cn\";\n\n/**\n * Accordion: 접고 펼치는 목록(FAQ, 약관 세부, 결제 요약). 헤드리스 층은 Base UI.\n * - 기본은 하나만 열림. multiple 이면 여러 개\n * - 높이 변화는 --accordion-panel-height 로 transition(300ms in-out). 움직임 줄이기면 바로 열린다\n * - 머리글 단계(h2~h4)는 놓이는 자리에 맞게 headingLevel 로 정한다\n * - 닫힌 내용도 브라우저 찾기(Ctrl+F)로 찾을 수 있게 hiddenUntilFound\n */\nexport type AccordionItem = { id: string; title: ReactNode; content: ReactNode };\n\nexport function Accordion({\n  items,\n  multiple,\n  defaultOpen,\n  headingLevel = 3,\n  className,\n}: {\n  items: AccordionItem[];\n  multiple?: boolean;\n  defaultOpen?: string[];\n  headingLevel?: 2 | 3 | 4;\n  className?: string;\n}) {\n  const H = `h${headingLevel}` as const;\n  return (\n    <Base.Root multiple={multiple} defaultValue={defaultOpen} hiddenUntilFound className={cn(\"divide-y divide-border border-y border-border\", className)}>\n      {items.map((it) => (\n        <Base.Item key={it.id} value={it.id}>\n          <Base.Header render={<H className=\"m-0\" />}>\n            <Base.Trigger className=\"group flex min-h-14 w-full items-center gap-3 py-3 text-left text-title-sm text-fg-heading outline-none focus-visible:outline-2 focus-visible:outline-ring\">\n              <span className=\"flex-1\">{it.title}</span>\n              <ChevronDown\n                aria-hidden=\"true\"\n                className=\"size-5 shrink-0 text-fg-muted transition-transform duration-moderate ease-in-out group-data-[panel-open]:rotate-180 calm:transition-none\"\n              />\n            </Base.Trigger>\n          </Base.Header>\n          <Base.Panel\n            className={cn(\n              \"h-[var(--accordion-panel-height)] overflow-hidden text-body-md text-fg-muted\",\n              \"transition-[height] duration-moderate ease-in-out data-[starting-style]:h-0 data-[ending-style]:h-0 calm:transition-none\",\n            )}\n          >\n            <div className=\"pb-4 pr-8\">{it.content}</div>\n          </Base.Panel>\n        </Base.Item>\n      ))}\n    </Base.Root>\n  );\n}\n"
+    }
+  ]
+}

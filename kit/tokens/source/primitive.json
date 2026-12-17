@@ -1,0 +1,439 @@
+{
+  "$description": "원시 토큰. 화면 코드는 이 값을 직접 쓰지 않고 semantic 토큰을 쓴다. 색 단계는 CI 값({brand.*})을 기준점으로 두고 사이를 채웠다(채운 값은 '추정').",
+  "color": {
+    "indigo": {
+      "50": {
+        "$value": "{brand.mist}",
+        "$description": "CI 밝은 배경"
+      },
+      "100": {
+        "$value": "#E9E9FB"
+      },
+      "200": {
+        "$value": "{brand.top}",
+        "$description": "CI 로고 윗면"
+      },
+      "300": {
+        "$value": "{brand.side}",
+        "$description": "CI 로고 옆면"
+      },
+      "400": {
+        "$value": "#8F91EA"
+      },
+      "500": {
+        "$value": "#6264C4"
+      },
+      "600": {
+        "$value": "#3E46A6"
+      },
+      "700": {
+        "$value": "#1E2A86"
+      },
+      "800": {
+        "$value": "{brand.front}",
+        "$description": "CI 로고 정면"
+      },
+      "900": {
+        "$value": "{brand.ink}",
+        "$description": "CI LABS 글자"
+      },
+      "950": {
+        "$value": "{brand.night}",
+        "$description": "CI 어두운 배경"
+      },
+      "$type": "color"
+    },
+    "gray": {
+      "0": {
+        "$value": "{brand.paper}"
+      },
+      "25": {
+        "$value": "#FAFAFD"
+      },
+      "50": {
+        "$value": "#F5F5FA"
+      },
+      "100": {
+        "$value": "#ECECF4"
+      },
+      "200": {
+        "$value": "#DEDFEC"
+      },
+      "300": {
+        "$value": "#C5C7DA"
+      },
+      "400": {
+        "$value": "#9C9EB8"
+      },
+      "500": {
+        "$value": "#66698F"
+      },
+      "600": {
+        "$value": "#4F5279"
+      },
+      "700": {
+        "$value": "#424671"
+      },
+      "800": {
+        "$value": "#2A2F5A"
+      },
+      "850": {
+        "$value": "#1F2550"
+      },
+      "900": {
+        "$value": "#171C49"
+      },
+      "925": {
+        "$value": "#121744"
+      },
+      "950": {
+        "$value": "{brand.night}"
+      },
+      "$type": "color",
+      "$description": "라벤더 빛이 도는 회색. 순수 회색 대신 브랜드 색온도를 유지한다."
+    },
+    "green": {
+      "50": {
+        "$value": "#ECF8F1"
+      },
+      "200": {
+        "$value": "#A9DFC1"
+      },
+      "400": {
+        "$value": "#4CC38A"
+      },
+      "600": {
+        "$value": "#0F7A4C"
+      },
+      "800": {
+        "$value": "#0A4F33"
+      },
+      "$type": "color"
+    },
+    "amber": {
+      "50": {
+        "$value": "#FFF6E5"
+      },
+      "200": {
+        "$value": "#FAD58C"
+      },
+      "400": {
+        "$value": "#F2B544"
+      },
+      "600": {
+        "$value": "#9A5B00"
+      },
+      "800": {
+        "$value": "#5E3700"
+      },
+      "$type": "color"
+    },
+    "red": {
+      "50": {
+        "$value": "#FDEEF0"
+      },
+      "200": {
+        "$value": "#F6B3BE"
+      },
+      "400": {
+        "$value": "#F27A8D"
+      },
+      "600": {
+        "$value": "#C21B3A"
+      },
+      "800": {
+        "$value": "#7D0F24"
+      },
+      "$type": "color"
+    },
+    "alpha": {
+      "$type": "color",
+      "night-8": {
+        "$value": "rgb(13 18 64 / 0.08)"
+      },
+      "night-16": {
+        "$value": "rgb(13 18 64 / 0.16)"
+      },
+      "night-48": {
+        "$value": "rgb(13 18 64 / 0.48)"
+      },
+      "night-64": {
+        "$value": "rgb(13 18 64 / 0.64)"
+      },
+      "white-8": {
+        "$value": "rgb(255 255 255 / 0.08)"
+      },
+      "white-12": {
+        "$value": "rgb(255 255 255 / 0.12)"
+      },
+      "black-56": {
+        "$value": "rgb(3 5 24 / 0.56)"
+      }
+    }
+  },
+  "font": {
+    "family": {
+      "$type": "fontFamily",
+      "sans": {
+        "$value": "{brand.font.sans}"
+      },
+      "mono": {
+        "$value": "{brand.font.mono}"
+      }
+    },
+    "weight": {
+      "$type": "fontWeight",
+      "regular": {
+        "$value": 400
+      },
+      "medium": {
+        "$value": 500
+      },
+      "semibold": {
+        "$value": 600
+      },
+      "bold": {
+        "$value": 700
+      },
+      "heavy": {
+        "$value": 800
+      }
+    }
+  },
+  "space": {
+    "$type": "dimension",
+    "$description": "4px 기준. Tailwind v4의 --spacing(0.25rem)과 같은 단위라 p-4 = 16px 그대로 맞는다. 이름 붙은 간격은 semantic 쪽에 둔다.",
+    "unit": {
+      "$value": "0.25rem"
+    }
+  },
+  "radius": {
+    "$type": "dimension",
+    "$description": "CI 로고가 각지므로 작게 시작한다. 둥근 정도가 크면 위계가 높은 바깥 그릇이다.",
+    "none": {
+      "$value": "0px"
+    },
+    "xs": {
+      "$value": "2px"
+    },
+    "sm": {
+      "$value": "4px"
+    },
+    "md": {
+      "$value": "6px"
+    },
+    "lg": {
+      "$value": "10px"
+    },
+    "xl": {
+      "$value": "14px"
+    },
+    "2xl": {
+      "$value": "20px"
+    },
+    "full": {
+      "$value": "9999px"
+    }
+  },
+  "depth": {
+    "1": {
+      "$value": "2px"
+    },
+    "2": {
+      "$value": "3px"
+    },
+    "3": {
+      "$value": "5px"
+    },
+    "4": {
+      "$value": "8px"
+    },
+    "$type": "dimension",
+    "$description": "블록 높이(CI 입체 로고의 면 두께). 그림자를 흐리지 않고 45도 방향으로 면을 쌓는다."
+  },
+  "duration": {
+    "$type": "duration",
+    "instant": {
+      "$value": "0ms"
+    },
+    "micro": {
+      "$value": "100ms",
+      "$description": "누름 반응, 색 바뀜"
+    },
+    "fast": {
+      "$value": "160ms",
+      "$description": "툴팁, 작은 팝오버, 체크"
+    },
+    "base": {
+      "$value": "220ms",
+      "$description": "드롭다운, 탭 표시줄, 토스트"
+    },
+    "moderate": {
+      "$value": "300ms",
+      "$description": "대화상자, 시트 열림(UI 상한)"
+    },
+    "slow": {
+      "$value": "420ms",
+      "$description": "화면 전환, 큰 레이아웃 이동"
+    },
+    "scenic": {
+      "$value": "700ms",
+      "$description": "랜딩·온보딩 연출 전용. 일반 UI 금지"
+    }
+  },
+  "stagger": {
+    "$type": "duration",
+    "$description": "차례 등장 간격. 30~80ms 안에서 쓴다(목록 항목이 많으면 전체 시간이 300ms 를 넘지 않게 줄인다)",
+    "word": {
+      "$value": "50ms",
+      "$description": "제목 단어"
+    },
+    "list": {
+      "$value": "40ms",
+      "$description": "목록 항목"
+    }
+  },
+  "easing": {
+    "$type": "cubicBezier",
+    "out": {
+      "$value": [
+        0.23,
+        1,
+        0.32,
+        1
+      ],
+      "$description": "들어오는 요소, 반응. 기본값"
+    },
+    "in-out": {
+      "$value": [
+        0.77,
+        0,
+        0.175,
+        1
+      ],
+      "$description": "화면 안에서 자리를 옮기는 요소"
+    },
+    "drawer": {
+      "$value": [
+        0.32,
+        0.72,
+        0,
+        1
+      ],
+      "$description": "시트·서랍"
+    },
+    "standard": {
+      "$value": [
+        0.2,
+        0,
+        0,
+        1
+      ],
+      "$description": "색·테두리 등 속성 변화"
+    },
+    "exit": {
+      "$value": [
+        0.4,
+        0,
+        0.6,
+        1
+      ],
+      "$description": "나가는 요소(짧게). ease-in은 쓰지 않는다"
+    },
+    "linear": {
+      "$value": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "$description": "진행 막대, 무한 회전"
+    }
+  },
+  "spring": {
+    "$type": "spring",
+    "$description": "Motion의 visualDuration/bounce 방식. 단위 초.",
+    "press": {
+      "$value": {
+        "visualDuration": 0.15,
+        "bounce": 0
+      }
+    },
+    "snappy": {
+      "$value": {
+        "visualDuration": 0.25,
+        "bounce": 0.1
+      }
+    },
+    "smooth": {
+      "$value": {
+        "visualDuration": 0.4,
+        "bounce": 0
+      }
+    },
+    "sheet": {
+      "$value": {
+        "visualDuration": 0.35,
+        "bounce": 0.05
+      }
+    },
+    "playful": {
+      "$value": {
+        "visualDuration": 0.5,
+        "bounce": 0.3
+      }
+    }
+  },
+  "breakpoint": {
+    "$type": "dimension",
+    "$description": "Tailwind v4 기본값과 같다(sm 40rem …). xs만 더했다. 창 크기 등급: compact < md, medium md~lg, expanded ≥ lg.",
+    "xs": {
+      "$value": "22.5rem"
+    },
+    "sm": {
+      "$value": "40rem"
+    },
+    "md": {
+      "$value": "48rem"
+    },
+    "lg": {
+      "$value": "64rem"
+    },
+    "xl": {
+      "$value": "80rem"
+    },
+    "2xl": {
+      "$value": "96rem"
+    }
+  },
+  "z": {
+    "$type": "number",
+    "base": {
+      "$value": 0
+    },
+    "raised": {
+      "$value": 10
+    },
+    "sticky": {
+      "$value": 100
+    },
+    "header": {
+      "$value": 200
+    },
+    "overlay": {
+      "$value": 300
+    },
+    "modal": {
+      "$value": 400
+    },
+    "popover": {
+      "$value": 500
+    },
+    "toast": {
+      "$value": 600
+    },
+    "tooltip": {
+      "$value": 700
+    }
+  }
+}

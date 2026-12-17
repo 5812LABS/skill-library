@@ -1,0 +1,25 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "combobox",
+  "type": "registry:ui",
+  "title": "combobox",
+  "description": "5812 UI KIT · components/combobox.tsx",
+  "author": "5812 LABS",
+  "dependencies": [
+    "@base-ui/react@1.9.0",
+    "lucide-react@1.93.0"
+  ],
+  "registryDependencies": [
+    "http://localhost:4812/r/cn.json",
+    "http://localhost:4812/r/form.json",
+    "http://localhost:4812/r/kit-foundation.json"
+  ],
+  "files": [
+    {
+      "path": "src/kit/components/combobox.tsx",
+      "type": "registry:ui",
+      "target": "~/src/kit/components/combobox.tsx",
+      "content": "import { useId, type ReactNode } from \"react\";\nimport { Combobox as Base } from \"@base-ui/react/combobox\";\nimport { Check, ChevronDown, X } from \"lucide-react\";\nimport { cn } from \"../lib/cn\";\nimport { control, controlBorder } from \"./form\";\n\n/**\n * Combobox: 긴 목록에서 글자를 쳐서 찾아 고른다(은행, 지역, 회사 등 수십 개 이상).\n * 5개 이하면 RadioCards, 20개 이하이고 찾을 필요가 없으면 Select 가 낫다.\n * 헤드리스 층은 Base UI: 걸러내기(한글 포함 contains), 화살표 이동, Enter 선택, Esc 닫기, ARIA 를 맡는다.\n * 라벨·힌트·오류는 KIT Field 와 같은 모양이다.\n */\nexport function Combobox({\n  label,\n  items,\n  value,\n  onValueChange,\n  placeholder,\n  hint,\n  error,\n  emptyText = \"맞는 항목이 없어요\",\n  name,\n  className,\n}: {\n  label: ReactNode;\n  items: string[];\n  value: string | null;\n  onValueChange: (v: string | null) => void;\n  placeholder?: string;\n  hint?: ReactNode;\n  error?: ReactNode;\n  emptyText?: string;\n  name?: string;\n  className?: string;\n}) {\n  const auto = useId();\n  const id = name ?? auto;\n  const hintId = hint ? `${id}-hint` : undefined;\n  const errId = error ? `${id}-err` : undefined;\n  return (\n    <div className={cn(\"flex flex-col gap-1.5\", className)}>\n      <label htmlFor={id} className=\"text-label-md text-fg\">\n        {label}\n      </label>\n      <Base.Root items={items} value={value} onValueChange={(v) => onValueChange((v as string | null) ?? null)}>\n        <div className=\"relative flex items-center\">\n          <Base.Input\n            id={id}\n            name={name}\n            placeholder={placeholder}\n            aria-describedby={[errId, hintId].filter(Boolean).join(\" \") || undefined}\n            aria-invalid={error ? true : undefined}\n            className={cn(control, \"h-12 pl-3.5 pr-20\", controlBorder(Boolean(error)))}\n          />\n          <div className=\"absolute right-1.5 flex items-center\">\n            {value && (\n              <Base.Clear aria-label=\"고른 값 지우기\" className=\"hit-area inline-flex size-9 items-center justify-center rounded-sm text-fg-muted state-layer\">\n                <X aria-hidden=\"true\" className=\"size-4\" />\n              </Base.Clear>\n            )}\n            <Base.Trigger aria-label=\"목록 열기\" className=\"hit-area inline-flex size-9 items-center justify-center rounded-sm text-fg-muted state-layer\">\n              <ChevronDown aria-hidden=\"true\" className=\"size-5\" />\n            </Base.Trigger>\n          </div>\n        </div>\n        <Base.Portal>\n          <Base.Positioner sideOffset={6} collisionPadding={12} className=\"z-popover\">\n            <Base.Popup\n              /* 높이 18.75rem = 위아래 여백 12px + 36px 항목 8개. 마지막 항목이 반쯤 잘려 뒤 글자와 겹쳐 보이지 않게 한다(넓은 화면) */\n              className={cn(\n                \"max-h-[min(18.75rem,var(--available-height))] w-[var(--anchor-width)] overflow-y-auto overscroll-contain rounded-lg bg-surface-raised py-1.5 text-fg shadow-float-2\",\n                \"origin-[var(--transform-origin)] transition-[opacity,transform] duration-fast ease-out data-[starting-style]:scale-[0.97] data-[starting-style]:opacity-0 data-[ending-style]:opacity-0 calm:data-[starting-style]:scale-100\",\n              )}\n            >\n              <Base.Empty className=\"px-4 py-3 text-body-sm text-fg-muted empty:hidden\">{emptyText}</Base.Empty>\n              <Base.List>\n                {(item: string) => (\n                  <Base.Item\n                    key={item}\n                    value={item}\n                    className=\"mx-1.5 flex min-h-11 cursor-default select-none items-center gap-2 rounded-sm px-3 text-body-md data-[highlighted]:bg-hover-layer md:min-h-9\"\n                  >\n                    <span className=\"flex-1\">{item}</span>\n                    <Base.ItemIndicator>\n                      <Check aria-hidden=\"true\" className=\"size-4 text-primary\" />\n                    </Base.ItemIndicator>\n                  </Base.Item>\n                )}\n              </Base.List>\n            </Base.Popup>\n          </Base.Positioner>\n        </Base.Portal>\n      </Base.Root>\n      {error ? (\n        <p id={errId} className=\"text-body-sm text-danger-text\">\n          {error}\n        </p>\n      ) : hint ? (\n        <p id={hintId} className=\"text-body-sm text-fg-muted\">\n          {hint}\n        </p>\n      ) : null}\n    </div>\n  );\n}\n"
+    }
+  ]
+}

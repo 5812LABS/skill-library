@@ -1,0 +1,598 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry.json",
+  "name": "5812-ui-kit",
+  "homepage": "https://5812labs.com",
+  "items": [
+    {
+      "name": "accordion",
+      "type": "registry:ui",
+      "title": "accordion",
+      "description": "5812 UI KIT · components/accordion.tsx",
+      "author": "5812 LABS",
+      "dependencies": [
+        "@base-ui/react@1.9.0",
+        "lucide-react@1.93.0"
+      ],
+      "registryDependencies": [
+        "http://localhost:4812/r/cn.json",
+        "http://localhost:4812/r/kit-foundation.json"
+      ],
+      "files": [
+        {
+          "path": "src/kit/components/accordion.tsx",
+          "type": "registry:ui",
+          "target": "~/src/kit/components/accordion.tsx"
+        }
+      ]
+    },
+    {
+      "name": "button",
+      "type": "registry:ui",
+      "title": "button",
+      "description": "5812 UI KIT · components/button.tsx",
+      "author": "5812 LABS",
+      "dependencies": [],
+      "registryDependencies": [
+        "http://localhost:4812/r/cn.json",
+        "http://localhost:4812/r/feedback.json",
+        "http://localhost:4812/r/kit-foundation.json"
+      ],
+      "files": [
+        {
+          "path": "src/kit/components/button.tsx",
+          "type": "registry:ui",
+          "target": "~/src/kit/components/button.tsx"
+        }
+      ]
+    },
+    {
+      "name": "combobox",
+      "type": "registry:ui",
+      "title": "combobox",
+      "description": "5812 UI KIT · components/combobox.tsx",
+      "author": "5812 LABS",
+      "dependencies": [
+        "@base-ui/react@1.9.0",
+        "lucide-react@1.93.0"
+      ],
+      "registryDependencies": [
+        "http://localhost:4812/r/cn.json",
+        "http://localhost:4812/r/form.json",
+        "http://localhost:4812/r/kit-foundation.json"
+      ],
+      "files": [
+        {
+          "path": "src/kit/components/combobox.tsx",
+          "type": "registry:ui",
+          "target": "~/src/kit/components/combobox.tsx"
+        }
+      ]
+    },
+    {
+      "name": "display",
+      "type": "registry:ui",
+      "title": "display",
+      "description": "5812 UI KIT · components/display.tsx",
+      "author": "5812 LABS",
+      "dependencies": [
+        "lucide-react@1.93.0"
+      ],
+      "registryDependencies": [
+        "http://localhost:4812/r/cn.json",
+        "http://localhost:4812/r/kit-foundation.json"
+      ],
+      "files": [
+        {
+          "path": "src/kit/components/display.tsx",
+          "type": "registry:ui",
+          "target": "~/src/kit/components/display.tsx"
+        }
+      ]
+    },
+    {
+      "name": "error-summary",
+      "type": "registry:ui",
+      "title": "error-summary",
+      "description": "5812 UI KIT · components/error-summary.tsx",
+      "author": "5812 LABS",
+      "dependencies": [
+        "lucide-react@1.93.0"
+      ],
+      "registryDependencies": [
+        "http://localhost:4812/r/kit-foundation.json"
+      ],
+      "files": [
+        {
+          "path": "src/kit/components/error-summary.tsx",
+          "type": "registry:ui",
+          "target": "~/src/kit/components/error-summary.tsx"
+        }
+      ]
+    },
+    {
+      "name": "feedback",
+      "type": "registry:ui",
+      "title": "feedback",
+      "description": "5812 UI KIT · components/feedback.tsx",
+      "author": "5812 LABS",
+      "dependencies": [
+        "lucide-react@1.93.0"
+      ],
+      "registryDependencies": [
+        "http://localhost:4812/r/cn.json",
+        "http://localhost:4812/r/kit-foundation.json"
+      ],
+      "files": [
+        {
+          "path": "src/kit/components/feedback.tsx",
+          "type": "registry:ui",
+          "target": "~/src/kit/components/feedback.tsx"
+        }
+      ]
+    },
+    {
+      "name": "floating",
+      "type": "registry:ui",
+      "title": "floating",
+      "description": "5812 UI KIT · components/floating.tsx",
+      "author": "5812 LABS",
+      "dependencies": [
+        "@base-ui/react@1.9.0",
+        "lucide-react@1.93.0"
+      ],
+      "registryDependencies": [
+        "http://localhost:4812/r/cn.json",
+        "http://localhost:4812/r/kit-foundation.json"
+      ],
+      "files": [
+        {
+          "path": "src/kit/components/floating.tsx",
+          "type": "registry:ui",
+          "target": "~/src/kit/components/floating.tsx"
+        }
+      ]
+    },
+    {
+      "name": "form",
+      "type": "registry:ui",
+      "title": "form",
+      "description": "5812 UI KIT · components/form.tsx",
+      "author": "5812 LABS",
+      "dependencies": [
+        "lucide-react@1.93.0"
+      ],
+      "registryDependencies": [
+        "http://localhost:4812/r/cn.json",
+        "http://localhost:4812/r/kit-foundation.json"
+      ],
+      "files": [
+        {
+          "path": "src/kit/components/form.tsx",
+          "type": "registry:ui",
+          "target": "~/src/kit/components/form.tsx"
+        }
+      ]
+    },
+    {
+      "name": "navigation",
+      "type": "registry:ui",
+      "title": "navigation",
+      "description": "5812 UI KIT · components/navigation.tsx",
+      "author": "5812 LABS",
+      "dependencies": [
+        "lucide-react@1.93.0",
+        "motion@15.0.3"
+      ],
+      "registryDependencies": [
+        "http://localhost:4812/r/cn.json",
+        "http://localhost:4812/r/kit-foundation.json",
+        "http://localhost:4812/r/motion.json"
+      ],
+      "files": [
+        {
+          "path": "src/kit/components/navigation.tsx",
+          "type": "registry:ui",
+          "target": "~/src/kit/components/navigation.tsx"
+        }
+      ]
+    },
+    {
+      "name": "overlay",
+      "type": "registry:ui",
+      "title": "overlay",
+      "description": "5812 UI KIT · components/overlay.tsx",
+      "author": "5812 LABS",
+      "dependencies": [
+        "lucide-react@1.93.0",
+        "motion@15.0.3"
+      ],
+      "registryDependencies": [
+        "http://localhost:4812/r/button.json",
+        "http://localhost:4812/r/cn.json",
+        "http://localhost:4812/r/kit-foundation.json",
+        "http://localhost:4812/r/motion.json"
+      ],
+      "files": [
+        {
+          "path": "src/kit/components/overlay.tsx",
+          "type": "registry:ui",
+          "target": "~/src/kit/components/overlay.tsx"
+        }
+      ]
+    },
+    {
+      "name": "shell",
+      "type": "registry:ui",
+      "title": "shell",
+      "description": "5812 UI KIT · components/shell.tsx",
+      "author": "5812 LABS",
+      "dependencies": [],
+      "registryDependencies": [
+        "http://localhost:4812/r/cn.json",
+        "http://localhost:4812/r/kit-foundation.json"
+      ],
+      "files": [
+        {
+          "path": "src/kit/components/shell.tsx",
+          "type": "registry:ui",
+          "target": "~/src/kit/components/shell.tsx"
+        }
+      ]
+    },
+    {
+      "name": "table",
+      "type": "registry:ui",
+      "title": "table",
+      "description": "5812 UI KIT · components/table.tsx",
+      "author": "5812 LABS",
+      "dependencies": [
+        "lucide-react@1.93.0"
+      ],
+      "registryDependencies": [
+        "http://localhost:4812/r/cn.json",
+        "http://localhost:4812/r/feedback.json",
+        "http://localhost:4812/r/kit-foundation.json"
+      ],
+      "files": [
+        {
+          "path": "src/kit/components/table.tsx",
+          "type": "registry:ui",
+          "target": "~/src/kit/components/table.tsx"
+        }
+      ]
+    },
+    {
+      "name": "cn",
+      "type": "registry:lib",
+      "title": "cn",
+      "description": "5812 UI KIT · lib/cn.ts",
+      "author": "5812 LABS",
+      "dependencies": [],
+      "registryDependencies": [
+        "http://localhost:4812/r/kit-foundation.json"
+      ],
+      "files": [
+        {
+          "path": "src/kit/lib/cn.ts",
+          "type": "registry:lib",
+          "target": "~/src/kit/lib/cn.ts"
+        }
+      ]
+    },
+    {
+      "name": "motion",
+      "type": "registry:lib",
+      "title": "motion",
+      "description": "5812 UI KIT · lib/motion.tsx",
+      "author": "5812 LABS",
+      "dependencies": [
+        "motion@15.0.3"
+      ],
+      "registryDependencies": [
+        "http://localhost:4812/r/kit-foundation.json"
+      ],
+      "files": [
+        {
+          "path": "src/kit/lib/motion.tsx",
+          "type": "registry:lib",
+          "target": "~/src/kit/lib/motion.tsx"
+        }
+      ]
+    },
+    {
+      "name": "theme",
+      "type": "registry:lib",
+      "title": "theme",
+      "description": "5812 UI KIT · lib/theme.ts",
+      "author": "5812 LABS",
+      "dependencies": [],
+      "registryDependencies": [
+        "http://localhost:4812/r/kit-foundation.json"
+      ],
+      "files": [
+        {
+          "path": "src/kit/lib/theme.ts",
+          "type": "registry:lib",
+          "target": "~/src/kit/lib/theme.ts"
+        }
+      ]
+    },
+    {
+      "name": "landing",
+      "type": "registry:component",
+      "title": "landing",
+      "description": "5812 UI KIT · motion/landing.tsx",
+      "author": "5812 LABS",
+      "dependencies": [
+        "@gsap/react@2.1.2",
+        "gsap@3.15.1"
+      ],
+      "registryDependencies": [
+        "http://localhost:4812/r/block-css.json",
+        "http://localhost:4812/r/block-field.json",
+        "http://localhost:4812/r/button.json",
+        "http://localhost:4812/r/kit-foundation.json",
+        "http://localhost:4812/r/motion.json",
+        "http://localhost:4812/r/static-blocks.json"
+      ],
+      "files": [
+        {
+          "path": "src/kit/motion/landing.tsx",
+          "type": "registry:component",
+          "target": "~/src/kit/motion/landing.tsx"
+        }
+      ]
+    },
+    {
+      "name": "auth",
+      "type": "registry:block",
+      "title": "auth",
+      "description": "5812 UI KIT · patterns/auth.tsx",
+      "author": "5812 LABS",
+      "dependencies": [
+        "lucide-react@1.93.0"
+      ],
+      "registryDependencies": [
+        "http://localhost:4812/r/button.json",
+        "http://localhost:4812/r/cn.json",
+        "http://localhost:4812/r/display.json",
+        "http://localhost:4812/r/error-summary.json",
+        "http://localhost:4812/r/feedback.json",
+        "http://localhost:4812/r/form.json",
+        "http://localhost:4812/r/kit-foundation.json",
+        "http://localhost:4812/r/navigation.json",
+        "http://localhost:4812/r/overlay.json"
+      ],
+      "files": [
+        {
+          "path": "src/kit/patterns/auth.tsx",
+          "type": "registry:block",
+          "target": "~/src/kit/patterns/auth.tsx"
+        }
+      ]
+    },
+    {
+      "name": "checkout",
+      "type": "registry:block",
+      "title": "checkout",
+      "description": "5812 UI KIT · patterns/checkout.tsx",
+      "author": "5812 LABS",
+      "dependencies": [
+        "lucide-react@1.93.0",
+        "motion@15.0.3"
+      ],
+      "registryDependencies": [
+        "http://localhost:4812/r/button.json",
+        "http://localhost:4812/r/cn.json",
+        "http://localhost:4812/r/display.json",
+        "http://localhost:4812/r/error-summary.json",
+        "http://localhost:4812/r/feedback.json",
+        "http://localhost:4812/r/form.json",
+        "http://localhost:4812/r/kit-foundation.json",
+        "http://localhost:4812/r/motion.json"
+      ],
+      "files": [
+        {
+          "path": "src/kit/patterns/checkout.tsx",
+          "type": "registry:block",
+          "target": "~/src/kit/patterns/checkout.tsx"
+        }
+      ]
+    },
+    {
+      "name": "onboarding",
+      "type": "registry:block",
+      "title": "onboarding",
+      "description": "5812 UI KIT · patterns/onboarding.tsx",
+      "author": "5812 LABS",
+      "dependencies": [
+        "lucide-react@1.93.0",
+        "motion@15.0.3"
+      ],
+      "registryDependencies": [
+        "http://localhost:4812/r/button.json",
+        "http://localhost:4812/r/cn.json",
+        "http://localhost:4812/r/kit-foundation.json",
+        "http://localhost:4812/r/motion.json"
+      ],
+      "files": [
+        {
+          "path": "src/kit/patterns/onboarding.tsx",
+          "type": "registry:block",
+          "target": "~/src/kit/patterns/onboarding.tsx"
+        }
+      ]
+    },
+    {
+      "name": "settings",
+      "type": "registry:block",
+      "title": "settings",
+      "description": "5812 UI KIT · patterns/settings.tsx",
+      "author": "5812 LABS",
+      "dependencies": [
+        "lucide-react@1.93.0"
+      ],
+      "registryDependencies": [
+        "http://localhost:4812/r/button.json",
+        "http://localhost:4812/r/display.json",
+        "http://localhost:4812/r/form.json",
+        "http://localhost:4812/r/kit-foundation.json",
+        "http://localhost:4812/r/motion.json",
+        "http://localhost:4812/r/navigation.json",
+        "http://localhost:4812/r/overlay.json",
+        "http://localhost:4812/r/theme.json"
+      ],
+      "files": [
+        {
+          "path": "src/kit/patterns/settings.tsx",
+          "type": "registry:block",
+          "target": "~/src/kit/patterns/settings.tsx"
+        }
+      ]
+    },
+    {
+      "name": "states",
+      "type": "registry:block",
+      "title": "states",
+      "description": "5812 UI KIT · patterns/states.tsx",
+      "author": "5812 LABS",
+      "dependencies": [
+        "lucide-react@1.93.0",
+        "motion@15.0.3"
+      ],
+      "registryDependencies": [
+        "http://localhost:4812/r/button.json",
+        "http://localhost:4812/r/cn.json",
+        "http://localhost:4812/r/feedback.json",
+        "http://localhost:4812/r/kit-foundation.json",
+        "http://localhost:4812/r/motion.json"
+      ],
+      "files": [
+        {
+          "path": "src/kit/patterns/states.tsx",
+          "type": "registry:block",
+          "target": "~/src/kit/patterns/states.tsx"
+        }
+      ]
+    },
+    {
+      "name": "work",
+      "type": "registry:block",
+      "title": "work",
+      "description": "5812 UI KIT · patterns/work.tsx",
+      "author": "5812 LABS",
+      "dependencies": [
+        "lucide-react@1.93.0"
+      ],
+      "registryDependencies": [
+        "http://localhost:4812/r/button.json",
+        "http://localhost:4812/r/cn.json",
+        "http://localhost:4812/r/display.json",
+        "http://localhost:4812/r/feedback.json",
+        "http://localhost:4812/r/form.json",
+        "http://localhost:4812/r/kit-foundation.json",
+        "http://localhost:4812/r/navigation.json",
+        "http://localhost:4812/r/overlay.json",
+        "http://localhost:4812/r/table.json"
+      ],
+      "files": [
+        {
+          "path": "src/kit/patterns/work.tsx",
+          "type": "registry:block",
+          "target": "~/src/kit/patterns/work.tsx"
+        }
+      ]
+    },
+    {
+      "name": "kit-foundation",
+      "type": "registry:style",
+      "title": "kit-foundation",
+      "description": "5812 UI KIT 기초: 토큰(CSS 변수·Tailwind v4 테마·TS 상수)과 기본 CSS(변형·유틸리티). 진입 CSS 에 tokens.css → tailwind-theme.css → kit.css 순서로 import 한다.",
+      "author": "5812 LABS",
+      "dependencies": [],
+      "registryDependencies": [],
+      "docs": "진입 CSS(예: src/index.css)에 @import \"tailwindcss\"; 다음 줄로 ./kit/tokens/tokens.css, ./kit/tokens/tailwind-theme.css, ./kit/styles/kit.css 를 차례로 import 하세요.",
+      "files": [
+        {
+          "path": "src/kit/styles/kit.css",
+          "type": "registry:file",
+          "target": "~/src/kit/styles/kit.css"
+        },
+        {
+          "path": "src/kit/tokens/tailwind-theme.css",
+          "type": "registry:file",
+          "target": "~/src/kit/tokens/tailwind-theme.css"
+        },
+        {
+          "path": "src/kit/tokens/tokens.css",
+          "type": "registry:file",
+          "target": "~/src/kit/tokens/tokens.css"
+        },
+        {
+          "path": "src/kit/tokens/tokens.ts",
+          "type": "registry:file",
+          "target": "~/src/kit/tokens/tokens.ts"
+        }
+      ]
+    },
+    {
+      "name": "block-css",
+      "type": "registry:component",
+      "title": "block-css",
+      "description": "5812 UI KIT · three/block-css.tsx",
+      "author": "5812 LABS",
+      "dependencies": [],
+      "registryDependencies": [
+        "http://localhost:4812/r/cn.json",
+        "http://localhost:4812/r/kit-foundation.json"
+      ],
+      "files": [
+        {
+          "path": "src/kit/three/block-css.tsx",
+          "type": "registry:component",
+          "target": "~/src/kit/three/block-css.tsx"
+        }
+      ]
+    },
+    {
+      "name": "block-field",
+      "type": "registry:component",
+      "title": "block-field",
+      "description": "5812 UI KIT · three/block-field.tsx",
+      "author": "5812 LABS",
+      "dependencies": [
+        "@react-three/drei@10.7.9",
+        "@react-three/fiber@9.8.2",
+        "three@0.187.0"
+      ],
+      "registryDependencies": [
+        "http://localhost:4812/r/kit-foundation.json"
+      ],
+      "files": [
+        {
+          "path": "src/kit/three/block-field.tsx",
+          "type": "registry:component",
+          "target": "~/src/kit/three/block-field.tsx"
+        }
+      ]
+    },
+    {
+      "name": "static-blocks",
+      "type": "registry:component",
+      "title": "static-blocks",
+      "description": "5812 UI KIT · three/static-blocks.tsx",
+      "author": "5812 LABS",
+      "dependencies": [],
+      "registryDependencies": [
+        "http://localhost:4812/r/kit-foundation.json"
+      ],
+      "files": [
+        {
+          "path": "src/kit/three/static-blocks.tsx",
+          "type": "registry:component",
+          "target": "~/src/kit/three/static-blocks.tsx"
+        }
+      ]
+    }
+  ]
+}

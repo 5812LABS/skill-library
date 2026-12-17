@@ -1,0 +1,21 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "shell",
+  "type": "registry:ui",
+  "title": "shell",
+  "description": "5812 UI KIT · components/shell.tsx",
+  "author": "5812 LABS",
+  "dependencies": [],
+  "registryDependencies": [
+    "http://localhost:4812/r/cn.json",
+    "http://localhost:4812/r/kit-foundation.json"
+  ],
+  "files": [
+    {
+      "path": "src/kit/components/shell.tsx",
+      "type": "registry:ui",
+      "target": "~/src/kit/components/shell.tsx",
+      "content": "import type { ReactNode } from \"react\";\nimport { cn } from \"../lib/cn\";\n\n/* ---------- SkipNav: 키보드 사용자가 머리 막대를 건너뛰어 본문으로 간다. 초점을 받을 때만 보인다 ---------- */\nexport function SkipNav({ target = \"main\", label = \"본문 바로가기\" }: { target?: string; label?: string }) {\n  return (\n    <a\n      href={`#${target}`}\n      className={cn(\n        \"sr-only z-tooltip rounded-md bg-surface-inverse px-4 py-3 text-label-lg text-fg-inverse\",\n        \"focus:not-sr-only focus:fixed focus:left-4 focus:top-[max(1rem,env(safe-area-inset-top))]\",\n      )}\n    >\n      {label}\n    </a>\n  );\n}\n\n/* ---------- AppShell: 앱 화면 뼈대 ----------\n * 웹을 감싸 앱으로 낼 때의 기본 틀. 높이는 100dvh, 안전 영역은 위·아래 막대가 책임진다.\n * - top: TopBar 같은 위 막대(TopBar 가 이미 pt-safe 를 가진다)\n * - bottom: BottomNav 또는 아래 고정 행동 막대. 막대가 없으면 본문 아래에 안전 영역 여백을 준다\n * - 결제·가입 같은 집중 흐름에서는 bottom 에 BottomNav 대신 그 흐름의 주요 버튼 하나만 둔다 */\nexport function AppShell({\n  top,\n  bottom,\n  children,\n  className,\n  mainClassName,\n  mainId = \"main\",\n}: {\n  top?: ReactNode;\n  bottom?: ReactNode;\n  children: ReactNode;\n  className?: string;\n  mainClassName?: string;\n  mainId?: string;\n}) {\n  return (\n    <div className={cn(\"flex min-h-dvh flex-col bg-canvas text-fg\", className)}>\n      <SkipNav target={mainId} />\n      {top ?? <div className=\"pt-safe\" />}\n      <main id={mainId} tabIndex={-1} className={cn(\"flex-1 px-safe focus-visible:outline-offset-[-3px]\", !bottom && \"pb-safe\", mainClassName)}>\n        {children}\n      </main>\n      {bottom && <div className=\"sticky bottom-0 z-sticky\">{bottom}</div>}\n    </div>\n  );\n}\n\n/** 아래 고정 행동 막대: 결제·저장처럼 흐름을 끝내는 주요 버튼 하나를 담는다 */\nexport function ActionBar({ children, className }: { children: ReactNode; className?: string }) {\n  return (\n    <div className={cn(\"border-t border-border bg-canvas px-4 pt-3 pb-safe-3 [@supports(backdrop-filter:blur(0))]:bg-canvas/90 [@supports(backdrop-filter:blur(0))]:backdrop-blur-md\", className)}>\n      {children}\n    </div>\n  );\n}\n"
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "block-css",
+  "type": "registry:component",
+  "title": "block-css",
+  "description": "5812 UI KIT · three/block-css.tsx",
+  "author": "5812 LABS",
+  "dependencies": [],
+  "registryDependencies": [
+    "http://localhost:4812/r/cn.json",
+    "http://localhost:4812/r/kit-foundation.json"
+  ],
+  "files": [
+    {
+      "path": "src/kit/three/block-css.tsx",
+      "type": "registry:component",
+      "target": "~/src/kit/three/block-css.tsx",
+      "content": "import { useEffect, useRef, type CSSProperties } from \"react\";\nimport { cn } from \"../lib/cn\";\n\n/**\n * 3D 장면의 가운데 단계: CSS 3D 블록 기둥(높이 5·8·1·2 칸).\n * - three.js 를 받지 않는다(약 244KB gzip 절약). 움직임 등급 lite, 그리고 WebGL 을 못 쓰거나 문맥을 잃었을 때 쓴다.\n * - 기둥마다 정면·윗면·옆면 세 면만 그리는 진짜 입체(transform-style: preserve-3d). 색은 테마 토큰을 그대로 쓴다.\n * - 스스로 움직이지 않는다. 마우스가 있는 기기에서만 포인터를 따라 아주 조금 기운다(transform 하나, 리렌더 없음).\n *   움직임 off 에서는 이 단계를 쓰지 않고 StaticBlocks(SVG)를 쓴다.\n */\nconst HEIGHTS = [5, 8, 1, 2];\n\nexport function BlockCss({ className, tilt = true }: { className?: string; tilt?: boolean }) {\n  const wrap = useRef<HTMLDivElement>(null);\n  const scene = useRef<HTMLDivElement>(null);\n\n  useEffect(() => {\n    const el = wrap.current, sc = scene.current;\n    if (!tilt || !el || !sc || !window.matchMedia(\"(hover: hover) and (pointer: fine)\").matches) return;\n    const move = (e: PointerEvent) => {\n      const r = el.getBoundingClientRect();\n      const x = (e.clientX - r.left) / r.width - 0.5;\n      const y = (e.clientY - r.top) / r.height - 0.5;\n      sc.style.setProperty(\"--tx\", `${(x * 8).toFixed(2)}deg`);\n      sc.style.setProperty(\"--ty\", `${(-y * 6).toFixed(2)}deg`);\n    };\n    const leave = () => {\n      sc.style.setProperty(\"--tx\", \"0deg\");\n      sc.style.setProperty(\"--ty\", \"0deg\");\n    };\n    el.addEventListener(\"pointermove\", move);\n    el.addEventListener(\"pointerleave\", leave);\n    return () => {\n      el.removeEventListener(\"pointermove\", move);\n      el.removeEventListener(\"pointerleave\", leave);\n    };\n  }, [tilt]);\n\n  return (\n    <div\n      ref={wrap}\n      role=\"img\"\n      aria-label=\"높이가 5, 8, 1, 2 칸인 블록 기둥 네 개\"\n      className={cn(\"grid place-items-center overflow-hidden [container-type:size]\", className)}\n    >\n      <div\n        ref={scene}\n        style={{ \"--u\": \"min(9cqmin, 3.25rem)\", \"--tx\": \"0deg\", \"--ty\": \"0deg\" } as CSSProperties}\n        className={cn(\n          \"relative flex items-end gap-[calc(var(--u)*0.35)] [transform-style:preserve-3d]\",\n          \"[transform:rotateX(calc(-14deg+var(--ty)))_rotateY(calc(-24deg+var(--tx)))]\",\n          \"transition-transform duration-moderate ease-out calm:transition-none\",\n        )}\n      >\n        {HEIGHTS.map((n, i) => (\n          <div\n            key={i}\n            aria-hidden=\"true\"\n            className=\"relative w-[var(--u)] [transform-style:preserve-3d]\"\n            style={{ height: `calc(var(--u) * ${n})` }}\n          >\n            {/* 정면: 칸마다 바탕색 줄을 그어 쌓은 블록으로 보이게 */}\n            <span\n              className=\"absolute inset-0 bg-primary [transform:translateZ(calc(var(--u)/2))]\"\n              style={{ backgroundImage: \"repeating-linear-gradient(to top, transparent 0 calc(var(--u) - 1px), var(--k-color-canvas) calc(var(--u) - 1px) var(--u))\" }}\n            />\n            {/* 옆면 */}\n            <span className=\"absolute inset-y-0 right-0 w-[var(--u)] origin-right bg-face [transform:translateZ(calc(var(--u)/2))_rotateY(-90deg)]\" />\n            {/* 윗면 */}\n            <span className=\"absolute inset-x-0 top-0 h-[var(--u)] origin-top bg-face-top [transform:translateZ(calc(var(--u)/2))_rotateX(-90deg)]\" />\n          </div>\n        ))}\n      </div>\n    </div>\n  );\n}\n\n/** WebGL 을 쓸 수 있는지(문맥을 한 번 만들어 보고 바로 버린다) */\nexport function webglAvailable() {\n  try {\n    const c = document.createElement(\"canvas\");\n    const gl = (c.getContext(\"webgl2\") || c.getContext(\"webgl\")) as WebGLRenderingContext | null;\n    gl?.getExtension(\"WEBGL_lose_context\")?.loseContext();\n    return Boolean(gl);\n  } catch {\n    return false;\n  }\n}\n"
+    }
+  ]
+}

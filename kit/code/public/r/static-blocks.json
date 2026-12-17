@@ -1,0 +1,20 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "static-blocks",
+  "type": "registry:component",
+  "title": "static-blocks",
+  "description": "5812 UI KIT · three/static-blocks.tsx",
+  "author": "5812 LABS",
+  "dependencies": [],
+  "registryDependencies": [
+    "http://localhost:4812/r/kit-foundation.json"
+  ],
+  "files": [
+    {
+      "path": "src/kit/three/static-blocks.tsx",
+      "type": "registry:component",
+      "target": "~/src/kit/three/static-blocks.tsx",
+      "content": "/**\n * 3D 장면의 정지 대체 그림(SVG). 움직임 끔·저사양·WebGL 불가·불러오는 동안 쓴다.\n * 3D 장면과 같은 구성: 높이 5·8·1·2 칸의 블록 기둥(5812). 면 색은 테마 토큰을 따른다.\n */\nconst heights = [5, 8, 1, 2];\nconst S = 22; // 칸 크기\nconst D = 9; // 깊이(45도)\n\nexport function StaticBlocks({ className }: { className?: string }) {\n  const w = heights.length * (S + 10) + D + 20;\n  const h = Math.max(...heights) * S + D + 20;\n  return (\n    <svg viewBox={`0 0 ${w} ${h}`} className={className} role=\"img\" aria-label=\"높이가 5, 8, 1, 2 칸인 블록 기둥 네 개\">\n      {heights.map((n, col) =>\n        Array.from({ length: n }, (_, row) => {\n          const x = 10 + col * (S + 10);\n          const y = h - 10 - (row + 1) * S;\n          return (\n            <g key={`${col}-${row}`}>\n              {row === n - 1 && <path d={`M${x} ${y} l${D} ${-D} h${S} l${-D} ${D} z`} fill=\"var(--k-color-face-top)\" />}\n              <path d={`M${x + S} ${y} l${D} ${-D} v${S} l${-D} ${D} z`} fill=\"var(--k-color-face)\" />\n              <rect x={x} y={y} width={S} height={S} fill=\"var(--k-color-primary)\" stroke=\"var(--k-color-canvas)\" strokeWidth=\"0.6\" />\n            </g>\n          );\n        }),\n      )}\n    </svg>\n  );\n}\n"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "onboarding",
+  "type": "registry:block",
+  "title": "onboarding",
+  "description": "5812 UI KIT · patterns/onboarding.tsx",
+  "author": "5812 LABS",
+  "dependencies": [
+    "lucide-react@1.93.0",
+    "motion@15.0.3"
+  ],
+  "registryDependencies": [
+    "http://localhost:4812/r/button.json",
+    "http://localhost:4812/r/cn.json",
+    "http://localhost:4812/r/kit-foundation.json",
+    "http://localhost:4812/r/motion.json"
+  ],
+  "files": [
+    {
+      "path": "src/kit/patterns/onboarding.tsx",
+      "type": "registry:block",
+      "target": "~/src/kit/patterns/onboarding.tsx",
+      "content": "import { useState, type ReactNode } from \"react\";\nimport { AnimatePresence, motion, type PanInfo } from \"motion/react\";\nimport { Bell, Search, Truck } from \"lucide-react\";\nimport { Button } from \"../components/button\";\nimport { cn } from \"../lib/cn\";\nimport { t, useMotionTier } from \"../lib/motion\";\n\n/**\n * 상황별 구성: 온보딩(처음 한 번)\n * - 3장 이하, 언제든 건너뛰기. 각 장은 한 가지 이득만 말한다\n * - 좌우로 밀어 넘기기(가벼운 튕김도 인정) + 버튼 + 키보드(←/→)\n * - 알림 권한 같은 요청은 온보딩 끝에 몰아서 묻지 않는다: 그 기능을 처음 쓸 때 묻는다\n */\ntype Slide = { icon: ReactNode; title: string; body: string };\nconst slides: Slide[] = [\n  { icon: <Search className=\"size-9\" aria-hidden=\"true\" />, title: \"찾는 물건을 바로 보여 드려요\", body: \"상품 이름 몇 글자만 입력해도 결과가 나와요. 최근에 찾은 말도 남겨 둬요.\" },\n  { icon: <Truck className=\"size-9\" aria-hidden=\"true\" />, title: \"주문한 물건이 어디쯤인지 알려 드려요\", body: \"출발, 도착, 결제 소식을 한곳에 모아요. 할 일이 있으면 그 자리에서 바로 처리해요.\" },\n  { icon: <Bell className=\"size-9\" aria-hidden=\"true\" />, title: \"중요한 소식만 알려 드려요\", body: \"알림은 필요한 순간에 한 번만 여쭤볼게요. 지금 켜지 않아도 돼요.\" },\n];\n\nexport function Onboarding({ onFinish }: { onFinish?: () => void }) {\n  const [[index, dir], setPage] = useState<[number, number]>([0, 0]);\n  const { tier } = useMotionTier();\n  const full = tier === \"full\";\n  const go = (d: number) => {\n    const n = index + d;\n    if (n < 0) return;\n    if (n >= slides.length) return onFinish?.();\n    setPage([n, d]);\n  };\n  const onDragEnd = (_: unknown, info: PanInfo) => {\n    if (info.offset.x < -60 || info.velocity.x < -400) go(1);\n    else if (info.offset.x > 60 || info.velocity.x > 400) go(-1);\n  };\n  const s = slides[index];\n  const last = index === slides.length - 1;\n\n  return (\n    <section\n      aria-roledescription=\"안내 슬라이드\"\n      aria-label=\"처음 사용 안내\"\n      onKeyDown={(e) => {\n        if (e.key === \"ArrowRight\") go(1);\n        if (e.key === \"ArrowLeft\") go(-1);\n      }}\n      className=\"mx-auto flex h-full min-h-[34rem] w-full max-w-sm flex-col\"\n    >\n      <div className=\"flex justify-end\">\n        <Button variant=\"ghost\" size=\"sm\" onClick={onFinish}>\n          건너뛰기\n        </Button>\n      </div>\n\n      <div className=\"relative flex flex-1 items-center overflow-hidden\">\n        <AnimatePresence initial={false} custom={dir} mode=\"popLayout\">\n          <motion.div\n            key={index}\n            custom={dir}\n            variants={{\n              enter: (d: number) => ({ x: full ? `${d * 40}%` : 0, opacity: 0 }),\n              center: { x: 0, opacity: 1 },\n              exit: (d: number) => ({ x: full ? `${d * -40}%` : 0, opacity: 0 }),\n            }}\n            initial=\"enter\"\n            animate=\"center\"\n            exit=\"exit\"\n            transition={{ x: t.smooth, opacity: t.fade }}\n            drag={full ? \"x\" : false}\n            dragConstraints={{ left: 0, right: 0 }}\n            dragElastic={0.4}\n            onDragEnd={onDragEnd}\n            className=\"flex w-full touch-pan-y flex-col items-center px-4 text-center\"\n            role=\"group\"\n            aria-roledescription=\"슬라이드\"\n            aria-label={`${index + 1} / ${slides.length}`}\n          >\n            <span className=\"mb-10 grid size-28 place-items-center rounded-xl bg-primary text-primary-fg depth-4\">{s.icon}</span>\n            <h2 className=\"text-headline-md\">{s.title}</h2>\n            <p className=\"mt-3 text-body-md text-fg-muted\">{s.body}</p>\n          </motion.div>\n        </AnimatePresence>\n      </div>\n\n      {/* 쪽 표시: 장식이 아니라 위치 정보라 스크린 리더에도 알린다 */}\n      <div className=\"mb-6 mt-8 flex justify-center gap-2\" aria-hidden=\"true\">\n        {slides.map((_, i) => (\n          <span key={i} className={cn(\"h-1.5 rounded-full transition-[width,background-color] duration-base ease-out\", i === index ? \"w-6 bg-primary\" : \"w-1.5 bg-gray-300 dark:bg-gray-700\")} />\n        ))}\n      </div>\n      <p className=\"sr-only\" aria-live=\"polite\">\n        {slides.length}장 중 {index + 1}장\n      </p>\n\n      <div className=\"flex gap-2 pb-safe\">\n        {index > 0 && (\n          <Button variant=\"secondary\" size=\"lg\" onClick={() => go(-1)}>\n            이전\n          </Button>\n        )}\n        <Button size=\"lg\" block onClick={() => go(1)}>\n          {last ? \"시작하기\" : \"다음\"}\n        </Button>\n      </div>\n    </section>\n  );\n}\n"
+    }
+  ]
+}

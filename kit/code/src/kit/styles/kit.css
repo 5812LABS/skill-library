@@ -1,0 +1,247 @@
+/*
+  5812 UI KIT 기본 층. 앱의 진입 CSS 에서 이 순서로 불러온다:
+    @import "tailwindcss";
+    @import "./kit/tokens/tokens.css";
+    @import "./kit/tokens/tailwind-theme.css";
+    @import "./kit/styles/kit.css";
+*/
+
+/* ---------- 변형(variant) ---------- */
+
+/* dark: data-theme="dark" 이거나, data-theme 이 없고 시스템이 어두울 때 */
+@custom-variant dark {
+  &:where([data-theme="dark"], [data-theme="dark"] *) {
+    @slot;
+  }
+  @media (prefers-color-scheme: dark) {
+    &:where(:root:not([data-theme]), :root:not([data-theme]) *) {
+      @slot;
+    }
+  }
+}
+
+/* calm: 움직임을 줄여야 할 때(시스템 설정, 또는 KIT 움직임 등급 lite/off).
+   이동·확대 같은 변형을 끄고 색·투명도 변화만 남길 때 쓴다. */
+@custom-variant calm {
+  &:where([data-motion="off"] *, [data-motion="lite"] *) {
+    @slot;
+  }
+  @media (prefers-reduced-motion: reduce) {
+    &:where(:root:not([data-motion="full"]) *) {
+      @slot;
+    }
+  }
+}
+
+/* hover: 마우스처럼 정밀한 포인터가 있을 때만(터치에서 눌린 뒤 hover 가 남지 않게). 5812 디자인 작업 지침 4장 */
+@custom-variant hover {
+  @media (hover: hover) and (pointer: fine) {
+    &:hover {
+      @slot;
+    }
+  }
+}
+
+/* ---------- 기본 ---------- */
+@layer base {
+  html {
+    font-family: var(--k-font-family-sans);
+    background: var(--k-color-canvas);
+    color: var(--k-color-fg);
+    -webkit-text-size-adjust: 100%;
+    text-size-adjust: 100%;
+    -webkit-font-smoothing: antialiased;
+    font-feature-settings: "ss06";
+    /* 한글은 어절 단위로 줄을 바꾼다. 긴 영문·주소는 넘치지 않게 끊는다 */
+    word-break: keep-all;
+    overflow-wrap: anywhere;
+  }
+  body {
+    min-height: 100dvh;
+    -webkit-tap-highlight-color: transparent;
+    font-size: var(--k-text-body-md);
+    line-height: var(--k-text-body-md-lh);
+  }
+  h1, h2, h3, h4 {
+    color: var(--k-color-fg-heading);
+    text-wrap: balance;
+  }
+  p {
+    text-wrap: pretty;
+  }
+  ::selection {
+    background: var(--k-color-selection);
+  }
+  :focus-visible {
+    outline: var(--k-focus-width) solid var(--k-color-ring);
+    outline-offset: var(--k-focus-offset);
+  }
+  /* 입력칸 글자 16px 미만이면 iOS 가 화면을 확대한다 */
+  input, select, textarea {
+    font-size: max(16px, 1em);
+  }
+  [hidden] {
+    display: none !important;
+  }
+}
+
+/* ---------- 고대비 설정: 흐린 글자와 옅은 테두리를 진하게, 초점 고리를 굵게 ---------- */
+@media (prefers-contrast: more) {
+  :root,
+  [data-theme] {
+    --k-color-fg-muted: var(--k-color-fg);
+    --k-color-fg-subtle: var(--k-color-fg);
+    --k-color-border: var(--k-color-border-strong);
+    --k-color-border-control: var(--k-color-fg);
+  }
+  :focus-visible {
+    outline-width: 3px;
+    outline-offset: 3px;
+  }
+}
+
+/* ---------- 투명도 줄이기 설정: 반투명 흐림 막대를 불투명하게 ---------- */
+@media (prefers-reduced-transparency: reduce) {
+  [class*="backdrop-blur"] {
+    backdrop-filter: none !important;
+    background-color: var(--k-color-canvas) !important;
+  }
+}
+
+/* 움직임 끔(off): 모든 전환·키프레임을 사실상 0으로. 진행 표시는 컴포넌트가 따로 대체한다 */
+[data-motion="off"] *,
+[data-motion="off"] *::before,
+[data-motion="off"] *::after {
+  animation-duration: 1ms !important;
+  animation-iteration-count: 1 !important;
+  transition-duration: 1ms !important;
+  scroll-behavior: auto !important;
+}
+
+/* ---------- 키프레임(이름은 k- 로 시작) ---------- */
+@keyframes k-spin {
+  to { transform: rotate(360deg); }
+}
+@keyframes k-breathe {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.35; }
+}
+@keyframes k-shimmer {
+  from { background-position: 150% 0; }
+  to { background-position: -50% 0; }
+}
+@keyframes k-indeterminate {
+  from { transform: translateX(-100%); }
+  to { transform: translateX(300%); }
+}
+
+/* ---------- KIT 유틸리티 ---------- */
+
+/* 안전 영역: 앱 웹뷰의 노치·홈 표시줄을 피한다. 숫자는 추가 간격(spacing 단위) */
+@utility pt-safe {
+  padding-top: env(safe-area-inset-top, 0px);
+}
+@utility pb-safe {
+  padding-bottom: env(safe-area-inset-bottom, 0px);
+}
+@utility pb-safe-* {
+  padding-bottom: calc(env(safe-area-inset-bottom, 0px) + --spacing(--value(integer)));
+}
+@utility pt-safe-* {
+  padding-top: calc(env(safe-area-inset-top, 0px) + --spacing(--value(integer)));
+}
+@utility px-safe {
+  padding-left: max(env(safe-area-inset-left, 0px), var(--k-layout-gutter));
+  padding-right: max(env(safe-area-inset-right, 0px), var(--k-layout-gutter));
+}
+@utility bottom-safe {
+  bottom: env(safe-area-inset-bottom, 0px);
+}
+
+/* 터치 대상: 눈에 보이는 크기가 작아도 누르는 범위는 44px 이상 */
+@utility hit-area {
+  position: relative;
+  &::before {
+    content: "";
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    width: max(100%, var(--k-control-touch-min));
+    height: max(100%, var(--k-control-touch-min));
+    transform: translate(-50%, -50%);
+  }
+}
+
+/* 블록 높이: CI 입체 로고처럼 면을 45도로 쌓는다. 누르면 면 속으로 들어간다 */
+@utility depth-1 {
+  --k-depth: var(--k-depth-1);
+  box-shadow: var(--k-depth-shadow-1);
+}
+@utility depth-2 {
+  --k-depth: var(--k-depth-2);
+  box-shadow: var(--k-depth-shadow-2);
+}
+@utility depth-3 {
+  --k-depth: var(--k-depth-3);
+  box-shadow: var(--k-depth-shadow-3);
+}
+@utility depth-4 {
+  --k-depth: var(--k-depth-4);
+  box-shadow: var(--k-depth-shadow-4);
+}
+/* 블록을 누를 수 있게: block-N 과 함께 쓴다 */
+@utility depth-press {
+  transition-property: transform, box-shadow, background-color, color;
+  transition-duration: var(--k-duration-micro);
+  transition-timing-function: var(--k-easing-out);
+  &:active:not(:disabled, [aria-disabled="true"]) {
+    transform: translate(var(--k-depth), calc(var(--k-depth) * -1));
+    box-shadow: none;
+  }
+}
+
+/* 모서리 깎기: CI 의 45도 모서리. 장식용 그릇에만(clip-path 는 초점 고리·그림자도 자른다) */
+@utility chamfer {
+  --k-chamfer: 10px;
+  clip-path: polygon(var(--k-chamfer) 0, 100% 0, 100% calc(100% - var(--k-chamfer)), calc(100% - var(--k-chamfer)) 100%, 0 100%, 0 var(--k-chamfer));
+}
+@utility chamfer-sm {
+  --k-chamfer: 6px;
+  clip-path: polygon(var(--k-chamfer) 0, 100% 0, 100% calc(100% - var(--k-chamfer)), calc(100% - var(--k-chamfer)) 100%, 0 100%, 0 var(--k-chamfer));
+}
+
+/* 상태 층: 채움 색을 바꾸지 않고 위에 얇은 층을 덮어 호버·누름을 표시 */
+@utility state-layer {
+  position: relative;
+  isolation: isolate;
+  &::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    border-radius: inherit;
+    background: transparent;
+    transition: background-color var(--k-duration-micro) var(--k-easing-standard);
+    pointer-events: none;
+  }
+  @media (hover: hover) and (pointer: fine) {
+    &:hover:not(:disabled)::after {
+      background: var(--k-color-hover-layer);
+    }
+  }
+  &:active:not(:disabled)::after {
+    background: var(--k-color-pressed-layer);
+  }
+}
+
+@utility scrollbar-none {
+  scrollbar-width: none;
+  &::-webkit-scrollbar {
+    display: none;
+  }
+}
+
+/* 숫자 정렬: 가격·통계 */
+@utility nums {
+  font-variant-numeric: tabular-nums;
+  font-feature-settings: "tnum";
+}

@@ -1,0 +1,40 @@
+{
+  "name": "5812-ui-kit-preview",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "description": "5812 UI KIT (Claude 안) 미리보기 앱. 실제 KIT 소스는 src/kit/ 이다.",
+  "scripts": {
+    "tokens": "node ../tokens/build.mjs && node ../tokens/check-contrast.mjs",
+    "dev": "vite",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "build": "npm run tokens && npm run typecheck && npm run registry && vite build",
+    "preview": "vite preview --port 4812 --strictPort",
+    "registry": "node scripts/build-registry.mjs && node scripts/check-registry.mjs",
+    "shots": "node scripts/screenshots.mjs",
+    "test": "node scripts/test.mjs"
+  },
+  "dependencies": {
+    "@base-ui/react": "1.9.0",
+    "@gsap/react": "2.1.2",
+    "@react-three/drei": "10.7.9",
+    "@react-three/fiber": "9.8.2",
+    "gsap": "3.15.1",
+    "lucide-react": "1.93.0",
+    "motion": "15.0.3",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "three": "0.187.0"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "4.3.5",
+    "@types/react": "19.3.4",
+    "@types/react-dom": "19.2.3",
+    "@types/three": "0.187.0",
+    "@vitejs/plugin-react": "6.3.1",
+    "playwright-core": "1.66.0",
+    "tailwindcss": "4.3.5",
+    "typescript": "7.0.2",
+    "vite": "8.4.4"
+  }
+}

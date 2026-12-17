@@ -1,0 +1,20 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "cn",
+  "type": "registry:lib",
+  "title": "cn",
+  "description": "5812 UI KIT · lib/cn.ts",
+  "author": "5812 LABS",
+  "dependencies": [],
+  "registryDependencies": [
+    "http://localhost:4812/r/kit-foundation.json"
+  ],
+  "files": [
+    {
+      "path": "src/kit/lib/cn.ts",
+      "type": "registry:lib",
+      "target": "~/src/kit/lib/cn.ts",
+      "content": "/** 클래스 이름 잇기. 거짓 값은 건너뛴다. (tailwind-merge 를 쓰지 않는 이유: SYSTEM.md 6장) */\nexport function cn(...parts: Array<string | false | null | undefined | 0>): string {\n  return parts.filter(Boolean).join(\" \");\n}\n"
+    }
+  ]
+}

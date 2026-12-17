@@ -1,0 +1,4109 @@
+{
+  "$description": "5812 UI KIT → Figma 변수. tokens/build.mjs 가 만든다(직접 고치지 않음). valuesByMode 는 Figma Plugin API 의 setValueForMode 에 넣는 값(색은 0~1 RGBA, 별칭은 VARIABLE_ALIAS), resolvedValuesByMode 는 사람이 확인하는 값(hex·px). scopes 가 빈 변수는 선택 목록에서 숨긴다(원시 값은 의미 변수를 거쳐 쓴다).",
+  "format": "5812-figma-variables/1",
+  "units": "px (1rem = 16px)",
+  "collections": [
+    {
+      "name": "5812/Brand",
+      "modes": [
+        "Value"
+      ],
+      "variables": [
+        {
+          "name": "brand/front",
+          "resolvedType": "COLOR",
+          "scopes": [],
+          "valuesByMode": {
+            "Value": {
+              "r": 0.0745,
+              "g": 0.1373,
+              "b": 0.4196,
+              "a": 1
+            }
+          },
+          "resolvedValuesByMode": {
+            "Value": "#13236B"
+          },
+          "codeSyntax": {
+            "WEB": "var(--k-brand-front)"
+          },
+          "hiddenFromPublishing": true
+        },
+        {
+          "name": "brand/top",
+          "resolvedType": "COLOR",
+          "scopes": [],
+          "valuesByMode": {
+            "Value": {
+              "r": 0.8745,
+              "g": 0.8745,
+              "b": 1,
+              "a": 1
+            }
+          },
+          "resolvedValuesByMode": {
+            "Value": "#DFDFFF"
+          },
+          "codeSyntax": {
+            "WEB": "var(--k-brand-top)"
+          },
+          "hiddenFromPublishing": true
+        },
+        {
+          "name": "brand/side",
+          "resolvedType": "COLOR",
+          "scopes": [],
+          "valuesByMode": {
+            "Value": {
+              "r": 0.7294,
+              "g": 0.7333,
+              "b": 1,
+              "a": 1
+            }
+          },
+          "resolvedValuesByMode": {
+            "Value": "#BABBFF"
+          },
+          "codeSyntax": {
+            "WEB": "var(--k-brand-side)"
+          },
+          "hiddenFromPublishing": true
+        },
+        {
+          "name": "brand/ink",
+          "resolvedType": "COLOR",
+          "scopes": [],
+          "valuesByMode": {
+            "Value": {
+              "r": 0,
+              "g": 0.0627,
+              "b": 0.3569,
+              "a": 1
+            }
+          },
+          "resolvedValuesByMode": {
+            "Value": "#00105B"
+          },
+          "codeSyntax": {
+            "WEB": "var(--k-brand-ink)"
+          },
+          "hiddenFromPublishing": true
+        },
+        {
+          "name": "brand/paper",
+          "resolvedType": "COLOR",
+          "scopes": [],
+          "valuesByMode": {
+            "Value": {
+              "r": 1,
+              "g": 1,
+              "b": 1,
+              "a": 1
+            }
+          },
+          "resolvedValuesByMode": {
+            "Value": "#FFFFFF"
+          },
+          "codeSyntax": {
+            "WEB": "var(--k-brand-paper)"
+          },
+          "hiddenFromPublishing": true
+        },
+        {
+          "name": "brand/mist",
+          "resolvedType": "COLOR",
+          "scopes": [],
+          "valuesByMode": {
+            "Value": {
+              "r": 0.9529,
+              "g": 0.949,
+              "b": 0.9804,
+              "a": 1
+            }
+          },
+          "resolvedValuesByMode": {
+            "Value": "#F3F2FA"
+          },
+          "codeSyntax": {
+            "WEB": "var(--k-brand-mist)"
+          },
+          "hiddenFromPublishing": true
+        },
+        {
+          "name": "brand/night",
+          "resolvedType": "COLOR",
+          "scopes": [],
+          "valuesByMode": {
+            "Value": {
+              "r": 0.051,
+              "g": 0.0706,
+              "b": 0.251,
+              "a": 1
+            }
+          },
+          "resolvedValuesByMode": {
+            "Value": "#0D1240"
+          },
+          "codeSyntax": {
+            "WEB": "var(--k-brand-night)"
+          },
+          "hiddenFromPublishing": true
+        },
+        {
+          "name": "brand/font/sans",
+          "resolvedType": "STRING",
+          "scopes": [
+            "FONT_FAMILY"
+          ],
+          "valuesByMode": {
+            "Value": "Pretendard Variable"
+          },
+          "resolvedValuesByMode": {
+            "Value": "Pretendard Variable"
+          },
+          "codeSyntax": {
+            "WEB": "var(--k-font-family-sans)"
+          }
+        },
+        {
+          "name": "brand/font/mono",
+          "resolvedType": "STRING",
+          "scopes": [
+            "FONT_FAMILY"
+          ],
+          "valuesByMode": {
+            "Value": "ui-monospace"
+          },
+          "resolvedValuesByMode": {
+            "Value": "ui-monospace"
+          },
+          "codeSyntax": {
+            "WEB": "var(--k-font-family-sans)"
+          }
+        }
+      ]
+    },
+    {
+      "name": "5812/Primitive",
+      "modes": [
+        "Value"
+      ],
+      "variables": [
+        {
+          "name": "color/indigo/50",
+          "resolvedType": "COLOR",
+          "scopes": [],
+          "valuesByMode": {
+            "Value": {
+              "type": "VARIABLE_ALIAS",
+              "collection": "5812/Brand",
+              "name": "brand/mist"
+            }
+          },
+          "resolvedValuesByMode": {
+            "Value": "#F3F2FA"
+          },
+          "codeSyntax": {
+            "WEB": "var(--k-color-indigo-50)"
+          },
+          "hiddenFromPublishing": true
+        },
+        {
+          "name": "color/indigo/100",
+          "resolvedType": "COLOR",
+          "scopes": [],
+          "valuesByMode": {
+            "Value": {
+              "r": 0.9137,
+              "g": 0.9137,
+              "b": 0.9843,
+              "a": 1
+            }
+          },
+          "resolvedValuesByMode": {
+            "Value": "#E9E9FB"
+          },
+          "codeSyntax": {
+            "WEB": "var(--k-color-indigo-100)"
+          },
+          "hiddenFromPublishing": true
+        },
+        {
+          "name": "color/indigo/200",
+          "resolvedType": "COLOR",
+          "scopes": [],
+          "valuesByMode": {
+            "Value": {
+              "type": "VARIABLE_ALIAS",
+              "collection": "5812/Brand",
+              "name": "brand/top"
+            }
+          },
+          "resolvedValuesByMode": {
+            "Value": "#DFDFFF"
+          },
+          "codeSyntax": {
+            "WEB": "var(--k-color-indigo-200)"
+          },
+          "hiddenFromPublishing": true
+        },
+        {
+          "name": "color/indigo/300",
+          "resolvedType": "COLOR",
+          "scopes": [],
+          "valuesByMode": {
+            "Value": {
+              "type": "VARIABLE_ALIAS",
+              "collection": "5812/Brand",
+              "name": "brand/side"
+            }
+          },
+          "resolvedValuesByMode": {
+            "Value": "#BABBFF"
+          },
+          "codeSyntax": {
+            "WEB": "var(--k-color-indigo-300)"
+          },
+          "hiddenFromPublishing": true
+        },
+        {
+          "name": "color/indigo/400",
+          "resolvedType": "COLOR",
+          "scopes": [],
+          "valuesByMode": {
+            "Value": {
+              "r": 0.5608,
+              "g": 0.5686,
+              "b": 0.9176,
+              "a": 1
+            }
+          },
+          "resolvedValuesByMode": {
+            "Value": "#8F91EA"
+          },
+          "codeSyntax": {
+            "WEB": "var(--k-color-indigo-400)"
+          },
+          "hiddenFromPublishing": true
+        },
+        {
+          "name": "color/indigo/500",
+          "resolvedType": "COLOR",
+          "scopes": [],
+          "valuesByMode": {
+            "Value": {
+              "r": 0.3843,
+              "g": 0.3922,
+              "b": 0.7686,
+              "a": 1
+            }
+          },
+          "resolvedValuesByMode": {
+            "Value": "#6264C4"
+          },
+          "codeSyntax": {
+            "WEB": "var(--k-color-indigo-500)"
+          },
+          "hiddenFromPublishing": true
+        },
+        {
+          "name": "color/indigo/600",
+          "resolvedType": "COLOR",
+          "scopes": [],
+          "valuesByMode": {
+            "Value": {
+              "r": 0.2431,
+              "g": 0.2745,
+              "b": 0.651,
+              "a": 1
+            }
+          },
+          "resolvedValuesByMode": {
+            "Value": "#3E46A6"
+          },
+          "codeSyntax": {
+            "WEB": "var(--k-color-indigo-600)"
+          },
+          "hiddenFromPublishing": true
+        },
+        {
+          "name": "color/indigo/700",
+          "resolvedType": "COLOR",
+          "scopes": [],
+          "valuesByMode": {
+            "Value": {
+              "r": 0.1176,
+              "g": 0.1647,
+              "b": 0.5255,
+              "a": 1
+            }
+          },
+          "resolvedValuesByMode": {
+            "Value": "#1E2A86"
+          },
+          "codeSyntax": {
+            "WEB": "var(--k-color-indigo-700)"
+          },
+          "hiddenFromPublishing": true
+        },
+        {
+          "name": "color/indigo/800",
+          "resolvedType": "COLOR",
+          "scopes": [],
+          "valuesByMode": {
+            "Value": {
+              "type": "VARIABLE_ALIAS",
+              "collection": "5812/Brand",
+              "name": "brand/front"
+            }
+          },
+          "resolvedValuesByMode": {
+            "Value": "#13236B"
+          },
+          "codeSyntax": {
+            "WEB": "var(--k-color-indigo-800)"
+          },
+          "hiddenFromPublishing": true
+        },
+        {
+          "name": "color/indigo/900",
+          "resolvedType": "COLOR",
+          "scopes": [],
+          "valuesByMode": {
+            "Value": {
+              "type": "VARIABLE_ALIAS",
+              "collection": "5812/Brand",
+              "name": "brand/ink"
+            }
+          },
+          "resolvedValuesByMode": {
+            "Value": "#00105B"
+          },
+          "codeSyntax": {
+            "WEB": "var(--k-color-indigo-900)"
+          },
+          "hiddenFromPublishing": true
+        },
+        {
+          "name": "color/indigo/950",
+          "resolvedType": "COLOR",
+          "scopes": [],
+          "valuesByMode": {
+            "Value": {
+              "type": "VARIABLE_ALIAS",
+              "collection": "5812/Brand",
+              "name": "brand/night"
+            }
+          },
+          "resolvedValuesByMode": {
+            "Value": "#0D1240"
+          },
+          "codeSyntax": {
+            "WEB": "var(--k-color-indigo-950)"
+          },
+          "hiddenFromPublishing": true
+        },
+        {
+          "name": "color/gray/0",
+          "resolvedType": "COLOR",
+          "scopes": [],
+          "valuesByMode": {
+            "Value": {
+              "type": "VARIABLE_ALIAS",
+              "collection": "5812/Brand",
+              "name": "brand/paper"
+            }
+          },
+          "resolvedValuesByMode": {
+            "Value": "#FFFFFF"
+          },
+          "codeSyntax": {
+            "WEB": "var(--k-color-gray-0)"
+          },
+          "hiddenFromPublishing": true
+        },
+        {
+          "name": "color/gray/25",
+          "resolvedType": "COLOR",
+          "scopes": [],
+          "valuesByMode": {
+            "Value": {
+              "r": 0.9804,
+              "g": 0.9804,
+              "b": 0.9922,
+              "a": 1
+            }
+          },
+          "resolvedValuesByMode": {
+            "Value": "#FAFAFD"
+          },
+          "codeSyntax": {
+            "WEB": "var(--k-color-gray-25)"
+          },
+          "hiddenFromPublishing": true
+        },
+        {
+          "name": "color/gray/50",
+          "resolvedType": "COLOR",
+          "scopes": [],
+          "valuesByMode": {
+            "Value": {
+              "r": 0.9608,
+              "g": 0.9608,
+              "b": 0.9804,
+              "a": 1
+            }
+          },
+          "resolvedValuesByMode": {
+            "Value": "#F5F5FA"
+          },
+          "codeSyntax": {
+            "WEB": "var(--k-color-gray-50)"
+          },
+          "hiddenFromPublishing": true
+        },
+        {
+          "name": "color/gray/100",
+          "resolvedType": "COLOR",
+          "scopes": [],
+          "valuesByMode": {
+            "Value": {
+              "r": 0.9255,
+              "g": 0.9255,
+              "b": 0.9569,
+              "a": 1
+            }
+          },
+          "resolvedValuesByMode": {
+            "Value": "#ECECF4"
+          },
+          "codeSyntax": {
+            "WEB": "var(--k-color-gray-100)"
+          },
+          "hiddenFromPublishing": true
+        },
+        {
+          "name": "color/gray/200",
+          "resolvedType": "COLOR",
+          "scopes": [],
+          "valuesByMode": {
+            "Value": {
+              "r": 0.8706,
+              "g": 0.8745,
+              "b": 0.9255,
+              "a": 1
+            }
+          },
+          "resolvedValuesByMode": {
+            "Value": "#DEDFEC"
+          },
+          "codeSyntax": {
+            "WEB": "var(--k-color-gray-200)"
+          },
+          "hiddenFromPublishing": true
+        },
+        {
+          "name": "color/gray/300",
+          "resolvedType": "COLOR",
+          "scopes": [],
+          "valuesByMode": {
+            "Value": {
+              "r": 0.7725,
+              "g": 0.7804,
+              "b": 0.8549,
+              "a": 1
+            }
+          },
+          "resolvedValuesByMode": {
+            "Value": "#C5C7DA"
+          },
+          "codeSyntax": {
+            "WEB": "var(--k-color-gray-300)"
+          },
+          "hiddenFromPublishing": true
+        },
+        {
+          "name": "color/gray/400",
+          "resolvedType": "COLOR",
+          "scopes": [],
+          "valuesByMode": {
+            "Value": {
+              "r": 0.6118,
+              "g": 0.6196,
+              "b": 0.7216,
+              "a": 1
+            }
+          },
+          "resolvedValuesByMode": {
+            "Value": "#9C9EB8"
+          },
+          "codeSyntax": {
+            "WEB": "var(--k-color-gray-400)"
+          },
+          "hiddenFromPublishing": true
+        },
+        {
+          "name": "color/gray/500",
+          "resolvedType": "COLOR",
+          "scopes": [],
+          "valuesByMode": {
+            "Value": {
+              "r": 0.4,
+              "g": 0.4118,
+              "b": 0.5608,
+              "a": 1
+            }
+          },
+          "resolvedValuesByMode": {
+            "Value": "#66698F"
+          },
+          "codeSyntax": {
+            "WEB": "var(--k-color-gray-500)"
+          },
+          "hiddenFromPublishing": true
+        },
+        {
+          "name": "color/gray/600",
+          "resolvedType": "COLOR",
+          "scopes": [],
+          "valuesByMode": {
+            "Value": {
+              "r": 0.3098,
+              "g": 0.3216,
+              "b": 0.4745,
+              "a": 1
+            }
+          },
+          "resolvedValuesByMode": {
+            "Value": "#4F5279"
+          },
+          "codeSyntax": {
+            "WEB": "var(--k-color-gray-600)"
+          },
+          "hiddenFromPublishing": true
+        },
+        {
+          "name": "color/gray/700",
+          "resolvedType": "COLOR",
+          "scopes": [],
+          "valuesByMode": {
+            "Value": {
+              "r": 0.2588,
+              "g": 0.2745,
+              "b": 0.4431,
+              "a": 1
+            }
+          },
+          "resolvedValuesByMode": {
+            "Value": "#424671"
+          },
+          "codeSyntax": {
+            "WEB": "var(--k-color-gray-700)"
+          },
+          "hiddenFromPublishing": true
+        },
+        {
+          "name": "color/gray/800",
+          "resolvedType": "COLOR",
+          "scopes": [],
+          "valuesByMode": {
+            "Value": {
+              "r": 0.1647,
+              "g": 0.1843,
+              "b": 0.3529,
+              "a": 1
+            }
+          },
+          "resolvedValuesByMode": {
+            "Value": "#2A2F5A"
+          },
+          "codeSyntax": {
+            "WEB": "var(--k-color-gray-800)"
+          },
+          "hiddenFromPublishing": true
+        },
+        {
+          "name": "color/gray/850",
+          "resolvedType": "COLOR",
+          "scopes": [],
+          "valuesByMode": {
+            "Value": {
+              "r": 0.1216,
+              "g": 0.1451,
+              "b": 0.3137,
+              "a": 1
+            }
+          },
+          "resolvedValuesByMode": {
+            "Value": "#1F2550"
+          },
+          "codeSyntax": {
+            "WEB": "var(--k-color-gray-850)"
+          },
+          "hiddenFromPublishing": true
+        },
+        {
+          "name": "color/gray/900",
+          "resolvedType": "COLOR",
+          "scopes": [],
+          "valuesByMode": {
+            "Value": {
+              "r": 0.0902,
+              "g": 0.1098,
+              "b": 0.2863,
+              "a": 1
+            }
+          },
+          "resolvedValuesByMode": {
+            "Value": "#171C49"
+          },
+          "codeSyntax": {
+            "WEB": "var(--k-color-gray-900)"
+          },
+          "hiddenFromPublishing": true
+        },
+        {
+          "name": "color/gray/925",
+          "resolvedType": "COLOR",
+          "scopes": [],
+          "valuesByMode": {
+            "Value": {
+              "r": 0.0706,
+              "g": 0.0902,
+              "b": 0.2667,
+              "a": 1
+            }
+          },
+          "resolvedValuesByMode": {
+            "Value": "#121744"
+          },
+          "codeSyntax": {
+            "WEB": "var(--k-color-gray-925)"
+          },
+          "hiddenFromPublishing": true
+        },
+        {
+          "name": "color/gray/950",
+          "resolvedType": "COLOR",
+          "scopes": [],
+          "valuesByMode": {
+            "Value": {
+              "type": "VARIABLE_ALIAS",
+              "collection": "5812/Brand",
+              "name": "brand/night"
+            }
+          },
+          "resolvedValuesByMode": {
+            "Value": "#0D1240"
+          },
+          "codeSyntax": {
+            "WEB": "var(--k-color-gray-950)"
+          },
+          "hiddenFromPublishing": true
+        },
+        {
+          "name": "color/green/50",
+          "resolvedType": "COLOR",
+          "scopes": [],
+          "valuesByMode": {
+            "Value": {
+              "r": 0.9255,
+              "g": 0.9725,
+              "b": 0.9451,
+              "a": 1
+            }
+          },
+          "resolvedValuesByMode": {
+            "Value": "#ECF8F1"
+          },
+          "codeSyntax": {
+            "WEB": "var(--k-color-green-50)"
+          },
+          "hiddenFromPublishing": true
+        },
+        {
+          "name": "color/green/200",
+          "resolvedType": "COLOR",
+          "scopes": [],
+          "valuesByMode": {
+            "Value": {
+              "r": 0.6627,
+              "g": 0.8745,
+              "b": 0.7569,
+              "a": 1
+            }
+          },
+          "resolvedValuesByMode": {
+            "Value": "#A9DFC1"
+          },
+          "codeSyntax": {
+            "WEB": "var(--k-color-green-200)"
+          },
+          "hiddenFromPublishing": true
+        },
+        {
+          "name": "color/green/400",
+          "resolvedType": "COLOR",
+          "scopes": [],
+          "valuesByMode": {
+            "Value": {
+              "r": 0.298,
+              "g": 0.7647,
+              "b": 0.5412,
+              "a": 1
+            }
+          },
+          "resolvedValuesByMode": {
+            "Value": "#4CC38A"
+          },
+          "codeSyntax": {
+            "WEB": "var(--k-color-green-400)"
+          },
+          "hiddenFromPublishing": true
+        },
+        {
+          "name": "color/green/600",
+          "resolvedType": "COLOR",
+          "scopes": [],
+          "valuesByMode": {
+            "Value": {
+              "r": 0.0588,
+              "g": 0.4784,
+              "b": 0.298,
+              "a": 1
+            }
+          },
+          "resolvedValuesByMode": {
+            "Value": "#0F7A4C"
+          },
+          "codeSyntax": {
+            "WEB": "var(--k-color-green-600)"
+          },
+          "hiddenFromPublishing": true
+        },
+        {
+          "name": "color/green/800",
+          "resolvedType": "COLOR",
+          "scopes": [],
+          "valuesByMode": {
+            "Value": {
+              "r": 0.0392,
+              "g": 0.3098,
+              "b": 0.2,
+              "a": 1
+            }
+          },
+          "resolvedValuesByMode": {
+            "Value": "#0A4F33"
+          },
+          "codeSyntax": {
+            "WEB": "var(--k-color-green-800)"
+          },
+          "hiddenFromPublishing": true
+        },
+        {
+          "name": "color/amber/50",
+          "resolvedType": "COLOR",
+          "scopes": [],
+          "valuesByMode": {
+            "Value": {
+              "r": 1,
+              "g": 0.9647,
+              "b": 0.898,
+              "a": 1
+            }
+          },
+          "resolvedValuesByMode": {
+            "Value": "#FFF6E5"
+          },
+          "codeSyntax": {
+            "WEB": "var(--k-color-amber-50)"
+          },
+          "hiddenFromPublishing": true
+        },
+        {
+          "name": "color/amber/200",
+          "resolvedType": "COLOR",
+          "scopes": [],
+          "valuesByMode": {
+            "Value": {
+              "r": 0.9804,
+              "g": 0.8353,
+              "b": 0.549,
+              "a": 1
+            }
+          },
+          "resolvedValuesByMode": {
+            "Value": "#FAD58C"
+          },
+          "codeSyntax": {
+            "WEB": "var(--k-color-amber-200)"
+          },
+          "hiddenFromPublishing": true
+        },
+        {
+          "name": "color/amber/400",
+          "resolvedType": "COLOR",
+          "scopes": [],
+          "valuesByMode": {
+            "Value": {
+              "r": 0.949,
+              "g": 0.7098,
+              "b": 0.2667,
+              "a": 1
+            }
+          },
+          "resolvedValuesByMode": {
+            "Value": "#F2B544"
+          },
+          "codeSyntax": {
+            "WEB": "var(--k-color-amber-400)"
+          },
+          "hiddenFromPublishing": true
+        },
+        {
+          "name": "color/amber/600",
+          "resolvedType": "COLOR",
+          "scopes": [],
+          "valuesByMode": {
+            "Value": {
+              "r": 0.6039,
+              "g": 0.3569,
+              "b": 0,
+              "a": 1
+            }
+          },
+          "resolvedValuesByMode": {
+            "Value": "#9A5B00"
+          },
+          "codeSyntax": {
+            "WEB": "var(--k-color-amber-600)"
+          },
+          "hiddenFromPublishing": true
+        },
+        {
+          "name": "color/amber/800",
+          "resolvedType": "COLOR",
+          "scopes": [],
+          "valuesByMode": {
+            "Value": {
+              "r": 0.3686,
+              "g": 0.2157,
+              "b": 0,
+              "a": 1
+            }
+          },
+          "resolvedValuesByMode": {
+            "Value": "#5E3700"
+          },
+          "codeSyntax": {
+            "WEB": "var(--k-color-amber-800)"
+          },
+          "hiddenFromPublishing": true
+        },
+        {
+          "name": "color/red/50",
+          "resolvedType": "COLOR",
+          "scopes": [],
+          "valuesByMode": {
+            "Value": {
+              "r": 0.9922,
+              "g": 0.9333,
+              "b": 0.9412,
+              "a": 1
+            }
+          },
+          "resolvedValuesByMode": {
+            "Value": "#FDEEF0"
+          },
+          "codeSyntax": {
+            "WEB": "var(--k-color-red-50)"
+          },
+          "hiddenFromPublishing": true
+        },
+        {
+          "name": "color/red/200",
+          "resolvedType": "COLOR",
+          "scopes": [],
+          "valuesByMode": {
+            "Value": {
+              "r": 0.9647,
+              "g": 0.702,
+              "b": 0.7451,
+              "a": 1
+            }
+          },
+          "resolvedValuesByMode": {
+            "Value": "#F6B3BE"
+          },
+          "codeSyntax": {
+            "WEB": "var(--k-color-red-200)"
+          },
+          "hiddenFromPublishing": true
+        },
+        {
+          "name": "color/red/400",
+          "resolvedType": "COLOR",
+          "scopes": [],
+          "valuesByMode": {
+            "Value": {
+              "r": 0.949,
+              "g": 0.4784,
+              "b": 0.5529,
+              "a": 1
+            }
+          },
+          "resolvedValuesByMode": {
+            "Value": "#F27A8D"
+          },
+          "codeSyntax": {
+            "WEB": "var(--k-color-red-400)"
+          },
+          "hiddenFromPublishing": true
+        },
+        {
+          "name": "color/red/600",
+          "resolvedType": "COLOR",
+          "scopes": [],
+          "valuesByMode": {
+            "Value": {
+              "r": 0.7608,
+              "g": 0.1059,
+              "b": 0.2275,
+              "a": 1
+            }
+          },
+          "resolvedValuesByMode": {
+            "Value": "#C21B3A"
+          },
+          "codeSyntax": {
+            "WEB": "var(--k-color-red-600)"
+          },
+          "hiddenFromPublishing": true
+        },
+        {
+          "name": "color/red/800",
+          "resolvedType": "COLOR",
+          "scopes": [],
+          "valuesByMode": {
+            "Value": {
+              "r": 0.4902,
+              "g": 0.0588,
+              "b": 0.1412,
+              "a": 1
+            }
+          },
+          "resolvedValuesByMode": {
+            "Value": "#7D0F24"
+          },
+          "codeSyntax": {
+            "WEB": "var(--k-color-red-800)"
+          },
+          "hiddenFromPublishing": true
+        },
+        {
+          "name": "color/alpha/night-8",
+          "resolvedType": "COLOR",
+          "scopes": [],
+          "valuesByMode": {
+            "Value": {
+              "r": 0.051,
+              "g": 0.0706,
+              "b": 0.251,
+              "a": 0.08
+            }
+          },
+          "resolvedValuesByMode": {
+            "Value": "#0D124014"
+          },
+          "codeSyntax": {
+            "WEB": "var(--k-color-alpha-night-8)"
+          },
+          "hiddenFromPublishing": true
+        },
+        {
+          "name": "color/alpha/night-16",
+          "resolvedType": "COLOR",
+          "scopes": [],
+          "valuesByMode": {
+            "Value": {
+              "r": 0.051,
+              "g": 0.0706,
+              "b": 0.251,
+              "a": 0.16
+            }
+          },
+          "resolvedValuesByMode": {
+            "Value": "#0D124029"
+          },
+          "codeSyntax": {
+            "WEB": "var(--k-color-alpha-night-16)"
+          },
+          "hiddenFromPublishing": true
+        },
+        {
+          "name": "color/alpha/night-48",
+          "resolvedType": "COLOR",
+          "scopes": [],
+          "valuesByMode": {
+            "Value": {
+              "r": 0.051,
+              "g": 0.0706,
+              "b": 0.251,
+              "a": 0.48
+            }
+          },
+          "resolvedValuesByMode": {
+            "Value": "#0D12407A"
+          },
+          "codeSyntax": {
+            "WEB": "var(--k-color-alpha-night-48)"
+          },
+          "hiddenFromPublishing": true
+        },
+        {
+          "name": "color/alpha/night-64",
+          "resolvedType": "COLOR",
+          "scopes": [],
+          "valuesByMode": {
+            "Value": {
+              "r": 0.051,
+              "g": 0.0706,
+              "b": 0.251,
+              "a": 0.64
+            }
+          },
+          "resolvedValuesByMode": {
+            "Value": "#0D1240A3"
+          },
+          "codeSyntax": {
+            "WEB": "var(--k-color-alpha-night-64)"
+          },
+          "hiddenFromPublishing": true
+        },
+        {
+          "name": "color/alpha/white-8",
+          "resolvedType": "COLOR",
+          "scopes": [],
+          "valuesByMode": {
+            "Value": {
+              "r": 1,
+              "g": 1,
+              "b": 1,
+              "a": 0.08
+            }
+          },
+          "resolvedValuesByMode": {
+            "Value": "#FFFFFF14"
+          },
+          "codeSyntax": {
+            "WEB": "var(--k-color-alpha-white-8)"
+          },
+          "hiddenFromPublishing": true
+        },
+        {
+          "name": "color/alpha/white-12",
+          "resolvedType": "COLOR",
+          "scopes": [],
+          "valuesByMode": {
+            "Value": {
+              "r": 1,
+              "g": 1,
+              "b": 1,
+              "a": 0.12
+            }
+          },
+          "resolvedValuesByMode": {
+            "Value": "#FFFFFF1F"
+          },
+          "codeSyntax": {
+            "WEB": "var(--k-color-alpha-white-12)"
+          },
+          "hiddenFromPublishing": true
+        },
+        {
+          "name": "color/alpha/black-56",
+          "resolvedType": "COLOR",
+          "scopes": [],
+          "valuesByMode": {
+            "Value": {
+              "r": 0.0118,
+              "g": 0.0196,
+              "b": 0.0941,
+              "a": 0.56
+            }
+          },
+          "resolvedValuesByMode": {
+            "Value": "#0305188F"
+          },
+          "codeSyntax": {
+            "WEB": "var(--k-color-alpha-black-56)"
+          },
+          "hiddenFromPublishing": true
+        },
+        {
+          "name": "radius/none",
+          "resolvedType": "FLOAT",
+          "scopes": [
+            "CORNER_RADIUS"
+          ],
+          "valuesByMode": {
+            "Value": 0
+          },
+          "resolvedValuesByMode": {
+            "Value": 0
+          },
+          "codeSyntax": {
+            "WEB": "var(--k-radius-none)"
+          }
+        },
+        {
+          "name": "radius/xs",
+          "resolvedType": "FLOAT",
+          "scopes": [
+            "CORNER_RADIUS"
+          ],
+          "valuesByMode": {
+            "Value": 2
+          },
+          "resolvedValuesByMode": {
+            "Value": 2
+          },
+          "codeSyntax": {
+            "WEB": "var(--k-radius-xs)"
+          }
+        },
+        {
+          "name": "radius/sm",
+          "resolvedType": "FLOAT",
+          "scopes": [
+            "CORNER_RADIUS"
+          ],
+          "valuesByMode": {
+            "Value": 4
+          },
+          "resolvedValuesByMode": {
+            "Value": 4
+          },
+          "codeSyntax": {
+            "WEB": "var(--k-radius-sm)"
+          }
+        },
+        {
+          "name": "radius/md",
+          "resolvedType": "FLOAT",
+          "scopes": [
+            "CORNER_RADIUS"
+          ],
+          "valuesByMode": {
+            "Value": 6
+          },
+          "resolvedValuesByMode": {
+            "Value": 6
+          },
+          "codeSyntax": {
+            "WEB": "var(--k-radius-md)"
+          }
+        },
+        {
+          "name": "radius/lg",
+          "resolvedType": "FLOAT",
+          "scopes": [
+            "CORNER_RADIUS"
+          ],
+          "valuesByMode": {
+            "Value": 10
+          },
+          "resolvedValuesByMode": {
+            "Value": 10
+          },
+          "codeSyntax": {
+            "WEB": "var(--k-radius-lg)"
+          }
+        },
+        {
+          "name": "radius/xl",
+          "resolvedType": "FLOAT",
+          "scopes": [
+            "CORNER_RADIUS"
+          ],
+          "valuesByMode": {
+            "Value": 14
+          },
+          "resolvedValuesByMode": {
+            "Value": 14
+          },
+          "codeSyntax": {
+            "WEB": "var(--k-radius-xl)"
+          }
+        },
+        {
+          "name": "radius/2xl",
+          "resolvedType": "FLOAT",
+          "scopes": [
+            "CORNER_RADIUS"
+          ],
+          "valuesByMode": {
+            "Value": 20
+          },
+          "resolvedValuesByMode": {
+            "Value": 20
+          },
+          "codeSyntax": {
+            "WEB": "var(--k-radius-2xl)"
+          }
+        },
+        {
+          "name": "radius/full",
+          "resolvedType": "FLOAT",
+          "scopes": [
+            "CORNER_RADIUS"
+          ],
+          "valuesByMode": {
+            "Value": 9999
+          },
+          "resolvedValuesByMode": {
+            "Value": 9999
+          },
+          "codeSyntax": {
+            "WEB": "var(--k-radius-full)"
+          }
+        },
+        {
+          "name": "depth/1",
+          "resolvedType": "FLOAT",
+          "scopes": [
+            "EFFECT_FLOAT"
+          ],
+          "valuesByMode": {
+            "Value": 2
+          },
+          "resolvedValuesByMode": {
+            "Value": 2
+          },
+          "codeSyntax": {
+            "WEB": "var(--k-depth-1)"
+          },
+          "description": "블록 높이: 45도 단색 면을 이만큼 쌓는다(effectStyles 의 depth-*)"
+        },
+        {
+          "name": "depth/2",
+          "resolvedType": "FLOAT",
+          "scopes": [
+            "EFFECT_FLOAT"
+          ],
+          "valuesByMode": {
+            "Value": 3
+          },
+          "resolvedValuesByMode": {
+            "Value": 3
+          },
+          "codeSyntax": {
+            "WEB": "var(--k-depth-2)"
+          },
+          "description": "블록 높이: 45도 단색 면을 이만큼 쌓는다(effectStyles 의 depth-*)"
+        },
+        {
+          "name": "depth/3",
+          "resolvedType": "FLOAT",
+          "scopes": [
+            "EFFECT_FLOAT"
+          ],
+          "valuesByMode": {
+            "Value": 5
+          },
+          "resolvedValuesByMode": {
+            "Value": 5
+          },
+          "codeSyntax": {
+            "WEB": "var(--k-depth-3)"
+          },
+          "description": "블록 높이: 45도 단색 면을 이만큼 쌓는다(effectStyles 의 depth-*)"
+        },
+        {
+          "name": "depth/4",
+          "resolvedType": "FLOAT",
+          "scopes": [
+            "EFFECT_FLOAT"
+          ],
+          "valuesByMode": {
+            "Value": 8
+          },
+          "resolvedValuesByMode": {
+            "Value": 8
+          },
+          "codeSyntax": {
+            "WEB": "var(--k-depth-4)"
+          },
+          "description": "블록 높이: 45도 단색 면을 이만큼 쌓는다(effectStyles 의 depth-*)"
+        },
+        {
+          "name": "space/1",
+          "resolvedType": "FLOAT",
+          "scopes": [
+            "GAP",
+            "WIDTH_HEIGHT"
+          ],
+          "valuesByMode": {
+            "Value": 4
+          },
+          "resolvedValuesByMode": {
+            "Value": 4
+          },
+          "codeSyntax": {
+            "WEB": "calc(var(--k-space-unit) * 1)"
+          }
+        },
+        {
+          "name": "space/2",
+          "resolvedType": "FLOAT",
+          "scopes": [
+            "GAP",
+            "WIDTH_HEIGHT"
+          ],
+          "valuesByMode": {
+            "Value": 8
+          },
+          "resolvedValuesByMode": {
+            "Value": 8
+          },
+          "codeSyntax": {
+            "WEB": "calc(var(--k-space-unit) * 2)"
+          }
+        },
+        {
+          "name": "space/3",
+          "resolvedType": "FLOAT",
+          "scopes": [
+            "GAP",
+            "WIDTH_HEIGHT"
+          ],
+          "valuesByMode": {
+            "Value": 12
+          },
+          "resolvedValuesByMode": {
+            "Value": 12
+          },
+          "codeSyntax": {
+            "WEB": "calc(var(--k-space-unit) * 3)"
+          }
+        },
+        {
+          "name": "space/4",
+          "resolvedType": "FLOAT",
+          "scopes": [
+            "GAP",
+            "WIDTH_HEIGHT"
+          ],
+          "valuesByMode": {
+            "Value": 16
+          },
+          "resolvedValuesByMode": {
+            "Value": 16
+          },
+          "codeSyntax": {
+            "WEB": "calc(var(--k-space-unit) * 4)"
+          }
+        },
+        {
+          "name": "space/6",
+          "resolvedType": "FLOAT",
+          "scopes": [
+            "GAP",
+            "WIDTH_HEIGHT"
+          ],
+          "valuesByMode": {
+            "Value": 24
+          },
+          "resolvedValuesByMode": {
+            "Value": 24
+          },
+          "codeSyntax": {
+            "WEB": "calc(var(--k-space-unit) * 6)"
+          }
+        },
+        {
+          "name": "space/8",
+          "resolvedType": "FLOAT",
+          "scopes": [
+            "GAP",
+            "WIDTH_HEIGHT"
+          ],
+          "valuesByMode": {
+            "Value": 32
+          },
+          "resolvedValuesByMode": {
+            "Value": 32
+          },
+          "codeSyntax": {
+            "WEB": "calc(var(--k-space-unit) * 8)"
+          }
+        },
+        {
+          "name": "space/12",
+          "resolvedType": "FLOAT",
+          "scopes": [
+            "GAP",
+            "WIDTH_HEIGHT"
+          ],
+          "valuesByMode": {
+            "Value": 48
+          },
+          "resolvedValuesByMode": {
+            "Value": 48
+          },
+          "codeSyntax": {
+            "WEB": "calc(var(--k-space-unit) * 12)"
+          }
+        },
+        {
+          "name": "space/16",
+          "resolvedType": "FLOAT",
+          "scopes": [
+            "GAP",
+            "WIDTH_HEIGHT"
+          ],
+          "valuesByMode": {
+            "Value": 64
+          },
+          "resolvedValuesByMode": {
+            "Value": 64
+          },
+          "codeSyntax": {
+            "WEB": "calc(var(--k-space-unit) * 16)"
+          }
+        },
+        {
+          "name": "space/24",
+          "resolvedType": "FLOAT",
+          "scopes": [
+            "GAP",
+            "WIDTH_HEIGHT"
+          ],
+          "valuesByMode": {
+            "Value": 96
+          },
+          "resolvedValuesByMode": {
+            "Value": 96
+          },
+          "codeSyntax": {
+            "WEB": "calc(var(--k-space-unit) * 24)"
+          }
+        }
+      ]
+    },
+    {
+      "name": "5812/Semantic",
+      "modes": [
+        "Light",
+        "Dark"
+      ],
+      "variables": [
+        {
+          "name": "color/canvas",
+          "resolvedType": "COLOR",
+          "scopes": [
+            "FRAME_FILL",
+            "SHAPE_FILL"
+          ],
+          "valuesByMode": {
+            "Light": {
+              "type": "VARIABLE_ALIAS",
+              "collection": "5812/Primitive",
+              "name": "color/indigo/50"
+            },
+            "Dark": {
+              "type": "VARIABLE_ALIAS",
+              "collection": "5812/Primitive",
+              "name": "color/indigo/950"
+            }
+          },
+          "resolvedValuesByMode": {
+            "Light": "#F3F2FA",
+            "Dark": "#0D1240"
+          },
+          "codeSyntax": {
+            "WEB": "var(--k-color-canvas)"
+          }
+        },
+        {
+          "name": "color/surface",
+          "resolvedType": "COLOR",
+          "scopes": [
+            "FRAME_FILL",
+            "SHAPE_FILL"
+          ],
+          "valuesByMode": {
+            "Light": {
+              "type": "VARIABLE_ALIAS",
+              "collection": "5812/Primitive",
+              "name": "color/gray/0"
+            },
+            "Dark": {
+              "type": "VARIABLE_ALIAS",
+              "collection": "5812/Primitive",
+              "name": "color/gray/900"
+            }
+          },
+          "resolvedValuesByMode": {
+            "Light": "#FFFFFF",
+            "Dark": "#171C49"
+          },
+          "codeSyntax": {
+            "WEB": "var(--k-color-surface)"
+          }
+        },
+        {
+          "name": "color/surface-sunken",
+          "resolvedType": "COLOR",
+          "scopes": [
+            "FRAME_FILL",
+            "SHAPE_FILL"
+          ],
+          "valuesByMode": {
+            "Light": {
+              "type": "VARIABLE_ALIAS",
+              "collection": "5812/Primitive",
+              "name": "color/gray/50"
+            },
+            "Dark": {
+              "r": 0.0353,
+              "g": 0.051,
+              "b": 0.2,
+              "a": 1
+            }
+          },
+          "resolvedValuesByMode": {
+            "Light": "#F5F5FA",
+            "Dark": "#090D33"
+          },
+          "codeSyntax": {
+            "WEB": "var(--k-color-surface-sunken)"
+          }
+        },
+        {
+          "name": "color/surface-raised",
+          "resolvedType": "COLOR",
+          "scopes": [
+            "FRAME_FILL",
+            "SHAPE_FILL"
+          ],
+          "valuesByMode": {
+            "Light": {
+              "type": "VARIABLE_ALIAS",
+              "collection": "5812/Primitive",
+              "name": "color/gray/0"
+            },
+            "Dark": {
+              "type": "VARIABLE_ALIAS",
+              "collection": "5812/Primitive",
+              "name": "color/gray/850"
+            }
+          },
+          "resolvedValuesByMode": {
+            "Light": "#FFFFFF",
+            "Dark": "#1F2550"
+          },
+          "codeSyntax": {
+            "WEB": "var(--k-color-surface-raised)"
+          }
+        },
+        {
+          "name": "color/surface-inverse",
+          "resolvedType": "COLOR",
+          "scopes": [
+            "FRAME_FILL",
+            "SHAPE_FILL"
+          ],
+          "valuesByMode": {
+            "Light": {
+              "type": "VARIABLE_ALIAS",
+              "collection": "5812/Primitive",
+              "name": "color/indigo/950"
+            },
+            "Dark": {
+              "type": "VARIABLE_ALIAS",
+              "collection": "5812/Primitive",
+              "name": "color/indigo/50"
+            }
+          },
+          "resolvedValuesByMode": {
+            "Light": "#0D1240",
+            "Dark": "#F3F2FA"
+          },
+          "codeSyntax": {
+            "WEB": "var(--k-color-surface-inverse)"
+          }
+        },
+        {
+          "name": "color/fg",
+          "resolvedType": "COLOR",
+          "scopes": [
+            "TEXT_FILL",
+            "SHAPE_FILL"
+          ],
+          "valuesByMode": {
+            "Light": {
+              "type": "VARIABLE_ALIAS",
+              "collection": "5812/Primitive",
+              "name": "color/indigo/950"
+            },
+            "Dark": {
+              "type": "VARIABLE_ALIAS",
+              "collection": "5812/Primitive",
+              "name": "color/gray/100"
+            }
+          },
+          "resolvedValuesByMode": {
+            "Light": "#0D1240",
+            "Dark": "#ECECF4"
+          },
+          "codeSyntax": {
+            "WEB": "var(--k-color-fg)"
+          }
+        },
+        {
+          "name": "color/fg-heading",
+          "resolvedType": "COLOR",
+          "scopes": [
+            "TEXT_FILL",
+            "SHAPE_FILL"
+          ],
+          "valuesByMode": {
+            "Light": {
+              "type": "VARIABLE_ALIAS",
+              "collection": "5812/Primitive",
+              "name": "color/indigo/900"
+            },
+            "Dark": {
+              "type": "VARIABLE_ALIAS",
+              "collection": "5812/Primitive",
+              "name": "color/gray/0"
+            }
+          },
+          "resolvedValuesByMode": {
+            "Light": "#00105B",
+            "Dark": "#FFFFFF"
+          },
+          "codeSyntax": {
+            "WEB": "var(--k-color-fg-heading)"
+          }
+        },
+        {
+          "name": "color/fg-muted",
+          "resolvedType": "COLOR",
+          "scopes": [
+            "TEXT_FILL",
+            "SHAPE_FILL"
+          ],
+          "valuesByMode": {
+            "Light": {
+              "type": "VARIABLE_ALIAS",
+              "collection": "5812/Primitive",
+              "name": "color/gray/600"
+            },
+            "Dark": {
+              "type": "VARIABLE_ALIAS",
+              "collection": "5812/Primitive",
+              "name": "color/gray/300"
+            }
+          },
+          "resolvedValuesByMode": {
+            "Light": "#4F5279",
+            "Dark": "#C5C7DA"
+          },
+          "codeSyntax": {
+            "WEB": "var(--k-color-fg-muted)"
+          }
+        },
+        {
+          "name": "color/fg-subtle",
+          "resolvedType": "COLOR",
+          "scopes": [
+            "TEXT_FILL",
+            "SHAPE_FILL"
+          ],
+          "valuesByMode": {
+            "Light": {
+              "type": "VARIABLE_ALIAS",
+              "collection": "5812/Primitive",
+              "name": "color/gray/500"
+            },
+            "Dark": {
+              "type": "VARIABLE_ALIAS",
+              "collection": "5812/Primitive",
+              "name": "color/gray/400"
+            }
+          },
+          "resolvedValuesByMode": {
+            "Light": "#66698F",
+            "Dark": "#9C9EB8"
+          },
+          "codeSyntax": {
+            "WEB": "var(--k-color-fg-subtle)"
+          }
+        },
+        {
+          "name": "color/fg-disabled",
+          "resolvedType": "COLOR",
+          "scopes": [
+            "TEXT_FILL",
+            "SHAPE_FILL"
+          ],
+          "valuesByMode": {
+            "Light": {
+              "type": "VARIABLE_ALIAS",
+              "collection": "5812/Primitive",
+              "name": "color/gray/400"
+            },
+            "Dark": {
+              "type": "VARIABLE_ALIAS",
+              "collection": "5812/Primitive",
+              "name": "color/gray/600"
+            }
+          },
+          "resolvedValuesByMode": {
+            "Light": "#9C9EB8",
+            "Dark": "#4F5279"
+          },
+          "codeSyntax": {
+            "WEB": "var(--k-color-fg-disabled)"
+          }
+        },
+        {
+          "name": "color/fg-inverse",
+          "resolvedType": "COLOR",
+          "scopes": [
+            "TEXT_FILL",
+            "SHAPE_FILL"
+          ],
+          "valuesByMode": {
+            "Light": {
+              "type": "VARIABLE_ALIAS",
+              "collection": "5812/Primitive",
+              "name": "color/gray/0"
+            },
+            "Dark": {
+              "type": "VARIABLE_ALIAS",
+              "collection": "5812/Primitive",
+              "name": "color/indigo/950"
+            }
+          },
+          "resolvedValuesByMode": {
+            "Light": "#FFFFFF",
+            "Dark": "#0D1240"
+          },
+          "codeSyntax": {
+            "WEB": "var(--k-color-fg-inverse)"
+          }
+        },
+        {
+          "name": "color/border",
+          "resolvedType": "COLOR",
+          "scopes": [
+            "STROKE_COLOR"
+          ],
+          "valuesByMode": {
+            "Light": {
+              "type": "VARIABLE_ALIAS",
+              "collection": "5812/Primitive",
+              "name": "color/gray/200"
+            },
+            "Dark": {
+              "type": "VARIABLE_ALIAS",
+              "collection": "5812/Primitive",
+              "name": "color/gray/800"
+            }
+          },
+          "resolvedValuesByMode": {
+            "Light": "#DEDFEC",
+            "Dark": "#2A2F5A"
+          },
+          "codeSyntax": {
+            "WEB": "var(--k-color-border)"
+          }
+        },
+        {
+          "name": "color/border-strong",
+          "resolvedType": "COLOR",
+          "scopes": [
+            "STROKE_COLOR"
+          ],
+          "valuesByMode": {
+            "Light": {
+              "type": "VARIABLE_ALIAS",
+              "collection": "5812/Primitive",
+              "name": "color/gray/300"
+            },
+            "Dark": {
+              "type": "VARIABLE_ALIAS",
+              "collection": "5812/Primitive",
+              "name": "color/gray/700"
+            }
+          },
+          "resolvedValuesByMode": {
+            "Light": "#C5C7DA",
+            "Dark": "#424671"
+          },
+          "codeSyntax": {
+            "WEB": "var(--k-color-border-strong)"
+          }
+        },
+        {
+          "name": "color/border-control",
+          "resolvedType": "COLOR",
+          "scopes": [
+            "STROKE_COLOR"
+          ],
+          "valuesByMode": {
+            "Light": {
+              "r": 0.5255,
+              "g": 0.5373,
+              "b": 0.6588,
+              "a": 1
+            },
+            "Dark": {
+              "type": "VARIABLE_ALIAS",
+              "collection": "5812/Primitive",
+              "name": "color/gray/500"
+            }
+          },
+          "resolvedValuesByMode": {
+            "Light": "#8689A8",
+            "Dark": "#66698F"
+          },
+          "codeSyntax": {
+            "WEB": "var(--k-color-border-control)"
+          }
+        },
+        {
+          "name": "color/primary",
+          "resolvedType": "COLOR",
+          "scopes": [
+            "FRAME_FILL",
+            "SHAPE_FILL"
+          ],
+          "valuesByMode": {
+            "Light": {
+              "type": "VARIABLE_ALIAS",
+              "collection": "5812/Primitive",
+              "name": "color/indigo/800"
+            },
+            "Dark": {
+              "type": "VARIABLE_ALIAS",
+              "collection": "5812/Primitive",
+              "name": "color/indigo/300"
+            }
+          },
+          "resolvedValuesByMode": {
+            "Light": "#13236B",
+            "Dark": "#BABBFF"
+          },
+          "codeSyntax": {
+            "WEB": "var(--k-color-primary)"
+          }
+        },
+        {
+          "name": "color/primary-hover",
+          "resolvedType": "COLOR",
+          "scopes": [
+            "FRAME_FILL",
+            "SHAPE_FILL"
+          ],
+          "valuesByMode": {
+            "Light": {
+              "type": "VARIABLE_ALIAS",
+              "collection": "5812/Primitive",
+              "name": "color/indigo/700"
+            },
+            "Dark": {
+              "type": "VARIABLE_ALIAS",
+              "collection": "5812/Primitive",
+              "name": "color/indigo/200"
+            }
+          },
+          "resolvedValuesByMode": {
+            "Light": "#1E2A86",
+            "Dark": "#DFDFFF"
+          },
+          "codeSyntax": {
+            "WEB": "var(--k-color-primary-hover)"
+          }
+        },
+        {
+          "name": "color/primary-pressed",
+          "resolvedType": "COLOR",
+          "scopes": [
+            "FRAME_FILL",
+            "SHAPE_FILL"
+          ],
+          "valuesByMode": {
+            "Light": {
+              "type": "VARIABLE_ALIAS",
+              "collection": "5812/Primitive",
+              "name": "color/indigo/900"
+            },
+            "Dark": {
+              "type": "VARIABLE_ALIAS",
+              "collection": "5812/Primitive",
+              "name": "color/indigo/400"
+            }
+          },
+          "resolvedValuesByMode": {
+            "Light": "#00105B",
+            "Dark": "#8F91EA"
+          },
+          "codeSyntax": {
+            "WEB": "var(--k-color-primary-pressed)"
+          }
+        },
+        {
+          "name": "color/primary-fg",
+          "resolvedType": "COLOR",
+          "scopes": [
+            "TEXT_FILL",
+            "SHAPE_FILL"
+          ],
+          "valuesByMode": {
+            "Light": {
+              "type": "VARIABLE_ALIAS",
+              "collection": "5812/Primitive",
+              "name": "color/gray/0"
+            },
+            "Dark": {
+              "type": "VARIABLE_ALIAS",
+              "collection": "5812/Primitive",
+              "name": "color/indigo/950"
+            }
+          },
+          "resolvedValuesByMode": {
+            "Light": "#FFFFFF",
+            "Dark": "#0D1240"
+          },
+          "codeSyntax": {
+            "WEB": "var(--k-color-primary-fg)"
+          }
+        },
+        {
+          "name": "color/primary-soft",
+          "resolvedType": "COLOR",
+          "scopes": [
+            "FRAME_FILL",
+            "SHAPE_FILL"
+          ],
+          "valuesByMode": {
+            "Light": {
+              "type": "VARIABLE_ALIAS",
+              "collection": "5812/Primitive",
+              "name": "color/indigo/100"
+            },
+            "Dark": {
+              "r": 0.1373,
+              "g": 0.1686,
+              "b": 0.4196,
+              "a": 1
+            }
+          },
+          "resolvedValuesByMode": {
+            "Light": "#E9E9FB",
+            "Dark": "#232B6B"
+          },
+          "codeSyntax": {
+            "WEB": "var(--k-color-primary-soft)"
+          }
+        },
+        {
+          "name": "color/primary-soft-fg",
+          "resolvedType": "COLOR",
+          "scopes": [
+            "TEXT_FILL",
+            "SHAPE_FILL"
+          ],
+          "valuesByMode": {
+            "Light": {
+              "type": "VARIABLE_ALIAS",
+              "collection": "5812/Primitive",
+              "name": "color/indigo/800"
+            },
+            "Dark": {
+              "type": "VARIABLE_ALIAS",
+              "collection": "5812/Primitive",
+              "name": "color/indigo/200"
+            }
+          },
+          "resolvedValuesByMode": {
+            "Light": "#13236B",
+            "Dark": "#DFDFFF"
+          },
+          "codeSyntax": {
+            "WEB": "var(--k-color-primary-soft-fg)"
+          }
+        },
+        {
+          "name": "color/face",
+          "resolvedType": "COLOR",
+          "scopes": [
+            "ALL_FILLS",
+            "STROKE_COLOR",
+            "EFFECT_COLOR"
+          ],
+          "valuesByMode": {
+            "Light": {
+              "type": "VARIABLE_ALIAS",
+              "collection": "5812/Primitive",
+              "name": "color/indigo/300"
+            },
+            "Dark": {
+              "type": "VARIABLE_ALIAS",
+              "collection": "5812/Primitive",
+              "name": "color/indigo/500"
+            }
+          },
+          "resolvedValuesByMode": {
+            "Light": "#BABBFF",
+            "Dark": "#6264C4"
+          },
+          "codeSyntax": {
+            "WEB": "var(--k-color-face)"
+          }
+        },
+        {
+          "name": "color/face-top",
+          "resolvedType": "COLOR",
+          "scopes": [
+            "ALL_FILLS",
+            "STROKE_COLOR",
+            "EFFECT_COLOR"
+          ],
+          "valuesByMode": {
+            "Light": {
+              "type": "VARIABLE_ALIAS",
+              "collection": "5812/Primitive",
+              "name": "color/indigo/200"
+            },
+            "Dark": {
+              "type": "VARIABLE_ALIAS",
+              "collection": "5812/Primitive",
+              "name": "color/indigo/400"
+            }
+          },
+          "resolvedValuesByMode": {
+            "Light": "#DFDFFF",
+            "Dark": "#8F91EA"
+          },
+          "codeSyntax": {
+            "WEB": "var(--k-color-face-top)"
+          }
+        },
+        {
+          "name": "color/accent",
+          "resolvedType": "COLOR",
+          "scopes": [
+            "ALL_FILLS",
+            "STROKE_COLOR",
+            "EFFECT_COLOR"
+          ],
+          "valuesByMode": {
+            "Light": {
+              "type": "VARIABLE_ALIAS",
+              "collection": "5812/Primitive",
+              "name": "color/indigo/300"
+            },
+            "Dark": {
+              "type": "VARIABLE_ALIAS",
+              "collection": "5812/Primitive",
+              "name": "color/indigo/400"
+            }
+          },
+          "resolvedValuesByMode": {
+            "Light": "#BABBFF",
+            "Dark": "#8F91EA"
+          },
+          "codeSyntax": {
+            "WEB": "var(--k-color-accent)"
+          }
+        },
+        {
+          "name": "color/accent-fg",
+          "resolvedType": "COLOR",
+          "scopes": [
+            "TEXT_FILL",
+            "SHAPE_FILL"
+          ],
+          "valuesByMode": {
+            "Light": {
+              "type": "VARIABLE_ALIAS",
+              "collection": "5812/Primitive",
+              "name": "color/indigo/900"
+            },
+            "Dark": {
+              "type": "VARIABLE_ALIAS",
+              "collection": "5812/Primitive",
+              "name": "color/indigo/950"
+            }
+          },
+          "resolvedValuesByMode": {
+            "Light": "#00105B",
+            "Dark": "#0D1240"
+          },
+          "codeSyntax": {
+            "WEB": "var(--k-color-accent-fg)"
+          }
+        },
+        {
+          "name": "color/link",
+          "resolvedType": "COLOR",
+          "scopes": [
+            "TEXT_FILL",
+            "SHAPE_FILL"
+          ],
+          "valuesByMode": {
+            "Light": {
+              "type": "VARIABLE_ALIAS",
+              "collection": "5812/Primitive",
+              "name": "color/indigo/600"
+            },
+            "Dark": {
+              "type": "VARIABLE_ALIAS",
+              "collection": "5812/Primitive",
+              "name": "color/indigo/300"
+            }
+          },
+          "resolvedValuesByMode": {
+            "Light": "#3E46A6",
+            "Dark": "#BABBFF"
+          },
+          "codeSyntax": {
+            "WEB": "var(--k-color-link)"
+          }
+        },
+        {
+          "name": "color/ring",
+          "resolvedType": "COLOR",
+          "scopes": [
+            "STROKE_COLOR"
+          ],
+          "valuesByMode": {
+            "Light": {
+              "type": "VARIABLE_ALIAS",
+              "collection": "5812/Primitive",
+              "name": "color/indigo/500"
+            },
+            "Dark": {
+              "type": "VARIABLE_ALIAS",
+              "collection": "5812/Primitive",
+              "name": "color/indigo/300"
+            }
+          },
+          "resolvedValuesByMode": {
+            "Light": "#6264C4",
+            "Dark": "#BABBFF"
+          },
+          "codeSyntax": {
+            "WEB": "var(--k-color-ring)"
+          }
+        },
+        {
+          "name": "color/selection",
+          "resolvedType": "COLOR",
+          "scopes": [
+            "FRAME_FILL",
+            "SHAPE_FILL"
+          ],
+          "valuesByMode": {
+            "Light": {
+              "type": "VARIABLE_ALIAS",
+              "collection": "5812/Primitive",
+              "name": "color/indigo/200"
+            },
+            "Dark": {
+              "type": "VARIABLE_ALIAS",
+              "collection": "5812/Primitive",
+              "name": "color/indigo/600"
+            }
+          },
+          "resolvedValuesByMode": {
+            "Light": "#DFDFFF",
+            "Dark": "#3E46A6"
+          },
+          "codeSyntax": {
+            "WEB": "var(--k-color-selection)"
+          }
+        },
+        {
+          "name": "color/scrim",
+          "resolvedType": "COLOR",
+          "scopes": [
+            "FRAME_FILL",
+            "SHAPE_FILL"
+          ],
+          "valuesByMode": {
+            "Light": {
+              "type": "VARIABLE_ALIAS",
+              "collection": "5812/Primitive",
+              "name": "color/alpha/night-48"
+            },
+            "Dark": {
+              "type": "VARIABLE_ALIAS",
+              "collection": "5812/Primitive",
+              "name": "color/alpha/black-56"
+            }
+          },
+          "resolvedValuesByMode": {
+            "Light": "#0D12407A",
+            "Dark": "#0305188F"
+          },
+          "codeSyntax": {
+            "WEB": "var(--k-color-scrim)"
+          }
+        },
+        {
+          "name": "color/hover-layer",
+          "resolvedType": "COLOR",
+          "scopes": [
+            "FRAME_FILL",
+            "SHAPE_FILL"
+          ],
+          "valuesByMode": {
+            "Light": {
+              "type": "VARIABLE_ALIAS",
+              "collection": "5812/Primitive",
+              "name": "color/alpha/night-8"
+            },
+            "Dark": {
+              "type": "VARIABLE_ALIAS",
+              "collection": "5812/Primitive",
+              "name": "color/alpha/white-8"
+            }
+          },
+          "resolvedValuesByMode": {
+            "Light": "#0D124014",
+            "Dark": "#FFFFFF14"
+          },
+          "codeSyntax": {
+            "WEB": "var(--k-color-hover-layer)"
+          }
+        },
+        {
+          "name": "color/pressed-layer",
+          "resolvedType": "COLOR",
+          "scopes": [
+            "FRAME_FILL",
+            "SHAPE_FILL"
+          ],
+          "valuesByMode": {
+            "Light": {
+              "type": "VARIABLE_ALIAS",
+              "collection": "5812/Primitive",
+              "name": "color/alpha/night-16"
+            },
+            "Dark": {
+              "type": "VARIABLE_ALIAS",
+              "collection": "5812/Primitive",
+              "name": "color/alpha/white-12"
+            }
+          },
+          "resolvedValuesByMode": {
+            "Light": "#0D124029",
+            "Dark": "#FFFFFF1F"
+          },
+          "codeSyntax": {
+            "WEB": "var(--k-color-pressed-layer)"
+          }
+        },
+        {
+          "name": "color/success",
+          "resolvedType": "COLOR",
+          "scopes": [
+            "FRAME_FILL",
+            "SHAPE_FILL"
+          ],
+          "valuesByMode": {
+            "Light": {
+              "type": "VARIABLE_ALIAS",
+              "collection": "5812/Primitive",
+              "name": "color/green/600"
+            },
+            "Dark": {
+              "type": "VARIABLE_ALIAS",
+              "collection": "5812/Primitive",
+              "name": "color/green/400"
+            }
+          },
+          "resolvedValuesByMode": {
+            "Light": "#0F7A4C",
+            "Dark": "#4CC38A"
+          },
+          "codeSyntax": {
+            "WEB": "var(--k-color-success)"
+          }
+        },
+        {
+          "name": "color/success-fg",
+          "resolvedType": "COLOR",
+          "scopes": [
+            "TEXT_FILL",
+            "SHAPE_FILL"
+          ],
+          "valuesByMode": {
+            "Light": {
+              "type": "VARIABLE_ALIAS",
+              "collection": "5812/Primitive",
+              "name": "color/gray/0"
+            },
+            "Dark": {
+              "type": "VARIABLE_ALIAS",
+              "collection": "5812/Primitive",
+              "name": "color/indigo/950"
+            }
+          },
+          "resolvedValuesByMode": {
+            "Light": "#FFFFFF",
+            "Dark": "#0D1240"
+          },
+          "codeSyntax": {
+            "WEB": "var(--k-color-success-fg)"
+          }
+        },
+        {
+          "name": "color/success-soft",
+          "resolvedType": "COLOR",
+          "scopes": [
+            "FRAME_FILL",
+            "SHAPE_FILL"
+          ],
+          "valuesByMode": {
+            "Light": {
+              "type": "VARIABLE_ALIAS",
+              "collection": "5812/Primitive",
+              "name": "color/green/50"
+            },
+            "Dark": {
+              "r": 0.0549,
+              "g": 0.2,
+              "b": 0.1569,
+              "a": 1
+            }
+          },
+          "resolvedValuesByMode": {
+            "Light": "#ECF8F1",
+            "Dark": "#0E3328"
+          },
+          "codeSyntax": {
+            "WEB": "var(--k-color-success-soft)"
+          }
+        },
+        {
+          "name": "color/success-text",
+          "resolvedType": "COLOR",
+          "scopes": [
+            "TEXT_FILL",
+            "SHAPE_FILL"
+          ],
+          "valuesByMode": {
+            "Light": {
+              "type": "VARIABLE_ALIAS",
+              "collection": "5812/Primitive",
+              "name": "color/green/600"
+            },
+            "Dark": {
+              "type": "VARIABLE_ALIAS",
+              "collection": "5812/Primitive",
+              "name": "color/green/400"
+            }
+          },
+          "resolvedValuesByMode": {
+            "Light": "#0F7A4C",
+            "Dark": "#4CC38A"
+          },
+          "codeSyntax": {
+            "WEB": "var(--k-color-success-text)"
+          }
+        },
+        {
+          "name": "color/warning",
+          "resolvedType": "COLOR",
+          "scopes": [
+            "FRAME_FILL",
+            "SHAPE_FILL"
+          ],
+          "valuesByMode": {
+            "Light": {
+              "type": "VARIABLE_ALIAS",
+              "collection": "5812/Primitive",
+              "name": "color/amber/400"
+            },
+            "Dark": {
+              "type": "VARIABLE_ALIAS",
+              "collection": "5812/Primitive",
+              "name": "color/amber/400"
+            }
+          },
+          "resolvedValuesByMode": {
+            "Light": "#F2B544",
+            "Dark": "#F2B544"
+          },
+          "codeSyntax": {
+            "WEB": "var(--k-color-warning)"
+          }
+        },
+        {
+          "name": "color/warning-fg",
+          "resolvedType": "COLOR",
+          "scopes": [
+            "TEXT_FILL",
+            "SHAPE_FILL"
+          ],
+          "valuesByMode": {
+            "Light": {
+              "type": "VARIABLE_ALIAS",
+              "collection": "5812/Primitive",
+              "name": "color/indigo/950"
+            },
+            "Dark": {
+              "type": "VARIABLE_ALIAS",
+              "collection": "5812/Primitive",
+              "name": "color/indigo/950"
+            }
+          },
+          "resolvedValuesByMode": {
+            "Light": "#0D1240",
+            "Dark": "#0D1240"
+          },
+          "codeSyntax": {
+            "WEB": "var(--k-color-warning-fg)"
+          }
+        },
+        {
+          "name": "color/warning-soft",
+          "resolvedType": "COLOR",
+          "scopes": [
+            "FRAME_FILL",
+            "SHAPE_FILL"
+          ],
+          "valuesByMode": {
+            "Light": {
+              "type": "VARIABLE_ALIAS",
+              "collection": "5812/Primitive",
+              "name": "color/amber/50"
+            },
+            "Dark": {
+              "r": 0.2275,
+              "g": 0.1647,
+              "b": 0.0471,
+              "a": 1
+            }
+          },
+          "resolvedValuesByMode": {
+            "Light": "#FFF6E5",
+            "Dark": "#3A2A0C"
+          },
+          "codeSyntax": {
+            "WEB": "var(--k-color-warning-soft)"
+          }
+        },
+        {
+          "name": "color/warning-text",
+          "resolvedType": "COLOR",
+          "scopes": [
+            "TEXT_FILL",
+            "SHAPE_FILL"
+          ],
+          "valuesByMode": {
+            "Light": {
+              "type": "VARIABLE_ALIAS",
+              "collection": "5812/Primitive",
+              "name": "color/amber/600"
+            },
+            "Dark": {
+              "type": "VARIABLE_ALIAS",
+              "collection": "5812/Primitive",
+              "name": "color/amber/400"
+            }
+          },
+          "resolvedValuesByMode": {
+            "Light": "#9A5B00",
+            "Dark": "#F2B544"
+          },
+          "codeSyntax": {
+            "WEB": "var(--k-color-warning-text)"
+          }
+        },
+        {
+          "name": "color/danger",
+          "resolvedType": "COLOR",
+          "scopes": [
+            "FRAME_FILL",
+            "SHAPE_FILL"
+          ],
+          "valuesByMode": {
+            "Light": {
+              "type": "VARIABLE_ALIAS",
+              "collection": "5812/Primitive",
+              "name": "color/red/600"
+            },
+            "Dark": {
+              "type": "VARIABLE_ALIAS",
+              "collection": "5812/Primitive",
+              "name": "color/red/400"
+            }
+          },
+          "resolvedValuesByMode": {
+            "Light": "#C21B3A",
+            "Dark": "#F27A8D"
+          },
+          "codeSyntax": {
+            "WEB": "var(--k-color-danger)"
+          }
+        },
+        {
+          "name": "color/danger-fg",
+          "resolvedType": "COLOR",
+          "scopes": [
+            "TEXT_FILL",
+            "SHAPE_FILL"
+          ],
+          "valuesByMode": {
+            "Light": {
+              "type": "VARIABLE_ALIAS",
+              "collection": "5812/Primitive",
+              "name": "color/gray/0"
+            },
+            "Dark": {
+              "type": "VARIABLE_ALIAS",
+              "collection": "5812/Primitive",
+              "name": "color/indigo/950"
+            }
+          },
+          "resolvedValuesByMode": {
+            "Light": "#FFFFFF",
+            "Dark": "#0D1240"
+          },
+          "codeSyntax": {
+            "WEB": "var(--k-color-danger-fg)"
+          }
+        },
+        {
+          "name": "color/danger-soft",
+          "resolvedType": "COLOR",
+          "scopes": [
+            "FRAME_FILL",
+            "SHAPE_FILL"
+          ],
+          "valuesByMode": {
+            "Light": {
+              "type": "VARIABLE_ALIAS",
+              "collection": "5812/Primitive",
+              "name": "color/red/50"
+            },
+            "Dark": {
+              "r": 0.2392,
+              "g": 0.0784,
+              "b": 0.1412,
+              "a": 1
+            }
+          },
+          "resolvedValuesByMode": {
+            "Light": "#FDEEF0",
+            "Dark": "#3D1424"
+          },
+          "codeSyntax": {
+            "WEB": "var(--k-color-danger-soft)"
+          }
+        },
+        {
+          "name": "color/danger-text",
+          "resolvedType": "COLOR",
+          "scopes": [
+            "TEXT_FILL",
+            "SHAPE_FILL"
+          ],
+          "valuesByMode": {
+            "Light": {
+              "type": "VARIABLE_ALIAS",
+              "collection": "5812/Primitive",
+              "name": "color/red/600"
+            },
+            "Dark": {
+              "type": "VARIABLE_ALIAS",
+              "collection": "5812/Primitive",
+              "name": "color/red/400"
+            }
+          },
+          "resolvedValuesByMode": {
+            "Light": "#C21B3A",
+            "Dark": "#F27A8D"
+          },
+          "codeSyntax": {
+            "WEB": "var(--k-color-danger-text)"
+          }
+        },
+        {
+          "name": "color/info",
+          "resolvedType": "COLOR",
+          "scopes": [
+            "FRAME_FILL",
+            "SHAPE_FILL"
+          ],
+          "valuesByMode": {
+            "Light": {
+              "type": "VARIABLE_ALIAS",
+              "collection": "5812/Primitive",
+              "name": "color/indigo/600"
+            },
+            "Dark": {
+              "type": "VARIABLE_ALIAS",
+              "collection": "5812/Primitive",
+              "name": "color/indigo/300"
+            }
+          },
+          "resolvedValuesByMode": {
+            "Light": "#3E46A6",
+            "Dark": "#BABBFF"
+          },
+          "codeSyntax": {
+            "WEB": "var(--k-color-info)"
+          }
+        },
+        {
+          "name": "color/info-fg",
+          "resolvedType": "COLOR",
+          "scopes": [
+            "TEXT_FILL",
+            "SHAPE_FILL"
+          ],
+          "valuesByMode": {
+            "Light": {
+              "type": "VARIABLE_ALIAS",
+              "collection": "5812/Primitive",
+              "name": "color/gray/0"
+            },
+            "Dark": {
+              "type": "VARIABLE_ALIAS",
+              "collection": "5812/Primitive",
+              "name": "color/indigo/950"
+            }
+          },
+          "resolvedValuesByMode": {
+            "Light": "#FFFFFF",
+            "Dark": "#0D1240"
+          },
+          "codeSyntax": {
+            "WEB": "var(--k-color-info-fg)"
+          }
+        },
+        {
+          "name": "color/info-soft",
+          "resolvedType": "COLOR",
+          "scopes": [
+            "FRAME_FILL",
+            "SHAPE_FILL"
+          ],
+          "valuesByMode": {
+            "Light": {
+              "type": "VARIABLE_ALIAS",
+              "collection": "5812/Primitive",
+              "name": "color/indigo/100"
+            },
+            "Dark": {
+              "r": 0.1373,
+              "g": 0.1686,
+              "b": 0.4196,
+              "a": 1
+            }
+          },
+          "resolvedValuesByMode": {
+            "Light": "#E9E9FB",
+            "Dark": "#232B6B"
+          },
+          "codeSyntax": {
+            "WEB": "var(--k-color-info-soft)"
+          }
+        },
+        {
+          "name": "color/info-text",
+          "resolvedType": "COLOR",
+          "scopes": [
+            "TEXT_FILL",
+            "SHAPE_FILL"
+          ],
+          "valuesByMode": {
+            "Light": {
+              "type": "VARIABLE_ALIAS",
+              "collection": "5812/Primitive",
+              "name": "color/indigo/600"
+            },
+            "Dark": {
+              "type": "VARIABLE_ALIAS",
+              "collection": "5812/Primitive",
+              "name": "color/indigo/300"
+            }
+          },
+          "resolvedValuesByMode": {
+            "Light": "#3E46A6",
+            "Dark": "#BABBFF"
+          },
+          "codeSyntax": {
+            "WEB": "var(--k-color-info-text)"
+          }
+        }
+      ]
+    },
+    {
+      "name": "5812/Component",
+      "modes": [
+        "Value"
+      ],
+      "variables": [
+        {
+          "name": "control/h-sm",
+          "resolvedType": "FLOAT",
+          "scopes": [
+            "WIDTH_HEIGHT"
+          ],
+          "valuesByMode": {
+            "Value": 32
+          },
+          "resolvedValuesByMode": {
+            "Value": 32
+          },
+          "codeSyntax": {
+            "WEB": "var(--k-control-h-sm)"
+          }
+        },
+        {
+          "name": "control/h-md",
+          "resolvedType": "FLOAT",
+          "scopes": [
+            "WIDTH_HEIGHT"
+          ],
+          "valuesByMode": {
+            "Value": 40
+          },
+          "resolvedValuesByMode": {
+            "Value": 40
+          },
+          "codeSyntax": {
+            "WEB": "var(--k-control-h-md)"
+          }
+        },
+        {
+          "name": "control/h-lg",
+          "resolvedType": "FLOAT",
+          "scopes": [
+            "WIDTH_HEIGHT"
+          ],
+          "valuesByMode": {
+            "Value": 48
+          },
+          "resolvedValuesByMode": {
+            "Value": 48
+          },
+          "codeSyntax": {
+            "WEB": "var(--k-control-h-lg)"
+          }
+        },
+        {
+          "name": "control/h-xl",
+          "resolvedType": "FLOAT",
+          "scopes": [
+            "WIDTH_HEIGHT"
+          ],
+          "valuesByMode": {
+            "Value": 56
+          },
+          "resolvedValuesByMode": {
+            "Value": 56
+          },
+          "codeSyntax": {
+            "WEB": "var(--k-control-h-xl)"
+          }
+        },
+        {
+          "name": "control/touch-min",
+          "resolvedType": "FLOAT",
+          "scopes": [
+            "WIDTH_HEIGHT"
+          ],
+          "valuesByMode": {
+            "Value": 44
+          },
+          "resolvedValuesByMode": {
+            "Value": 44
+          },
+          "codeSyntax": {
+            "WEB": "var(--k-control-touch-min)"
+          }
+        },
+        {
+          "name": "icon/sm",
+          "resolvedType": "FLOAT",
+          "scopes": [
+            "WIDTH_HEIGHT"
+          ],
+          "valuesByMode": {
+            "Value": 16
+          },
+          "resolvedValuesByMode": {
+            "Value": 16
+          },
+          "codeSyntax": {
+            "WEB": "var(--k-icon-sm)"
+          }
+        },
+        {
+          "name": "icon/md",
+          "resolvedType": "FLOAT",
+          "scopes": [
+            "WIDTH_HEIGHT"
+          ],
+          "valuesByMode": {
+            "Value": 20
+          },
+          "resolvedValuesByMode": {
+            "Value": 20
+          },
+          "codeSyntax": {
+            "WEB": "var(--k-icon-md)"
+          }
+        },
+        {
+          "name": "icon/lg",
+          "resolvedType": "FLOAT",
+          "scopes": [
+            "WIDTH_HEIGHT"
+          ],
+          "valuesByMode": {
+            "Value": 24
+          },
+          "resolvedValuesByMode": {
+            "Value": 24
+          },
+          "codeSyntax": {
+            "WEB": "var(--k-icon-lg)"
+          }
+        },
+        {
+          "name": "focus/width",
+          "resolvedType": "FLOAT",
+          "scopes": [
+            "STROKE_FLOAT"
+          ],
+          "valuesByMode": {
+            "Value": 2
+          },
+          "resolvedValuesByMode": {
+            "Value": 2
+          },
+          "codeSyntax": {
+            "WEB": "var(--k-focus-width)"
+          }
+        },
+        {
+          "name": "focus/offset",
+          "resolvedType": "FLOAT",
+          "scopes": [
+            "STROKE_FLOAT"
+          ],
+          "valuesByMode": {
+            "Value": 2
+          },
+          "resolvedValuesByMode": {
+            "Value": 2
+          },
+          "codeSyntax": {
+            "WEB": "var(--k-focus-offset)"
+          }
+        },
+        {
+          "name": "layout/gutter",
+          "resolvedType": "FLOAT",
+          "scopes": [
+            "WIDTH_HEIGHT"
+          ],
+          "valuesByMode": {
+            "Value": 16
+          },
+          "resolvedValuesByMode": {
+            "Value": 16
+          },
+          "codeSyntax": {
+            "WEB": "var(--k-layout-gutter)"
+          }
+        },
+        {
+          "name": "layout/gutter-lg",
+          "resolvedType": "FLOAT",
+          "scopes": [
+            "WIDTH_HEIGHT"
+          ],
+          "valuesByMode": {
+            "Value": 32
+          },
+          "resolvedValuesByMode": {
+            "Value": 32
+          },
+          "codeSyntax": {
+            "WEB": "var(--k-layout-gutter-lg)"
+          }
+        },
+        {
+          "name": "layout/content",
+          "resolvedType": "FLOAT",
+          "scopes": [
+            "WIDTH_HEIGHT"
+          ],
+          "valuesByMode": {
+            "Value": 720
+          },
+          "resolvedValuesByMode": {
+            "Value": 720
+          },
+          "codeSyntax": {
+            "WEB": "var(--k-layout-content)"
+          }
+        },
+        {
+          "name": "layout/page",
+          "resolvedType": "FLOAT",
+          "scopes": [
+            "WIDTH_HEIGHT"
+          ],
+          "valuesByMode": {
+            "Value": 1200
+          },
+          "resolvedValuesByMode": {
+            "Value": 1200
+          },
+          "codeSyntax": {
+            "WEB": "var(--k-layout-page)"
+          }
+        },
+        {
+          "name": "layout/wide",
+          "resolvedType": "FLOAT",
+          "scopes": [
+            "WIDTH_HEIGHT"
+          ],
+          "valuesByMode": {
+            "Value": 1440
+          },
+          "resolvedValuesByMode": {
+            "Value": 1440
+          },
+          "codeSyntax": {
+            "WEB": "var(--k-layout-wide)"
+          }
+        },
+        {
+          "name": "layout/header-h",
+          "resolvedType": "FLOAT",
+          "scopes": [
+            "WIDTH_HEIGHT"
+          ],
+          "valuesByMode": {
+            "Value": 56
+          },
+          "resolvedValuesByMode": {
+            "Value": 56
+          },
+          "codeSyntax": {
+            "WEB": "var(--k-layout-header-h)"
+          }
+        },
+        {
+          "name": "layout/tabbar-h",
+          "resolvedType": "FLOAT",
+          "scopes": [
+            "WIDTH_HEIGHT"
+          ],
+          "valuesByMode": {
+            "Value": 56
+          },
+          "resolvedValuesByMode": {
+            "Value": 56
+          },
+          "codeSyntax": {
+            "WEB": "var(--k-layout-tabbar-h)"
+          }
+        }
+      ]
+    }
+  ],
+  "textStyles": [
+    {
+      "name": "display-lg",
+      "fontFamily": "Pretendard Variable",
+      "fontSize": 56,
+      "lineHeight": {
+        "unit": "PERCENT",
+        "value": 112
+      },
+      "fontWeight": 700,
+      "letterSpacing": {
+        "unit": "PERCENT",
+        "value": -3
+      },
+      "codeSyntax": {
+        "WEB": "text-display-lg"
+      }
+    },
+    {
+      "name": "display-md",
+      "fontFamily": "Pretendard Variable",
+      "fontSize": 44,
+      "lineHeight": {
+        "unit": "PERCENT",
+        "value": 115
+      },
+      "fontWeight": 700,
+      "letterSpacing": {
+        "unit": "PERCENT",
+        "value": -2.5
+      },
+      "codeSyntax": {
+        "WEB": "text-display-md"
+      }
+    },
+    {
+      "name": "headline-lg",
+      "fontFamily": "Pretendard Variable",
+      "fontSize": 32,
+      "lineHeight": {
+        "unit": "PERCENT",
+        "value": 125
+      },
+      "fontWeight": 700,
+      "letterSpacing": {
+        "unit": "PERCENT",
+        "value": -2
+      },
+      "codeSyntax": {
+        "WEB": "text-headline-lg"
+      }
+    },
+    {
+      "name": "headline-md",
+      "fontFamily": "Pretendard Variable",
+      "fontSize": 26,
+      "lineHeight": {
+        "unit": "PERCENT",
+        "value": 130
+      },
+      "fontWeight": 700,
+      "letterSpacing": {
+        "unit": "PERCENT",
+        "value": -1.5
+      },
+      "codeSyntax": {
+        "WEB": "text-headline-md"
+      }
+    },
+    {
+      "name": "title-lg",
+      "fontFamily": "Pretendard Variable",
+      "fontSize": 20,
+      "lineHeight": {
+        "unit": "PERCENT",
+        "value": 140
+      },
+      "fontWeight": 700,
+      "letterSpacing": {
+        "unit": "PERCENT",
+        "value": -1
+      },
+      "codeSyntax": {
+        "WEB": "text-title-lg"
+      }
+    },
+    {
+      "name": "title-md",
+      "fontFamily": "Pretendard Variable",
+      "fontSize": 17,
+      "lineHeight": {
+        "unit": "PERCENT",
+        "value": 145
+      },
+      "fontWeight": 600,
+      "letterSpacing": {
+        "unit": "PERCENT",
+        "value": -0.5
+      },
+      "codeSyntax": {
+        "WEB": "text-title-md"
+      }
+    },
+    {
+      "name": "title-sm",
+      "fontFamily": "Pretendard Variable",
+      "fontSize": 15,
+      "lineHeight": {
+        "unit": "PERCENT",
+        "value": 145
+      },
+      "fontWeight": 600,
+      "letterSpacing": {
+        "unit": "PERCENT",
+        "value": 0
+      },
+      "codeSyntax": {
+        "WEB": "text-title-sm"
+      }
+    },
+    {
+      "name": "body-lg",
+      "fontFamily": "Pretendard Variable",
+      "fontSize": 18,
+      "lineHeight": {
+        "unit": "PERCENT",
+        "value": 170
+      },
+      "fontWeight": 400,
+      "letterSpacing": {
+        "unit": "PERCENT",
+        "value": -0.5
+      },
+      "codeSyntax": {
+        "WEB": "text-body-lg"
+      }
+    },
+    {
+      "name": "body-md",
+      "fontFamily": "Pretendard Variable",
+      "fontSize": 16,
+      "lineHeight": {
+        "unit": "PERCENT",
+        "value": 160
+      },
+      "fontWeight": 400,
+      "letterSpacing": {
+        "unit": "PERCENT",
+        "value": 0
+      },
+      "codeSyntax": {
+        "WEB": "text-body-md"
+      }
+    },
+    {
+      "name": "body-sm",
+      "fontFamily": "Pretendard Variable",
+      "fontSize": 14,
+      "lineHeight": {
+        "unit": "PERCENT",
+        "value": 155
+      },
+      "fontWeight": 400,
+      "letterSpacing": {
+        "unit": "PERCENT",
+        "value": 0
+      },
+      "codeSyntax": {
+        "WEB": "text-body-sm"
+      }
+    },
+    {
+      "name": "label-lg",
+      "fontFamily": "Pretendard Variable",
+      "fontSize": 16,
+      "lineHeight": {
+        "unit": "PERCENT",
+        "value": 125
+      },
+      "fontWeight": 600,
+      "letterSpacing": {
+        "unit": "PERCENT",
+        "value": 0
+      },
+      "codeSyntax": {
+        "WEB": "text-label-lg"
+      }
+    },
+    {
+      "name": "label-md",
+      "fontFamily": "Pretendard Variable",
+      "fontSize": 14,
+      "lineHeight": {
+        "unit": "PERCENT",
+        "value": 130
+      },
+      "fontWeight": 600,
+      "letterSpacing": {
+        "unit": "PERCENT",
+        "value": 0
+      },
+      "codeSyntax": {
+        "WEB": "text-label-md"
+      }
+    },
+    {
+      "name": "label-sm",
+      "fontFamily": "Pretendard Variable",
+      "fontSize": 12,
+      "lineHeight": {
+        "unit": "PERCENT",
+        "value": 135
+      },
+      "fontWeight": 600,
+      "letterSpacing": {
+        "unit": "PERCENT",
+        "value": 1
+      },
+      "codeSyntax": {
+        "WEB": "text-label-sm"
+      }
+    },
+    {
+      "name": "caption",
+      "fontFamily": "Pretendard Variable",
+      "fontSize": 12,
+      "lineHeight": {
+        "unit": "PERCENT",
+        "value": 150
+      },
+      "fontWeight": 400,
+      "letterSpacing": {
+        "unit": "PERCENT",
+        "value": 0.5
+      },
+      "codeSyntax": {
+        "WEB": "text-caption"
+      }
+    }
+  ],
+  "effectStyles": [
+    {
+      "name": "Light/float-1",
+      "effects": [
+        {
+          "type": "DROP_SHADOW",
+          "offset": {
+            "x": 0,
+            "y": 1
+          },
+          "radius": 2,
+          "spread": 0,
+          "color": {
+            "r": 0.051,
+            "g": 0.0706,
+            "b": 0.251,
+            "a": 0.06
+          }
+        },
+        {
+          "type": "DROP_SHADOW",
+          "offset": {
+            "x": 0,
+            "y": 2
+          },
+          "radius": 6,
+          "spread": -2,
+          "color": {
+            "r": 0.051,
+            "g": 0.0706,
+            "b": 0.251,
+            "a": 0.1
+          }
+        }
+      ]
+    },
+    {
+      "name": "Light/float-2",
+      "effects": [
+        {
+          "type": "DROP_SHADOW",
+          "offset": {
+            "x": 0,
+            "y": 2
+          },
+          "radius": 4,
+          "spread": 0,
+          "color": {
+            "r": 0.051,
+            "g": 0.0706,
+            "b": 0.251,
+            "a": 0.06
+          }
+        },
+        {
+          "type": "DROP_SHADOW",
+          "offset": {
+            "x": 0,
+            "y": 10
+          },
+          "radius": 24,
+          "spread": -8,
+          "color": {
+            "r": 0.051,
+            "g": 0.0706,
+            "b": 0.251,
+            "a": 0.18
+          }
+        }
+      ]
+    },
+    {
+      "name": "Light/float-3",
+      "effects": [
+        {
+          "type": "DROP_SHADOW",
+          "offset": {
+            "x": 0,
+            "y": 4
+          },
+          "radius": 8,
+          "spread": 0,
+          "color": {
+            "r": 0.051,
+            "g": 0.0706,
+            "b": 0.251,
+            "a": 0.06
+          }
+        },
+        {
+          "type": "DROP_SHADOW",
+          "offset": {
+            "x": 0,
+            "y": 24
+          },
+          "radius": 48,
+          "spread": -12,
+          "color": {
+            "r": 0.051,
+            "g": 0.0706,
+            "b": 0.251,
+            "a": 0.28
+          }
+        }
+      ]
+    },
+    {
+      "name": "Light/depth-1",
+      "description": "블록 높이. 1px 씩 오른쪽 위로 단색 면을 쌓는다. 색은 color/face 변수에 묶는다",
+      "boundColorVariable": {
+        "collection": "5812/Semantic",
+        "name": "color/face"
+      },
+      "effects": [
+        {
+          "type": "DROP_SHADOW",
+          "offset": {
+            "x": 1,
+            "y": -1
+          },
+          "radius": 0,
+          "spread": 0,
+          "color": {
+            "r": 0.7294,
+            "g": 0.7333,
+            "b": 1,
+            "a": 1
+          }
+        },
+        {
+          "type": "DROP_SHADOW",
+          "offset": {
+            "x": 2,
+            "y": -2
+          },
+          "radius": 0,
+          "spread": 0,
+          "color": {
+            "r": 0.7294,
+            "g": 0.7333,
+            "b": 1,
+            "a": 1
+          }
+        }
+      ]
+    },
+    {
+      "name": "Light/depth-2",
+      "description": "블록 높이. 1px 씩 오른쪽 위로 단색 면을 쌓는다. 색은 color/face 변수에 묶는다",
+      "boundColorVariable": {
+        "collection": "5812/Semantic",
+        "name": "color/face"
+      },
+      "effects": [
+        {
+          "type": "DROP_SHADOW",
+          "offset": {
+            "x": 1,
+            "y": -1
+          },
+          "radius": 0,
+          "spread": 0,
+          "color": {
+            "r": 0.7294,
+            "g": 0.7333,
+            "b": 1,
+            "a": 1
+          }
+        },
+        {
+          "type": "DROP_SHADOW",
+          "offset": {
+            "x": 2,
+            "y": -2
+          },
+          "radius": 0,
+          "spread": 0,
+          "color": {
+            "r": 0.7294,
+            "g": 0.7333,
+            "b": 1,
+            "a": 1
+          }
+        },
+        {
+          "type": "DROP_SHADOW",
+          "offset": {
+            "x": 3,
+            "y": -3
+          },
+          "radius": 0,
+          "spread": 0,
+          "color": {
+            "r": 0.7294,
+            "g": 0.7333,
+            "b": 1,
+            "a": 1
+          }
+        }
+      ]
+    },
+    {
+      "name": "Light/depth-3",
+      "description": "블록 높이. 1px 씩 오른쪽 위로 단색 면을 쌓는다. 색은 color/face 변수에 묶는다",
+      "boundColorVariable": {
+        "collection": "5812/Semantic",
+        "name": "color/face"
+      },
+      "effects": [
+        {
+          "type": "DROP_SHADOW",
+          "offset": {
+            "x": 1,
+            "y": -1
+          },
+          "radius": 0,
+          "spread": 0,
+          "color": {
+            "r": 0.7294,
+            "g": 0.7333,
+            "b": 1,
+            "a": 1
+          }
+        },
+        {
+          "type": "DROP_SHADOW",
+          "offset": {
+            "x": 2,
+            "y": -2
+          },
+          "radius": 0,
+          "spread": 0,
+          "color": {
+            "r": 0.7294,
+            "g": 0.7333,
+            "b": 1,
+            "a": 1
+          }
+        },
+        {
+          "type": "DROP_SHADOW",
+          "offset": {
+            "x": 3,
+            "y": -3
+          },
+          "radius": 0,
+          "spread": 0,
+          "color": {
+            "r": 0.7294,
+            "g": 0.7333,
+            "b": 1,
+            "a": 1
+          }
+        },
+        {
+          "type": "DROP_SHADOW",
+          "offset": {
+            "x": 4,
+            "y": -4
+          },
+          "radius": 0,
+          "spread": 0,
+          "color": {
+            "r": 0.7294,
+            "g": 0.7333,
+            "b": 1,
+            "a": 1
+          }
+        },
+        {
+          "type": "DROP_SHADOW",
+          "offset": {
+            "x": 5,
+            "y": -5
+          },
+          "radius": 0,
+          "spread": 0,
+          "color": {
+            "r": 0.7294,
+            "g": 0.7333,
+            "b": 1,
+            "a": 1
+          }
+        }
+      ]
+    },
+    {
+      "name": "Light/depth-4",
+      "description": "블록 높이. 1px 씩 오른쪽 위로 단색 면을 쌓는다. 색은 color/face 변수에 묶는다",
+      "boundColorVariable": {
+        "collection": "5812/Semantic",
+        "name": "color/face"
+      },
+      "effects": [
+        {
+          "type": "DROP_SHADOW",
+          "offset": {
+            "x": 1,
+            "y": -1
+          },
+          "radius": 0,
+          "spread": 0,
+          "color": {
+            "r": 0.7294,
+            "g": 0.7333,
+            "b": 1,
+            "a": 1
+          }
+        },
+        {
+          "type": "DROP_SHADOW",
+          "offset": {
+            "x": 2,
+            "y": -2
+          },
+          "radius": 0,
+          "spread": 0,
+          "color": {
+            "r": 0.7294,
+            "g": 0.7333,
+            "b": 1,
+            "a": 1
+          }
+        },
+        {
+          "type": "DROP_SHADOW",
+          "offset": {
+            "x": 3,
+            "y": -3
+          },
+          "radius": 0,
+          "spread": 0,
+          "color": {
+            "r": 0.7294,
+            "g": 0.7333,
+            "b": 1,
+            "a": 1
+          }
+        },
+        {
+          "type": "DROP_SHADOW",
+          "offset": {
+            "x": 4,
+            "y": -4
+          },
+          "radius": 0,
+          "spread": 0,
+          "color": {
+            "r": 0.7294,
+            "g": 0.7333,
+            "b": 1,
+            "a": 1
+          }
+        },
+        {
+          "type": "DROP_SHADOW",
+          "offset": {
+            "x": 5,
+            "y": -5
+          },
+          "radius": 0,
+          "spread": 0,
+          "color": {
+            "r": 0.7294,
+            "g": 0.7333,
+            "b": 1,
+            "a": 1
+          }
+        },
+        {
+          "type": "DROP_SHADOW",
+          "offset": {
+            "x": 6,
+            "y": -6
+          },
+          "radius": 0,
+          "spread": 0,
+          "color": {
+            "r": 0.7294,
+            "g": 0.7333,
+            "b": 1,
+            "a": 1
+          }
+        },
+        {
+          "type": "DROP_SHADOW",
+          "offset": {
+            "x": 7,
+            "y": -7
+          },
+          "radius": 0,
+          "spread": 0,
+          "color": {
+            "r": 0.7294,
+            "g": 0.7333,
+            "b": 1,
+            "a": 1
+          }
+        },
+        {
+          "type": "DROP_SHADOW",
+          "offset": {
+            "x": 8,
+            "y": -8
+          },
+          "radius": 0,
+          "spread": 0,
+          "color": {
+            "r": 0.7294,
+            "g": 0.7333,
+            "b": 1,
+            "a": 1
+          }
+        }
+      ]
+    },
+    {
+      "name": "Dark/float-1",
+      "effects": [
+        {
+          "type": "DROP_SHADOW",
+          "offset": {
+            "x": 0,
+            "y": 0
+          },
+          "radius": 0,
+          "spread": 1,
+          "color": {
+            "r": 1,
+            "g": 1,
+            "b": 1,
+            "a": 0.04
+          }
+        },
+        {
+          "type": "DROP_SHADOW",
+          "offset": {
+            "x": 0,
+            "y": 2
+          },
+          "radius": 6,
+          "spread": -2,
+          "color": {
+            "r": 0,
+            "g": 0,
+            "b": 0,
+            "a": 0.5
+          }
+        }
+      ]
+    },
+    {
+      "name": "Dark/float-2",
+      "effects": [
+        {
+          "type": "DROP_SHADOW",
+          "offset": {
+            "x": 0,
+            "y": 0
+          },
+          "radius": 0,
+          "spread": 1,
+          "color": {
+            "r": 1,
+            "g": 1,
+            "b": 1,
+            "a": 0.06
+          }
+        },
+        {
+          "type": "DROP_SHADOW",
+          "offset": {
+            "x": 0,
+            "y": 12
+          },
+          "radius": 28,
+          "spread": -8,
+          "color": {
+            "r": 0,
+            "g": 0,
+            "b": 0,
+            "a": 0.6
+          }
+        }
+      ]
+    },
+    {
+      "name": "Dark/float-3",
+      "effects": [
+        {
+          "type": "DROP_SHADOW",
+          "offset": {
+            "x": 0,
+            "y": 0
+          },
+          "radius": 0,
+          "spread": 1,
+          "color": {
+            "r": 1,
+            "g": 1,
+            "b": 1,
+            "a": 0.08
+          }
+        },
+        {
+          "type": "DROP_SHADOW",
+          "offset": {
+            "x": 0,
+            "y": 28
+          },
+          "radius": 56,
+          "spread": -12,
+          "color": {
+            "r": 0,
+            "g": 0,
+            "b": 0,
+            "a": 0.7
+          }
+        }
+      ]
+    },
+    {
+      "name": "Dark/depth-1",
+      "description": "블록 높이. 1px 씩 오른쪽 위로 단색 면을 쌓는다. 색은 color/face 변수에 묶는다",
+      "boundColorVariable": {
+        "collection": "5812/Semantic",
+        "name": "color/face"
+      },
+      "effects": [
+        {
+          "type": "DROP_SHADOW",
+          "offset": {
+            "x": 1,
+            "y": -1
+          },
+          "radius": 0,
+          "spread": 0,
+          "color": {
+            "r": 0.3843,
+            "g": 0.3922,
+            "b": 0.7686,
+            "a": 1
+          }
+        },
+        {
+          "type": "DROP_SHADOW",
+          "offset": {
+            "x": 2,
+            "y": -2
+          },
+          "radius": 0,
+          "spread": 0,
+          "color": {
+            "r": 0.3843,
+            "g": 0.3922,
+            "b": 0.7686,
+            "a": 1
+          }
+        }
+      ]
+    },
+    {
+      "name": "Dark/depth-2",
+      "description": "블록 높이. 1px 씩 오른쪽 위로 단색 면을 쌓는다. 색은 color/face 변수에 묶는다",
+      "boundColorVariable": {
+        "collection": "5812/Semantic",
+        "name": "color/face"
+      },
+      "effects": [
+        {
+          "type": "DROP_SHADOW",
+          "offset": {
+            "x": 1,
+            "y": -1
+          },
+          "radius": 0,
+          "spread": 0,
+          "color": {
+            "r": 0.3843,
+            "g": 0.3922,
+            "b": 0.7686,
+            "a": 1
+          }
+        },
+        {
+          "type": "DROP_SHADOW",
+          "offset": {
+            "x": 2,
+            "y": -2
+          },
+          "radius": 0,
+          "spread": 0,
+          "color": {
+            "r": 0.3843,
+            "g": 0.3922,
+            "b": 0.7686,
+            "a": 1
+          }
+        },
+        {
+          "type": "DROP_SHADOW",
+          "offset": {
+            "x": 3,
+            "y": -3
+          },
+          "radius": 0,
+          "spread": 0,
+          "color": {
+            "r": 0.3843,
+            "g": 0.3922,
+            "b": 0.7686,
+            "a": 1
+          }
+        }
+      ]
+    },
+    {
+      "name": "Dark/depth-3",
+      "description": "블록 높이. 1px 씩 오른쪽 위로 단색 면을 쌓는다. 색은 color/face 변수에 묶는다",
+      "boundColorVariable": {
+        "collection": "5812/Semantic",
+        "name": "color/face"
+      },
+      "effects": [
+        {
+          "type": "DROP_SHADOW",
+          "offset": {
+            "x": 1,
+            "y": -1
+          },
+          "radius": 0,
+          "spread": 0,
+          "color": {
+            "r": 0.3843,
+            "g": 0.3922,
+            "b": 0.7686,
+            "a": 1
+          }
+        },
+        {
+          "type": "DROP_SHADOW",
+          "offset": {
+            "x": 2,
+            "y": -2
+          },
+          "radius": 0,
+          "spread": 0,
+          "color": {
+            "r": 0.3843,
+            "g": 0.3922,
+            "b": 0.7686,
+            "a": 1
+          }
+        },
+        {
+          "type": "DROP_SHADOW",
+          "offset": {
+            "x": 3,
+            "y": -3
+          },
+          "radius": 0,
+          "spread": 0,
+          "color": {
+            "r": 0.3843,
+            "g": 0.3922,
+            "b": 0.7686,
+            "a": 1
+          }
+        },
+        {
+          "type": "DROP_SHADOW",
+          "offset": {
+            "x": 4,
+            "y": -4
+          },
+          "radius": 0,
+          "spread": 0,
+          "color": {
+            "r": 0.3843,
+            "g": 0.3922,
+            "b": 0.7686,
+            "a": 1
+          }
+        },
+        {
+          "type": "DROP_SHADOW",
+          "offset": {
+            "x": 5,
+            "y": -5
+          },
+          "radius": 0,
+          "spread": 0,
+          "color": {
+            "r": 0.3843,
+            "g": 0.3922,
+            "b": 0.7686,
+            "a": 1
+          }
+        }
+      ]
+    },
+    {
+      "name": "Dark/depth-4",
+      "description": "블록 높이. 1px 씩 오른쪽 위로 단색 면을 쌓는다. 색은 color/face 변수에 묶는다",
+      "boundColorVariable": {
+        "collection": "5812/Semantic",
+        "name": "color/face"
+      },
+      "effects": [
+        {
+          "type": "DROP_SHADOW",
+          "offset": {
+            "x": 1,
+            "y": -1
+          },
+          "radius": 0,
+          "spread": 0,
+          "color": {
+            "r": 0.3843,
+            "g": 0.3922,
+            "b": 0.7686,
+            "a": 1
+          }
+        },
+        {
+          "type": "DROP_SHADOW",
+          "offset": {
+            "x": 2,
+            "y": -2
+          },
+          "radius": 0,
+          "spread": 0,
+          "color": {
+            "r": 0.3843,
+            "g": 0.3922,
+            "b": 0.7686,
+            "a": 1
+          }
+        },
+        {
+          "type": "DROP_SHADOW",
+          "offset": {
+            "x": 3,
+            "y": -3
+          },
+          "radius": 0,
+          "spread": 0,
+          "color": {
+            "r": 0.3843,
+            "g": 0.3922,
+            "b": 0.7686,
+            "a": 1
+          }
+        },
+        {
+          "type": "DROP_SHADOW",
+          "offset": {
+            "x": 4,
+            "y": -4
+          },
+          "radius": 0,
+          "spread": 0,
+          "color": {
+            "r": 0.3843,
+            "g": 0.3922,
+            "b": 0.7686,
+            "a": 1
+          }
+        },
+        {
+          "type": "DROP_SHADOW",
+          "offset": {
+            "x": 5,
+            "y": -5
+          },
+          "radius": 0,
+          "spread": 0,
+          "color": {
+            "r": 0.3843,
+            "g": 0.3922,
+            "b": 0.7686,
+            "a": 1
+          }
+        },
+        {
+          "type": "DROP_SHADOW",
+          "offset": {
+            "x": 6,
+            "y": -6
+          },
+          "radius": 0,
+          "spread": 0,
+          "color": {
+            "r": 0.3843,
+            "g": 0.3922,
+            "b": 0.7686,
+            "a": 1
+          }
+        },
+        {
+          "type": "DROP_SHADOW",
+          "offset": {
+            "x": 7,
+            "y": -7
+          },
+          "radius": 0,
+          "spread": 0,
+          "color": {
+            "r": 0.3843,
+            "g": 0.3922,
+            "b": 0.7686,
+            "a": 1
+          }
+        },
+        {
+          "type": "DROP_SHADOW",
+          "offset": {
+            "x": 8,
+            "y": -8
+          },
+          "radius": 0,
+          "spread": 0,
+          "color": {
+            "r": 0.3843,
+            "g": 0.3922,
+            "b": 0.7686,
+            "a": 1
+          }
+        }
+      ]
+    }
+  ],
+  "notRepresented": [
+    "easing.*, spring.*, duration.*: Figma 변수에 곡선·스프링 형식이 없어 넣지 않았다(MOTION.md 참고)",
+    "z.*, breakpoint.*: 디자인 도구에서 쓰지 않는 값"
+  ]
+}
