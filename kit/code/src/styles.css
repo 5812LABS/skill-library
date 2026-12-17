@@ -1,0 +1,10 @@
+@import "tailwindcss";
+@import "./kit/tokens/tokens.css";
+@import "./kit/tokens/tailwind-theme.css";
+@import "./kit/styles/kit.css";
+
+/* 미리보기의 토큰 견본이 이름을 조립해 쓰는 클래스들(코드에 글자 그대로 없어 미리 만들어 둔다) */
+@source inline("text-{display-lg,display-md,headline-lg,headline-md,title-lg,title-md,title-sm,body-lg,body-md,body-sm,label-lg,label-md,label-sm,caption}");
+@source inline("rounded-{xs,sm,md,lg,xl,2xl,full}");
+@source inline("depth-{1,2,3,4}");
+@source inline("shadow-float-{1,2,3}");

@@ -1,0 +1,20 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "theme",
+  "type": "registry:lib",
+  "title": "theme",
+  "description": "5812 UI KIT · lib/theme.ts",
+  "author": "5812 LABS",
+  "dependencies": [],
+  "registryDependencies": [
+    "http://localhost:4812/r/kit-foundation.json"
+  ],
+  "files": [
+    {
+      "path": "src/kit/lib/theme.ts",
+      "type": "registry:lib",
+      "target": "~/src/kit/lib/theme.ts",
+      "content": "import { useSyncExternalStore } from \"react\";\n\n/**\n * 화면 테마: system | light | dark. 앱 전체가 하나의 값을 공유한다(어느 화면에서 바꿔도 모두 같이 바뀜).\n * <html data-theme> 를 바꾸고 localStorage(\"k-theme\") 에 기억한다. system 이면 data-theme 을 지워 OS 설정을 따른다.\n * 첫 그림 전 깜박임을 막는 짧은 스크립트는 index.html 에 있다.\n */\nexport type Theme = \"system\" | \"light\" | \"dark\";\nconst KEY = \"k-theme\";\nconst listeners = new Set<() => void>();\n\nfunction read(): Theme {\n  try {\n    const v = localStorage.getItem(KEY);\n    return v === \"light\" || v === \"dark\" ? v : \"system\";\n  } catch {\n    return \"system\";\n  }\n}\nlet current: Theme = typeof window === \"undefined\" ? \"system\" : read();\n\nexport function setTheme(next: Theme) {\n  current = next;\n  const root = document.documentElement;\n  try {\n    if (next === \"system\") {\n      delete root.dataset.theme;\n      localStorage.removeItem(KEY);\n    } else {\n      root.dataset.theme = next;\n      localStorage.setItem(KEY, next);\n    }\n  } catch {\n    /* 저장 불가 환경은 무시 */\n  }\n  listeners.forEach((l) => l());\n}\n\nexport function useTheme() {\n  const theme = useSyncExternalStore(\n    (cb) => {\n      listeners.add(cb);\n      return () => listeners.delete(cb);\n    },\n    () => current,\n    () => \"system\" as Theme,\n  );\n  return [theme, setTheme] as const;\n}\n"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "$description": "5812 LABS 확정 CI(Figma 'CI 마스터 보드', 02 기본 로고 기준)에서 옮긴 값. 브랜드를 바꾸려면 이 파일만 고친다. 나머지 토큰은 모두 여기를 참조한다.",
+  "brand": {
+    "front": { "$type": "color", "$value": "#13236B", "$description": "로고 정면. 주 색(primary)" },
+    "top": { "$type": "color", "$value": "#DFDFFF", "$description": "로고 윗면. 가장 옅은 라벤더" },
+    "side": { "$type": "color", "$value": "#BABBFF", "$description": "로고 옆면. 라벤더. 블록 높이의 '면' 색" },
+    "ink": { "$type": "color", "$value": "#00105B", "$description": "LABS 글자. 제목 글자색" },
+    "paper": { "$type": "color", "$value": "#FFFFFF", "$description": "흰 배경" },
+    "mist": { "$type": "color", "$value": "#F3F2FA", "$description": "밝은 배경(페이지 바탕)" },
+    "night": { "$type": "color", "$value": "#0D1240", "$description": "어두운 배경(네이비)" },
+    "font": {
+      "sans": {
+        "$type": "fontFamily",
+        "$value": ["Pretendard Variable", "Pretendard", "-apple-system", "BlinkMacSystemFont", "system-ui", "Apple SD Gothic Neo", "Noto Sans KR", "sans-serif"],
+        "$description": "임시값. CI 파일에서 서체 이름을 확인하지 못했다. 홈페이지가 Pretendard를 쓰고 CI 보드 글자도 같은 계열로 보여 임시로 정했다."
+      },
+      "mono": {
+        "$type": "fontFamily",
+        "$value": ["ui-monospace", "SFMono-Regular", "Menlo", "Consolas", "monospace"]
+      }
+    }
+  }
+}

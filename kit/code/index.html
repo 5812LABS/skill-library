@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <!-- viewport-fit=cover: 앱 웹뷰에서 안전 영역 값을 받기 위해. interactive-widget: 화면 키보드가 레이아웃을 줄이게 -->
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, interactive-widget=resizes-content" />
+    <meta name="theme-color" content="#F3F2FA" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#0D1240" media="(prefers-color-scheme: dark)" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <title>5812 UI KIT · 미리보기 (Claude 안)</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
+    <script>
+      // 첫 그림 전에 테마·움직임 등급을 정해 깜박임을 막는다
+      try {
+        var t = localStorage.getItem("k-theme");
+        if (t === "light" || t === "dark") document.documentElement.dataset.theme = t;
+        var m = localStorage.getItem("k-motion");
+        if (m === "full" || m === "lite" || m === "off") document.documentElement.dataset.motion = m;
+      } catch (e) {}
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

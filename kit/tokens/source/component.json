@@ -1,0 +1,32 @@
+{
+  "$description": "컴포넌트 토큰. 여러 컴포넌트가 같은 크기 규칙을 공유하게 하는 값만 둔다. 한 컴포넌트만 쓰는 값은 그 컴포넌트 코드 안에 둔다.",
+  "control": {
+    "$type": "dimension",
+    "h-sm": { "$value": "2rem", "$description": "32px. 촘촘한 표·도구막대 전용(데스크톱)" },
+    "h-md": { "$value": "2.5rem", "$description": "40px. 데스크톱 기본" },
+    "h-lg": { "$value": "3rem", "$description": "48px. 모바일 기본" },
+    "h-xl": { "$value": "3.5rem", "$description": "56px. 화면 아래 고정 주요 버튼" },
+    "touch-min": { "$value": "2.75rem", "$description": "44px. 터치 대상 최소(시각 크기가 작아도 눌리는 범위는 이만큼)" }
+  },
+  "icon": {
+    "$type": "dimension",
+    "sm": { "$value": "1rem" },
+    "md": { "$value": "1.25rem" },
+    "lg": { "$value": "1.5rem" }
+  },
+  "focus": {
+    "$type": "dimension",
+    "width": { "$value": "2px" },
+    "offset": { "$value": "2px" }
+  },
+  "layout": {
+    "$type": "dimension",
+    "gutter": { "$value": "1rem", "$description": "모바일 좌우 여백" },
+    "gutter-lg": { "$value": "2rem", "$description": "데스크톱 좌우 여백" },
+    "content": { "$value": "45rem", "$description": "읽는 글 최대 폭(약 720px)" },
+    "page": { "$value": "75rem", "$description": "앱 화면 최대 폭(1200px)" },
+    "wide": { "$value": "90rem", "$description": "랜딩 최대 폭(1440px)" },
+    "header-h": { "$value": "3.5rem" },
+    "tabbar-h": { "$value": "3.5rem", "$description": "아래 탭 막대 높이(안전 영역 제외)" }
+  }
+}
